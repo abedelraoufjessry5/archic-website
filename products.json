@@ -1,0 +1,657 @@
+[
+ {
+  "id": "ARC-001",
+  "finish": "black",
+  "frames": [
+   "DSC08453"
+  ],
+  "lum": 47.5
+ },
+ {
+  "id": "ARC-002",
+  "finish": "black",
+  "frames": [
+   "DSC08455",
+   "DSC08456"
+  ],
+  "lum": 62.4
+ },
+ {
+  "id": "ARC-003",
+  "finish": "black",
+  "frames": [
+   "DSC08458",
+   "DSC08459"
+  ],
+  "lum": 41.4
+ },
+ {
+  "id": "ARC-004",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08460",
+   "DSC08461",
+   "DSC08462"
+  ],
+  "lum": 124.4
+ },
+ {
+  "id": "ARC-005",
+  "finish": "black",
+  "frames": [
+   "DSC08463",
+   "DSC08464",
+   "DSC08465",
+   "DSC08466"
+  ],
+  "lum": 103.4
+ },
+ {
+  "id": "ARC-006",
+  "finish": "black",
+  "frames": [
+   "DSC08467"
+  ],
+  "lum": 70.7
+ },
+ {
+  "id": "ARC-007",
+  "finish": "black",
+  "frames": [
+   "DSC08468"
+  ],
+  "lum": 88.8
+ },
+ {
+  "id": "ARC-008",
+  "finish": "black",
+  "frames": [
+   "DSC08469",
+   "DSC08470"
+  ],
+  "lum": 54.7
+ },
+ {
+  "id": "ARC-009",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08471",
+   "DSC08472"
+  ],
+  "lum": 129.8
+ },
+ {
+  "id": "ARC-010",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08473",
+   "DSC08474",
+   "DSC08475"
+  ],
+  "lum": 120.7
+ },
+ {
+  "id": "ARC-011",
+  "finish": "black",
+  "frames": [
+   "DSC08476"
+  ],
+  "lum": 21.5
+ },
+ {
+  "id": "ARC-012",
+  "finish": "black",
+  "frames": [
+   "DSC08477",
+   "DSC08478"
+  ],
+  "lum": 52.6
+ },
+ {
+  "id": "ARC-013",
+  "finish": "black",
+  "frames": [
+   "DSC08479",
+   "DSC08480"
+  ],
+  "lum": 29.9
+ },
+ {
+  "id": "ARC-014",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08481",
+   "DSC08482"
+  ],
+  "lum": 150.7
+ },
+ {
+  "id": "ARC-015",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08483",
+   "DSC08484"
+  ],
+  "lum": 128.0
+ },
+ {
+  "id": "ARC-016",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08485",
+   "DSC08486"
+  ],
+  "lum": 196.9
+ },
+ {
+  "id": "ARC-017",
+  "finish": "black",
+  "frames": [
+   "DSC08487"
+  ],
+  "lum": 88.6
+ },
+ {
+  "id": "ARC-018",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08488"
+  ],
+  "lum": 115.0
+ },
+ {
+  "id": "ARC-019",
+  "finish": "black",
+  "frames": [
+   "DSC08489",
+   "DSC08490"
+  ],
+  "lum": 103.0
+ },
+ {
+  "id": "ARC-020",
+  "finish": "black",
+  "frames": [
+   "DSC08491"
+  ],
+  "lum": 39.8
+ },
+ {
+  "id": "ARC-021",
+  "finish": "black",
+  "frames": [
+   "DSC08492",
+   "DSC08493"
+  ],
+  "lum": 84.7
+ },
+ {
+  "id": "ARC-022",
+  "finish": "black",
+  "frames": [
+   "DSC08494",
+   "DSC08495"
+  ],
+  "lum": 111.4
+ },
+ {
+  "id": "ARC-023",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08497"
+  ],
+  "lum": 161.6
+ },
+ {
+  "id": "ARC-024",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08498",
+   "DSC08499"
+  ],
+  "lum": 203.5
+ },
+ {
+  "id": "ARC-025",
+  "finish": "white",
+  "frames": [
+   "DSC08500"
+  ],
+  "lum": 232.7
+ },
+ {
+  "id": "ARC-026",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08501",
+   "DSC08502"
+  ],
+  "lum": 143.2
+ },
+ {
+  "id": "ARC-027",
+  "finish": "black",
+  "frames": [
+   "DSC08503",
+   "DSC08504"
+  ],
+  "lum": 80.9
+ },
+ {
+  "id": "ARC-028",
+  "finish": "black",
+  "frames": [
+   "DSC08506"
+  ],
+  "lum": 85.1
+ },
+ {
+  "id": "ARC-029",
+  "finish": "white",
+  "frames": [
+   "DSC08507"
+  ],
+  "lum": 211.8
+ },
+ {
+  "id": "ARC-030",
+  "finish": "white",
+  "frames": [
+   "DSC08508"
+  ],
+  "lum": 208.1
+ },
+ {
+  "id": "ARC-031",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08510"
+  ],
+  "lum": 153.9
+ },
+ {
+  "id": "ARC-032",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08511"
+  ],
+  "lum": 156.7
+ },
+ {
+  "id": "ARC-033",
+  "finish": "white",
+  "frames": [
+   "DSC08512"
+  ],
+  "lum": 219.8
+ },
+ {
+  "id": "ARC-034",
+  "finish": "black",
+  "frames": [
+   "DSC08513",
+   "DSC08514",
+   "DSC08515",
+   "DSC08516"
+  ],
+  "lum": 51.3
+ },
+ {
+  "id": "ARC-035",
+  "finish": "black",
+  "frames": [
+   "DSC08517"
+  ],
+  "lum": 62.5
+ },
+ {
+  "id": "ARC-036",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08518",
+   "DSC08519"
+  ],
+  "lum": 139.5
+ },
+ {
+  "id": "ARC-037",
+  "finish": "black",
+  "frames": [
+   "DSC08520",
+   "DSC08521"
+  ],
+  "lum": 105.9
+ },
+ {
+  "id": "ARC-038",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08522",
+   "DSC08523"
+  ],
+  "lum": 187.9
+ },
+ {
+  "id": "ARC-039",
+  "finish": "black",
+  "frames": [
+   "DSC08524",
+   "DSC08525"
+  ],
+  "lum": 82.3
+ },
+ {
+  "id": "ARC-040",
+  "finish": "black",
+  "frames": [
+   "DSC08526"
+  ],
+  "lum": 67.9
+ },
+ {
+  "id": "ARC-041",
+  "finish": "black",
+  "frames": [
+   "DSC08527",
+   "DSC08528",
+   "DSC08529",
+   "DSC08530",
+   "DSC08531",
+   "DSC08532",
+   "DSC08533",
+   "DSC08534"
+  ],
+  "lum": 90.1
+ },
+ {
+  "id": "ARC-042",
+  "finish": "black",
+  "frames": [
+   "DSC08535"
+  ],
+  "lum": 110.9
+ },
+ {
+  "id": "ARC-043",
+  "finish": "black",
+  "frames": [
+   "DSC08536"
+  ],
+  "lum": 54.9
+ },
+ {
+  "id": "ARC-044",
+  "finish": "black",
+  "frames": [
+   "DSC08537"
+  ],
+  "lum": 75.0
+ },
+ {
+  "id": "ARC-045",
+  "finish": "black",
+  "frames": [
+   "DSC08538"
+  ],
+  "lum": 54.1
+ },
+ {
+  "id": "ARC-046",
+  "finish": "black",
+  "frames": [
+   "DSC08539",
+   "DSC08540",
+   "DSC08541"
+  ],
+  "lum": 92.2
+ },
+ {
+  "id": "ARC-047",
+  "finish": "black",
+  "frames": [
+   "DSC08542"
+  ],
+  "lum": 82.3
+ },
+ {
+  "id": "ARC-048",
+  "finish": "white",
+  "frames": [
+   "DSC08543"
+  ],
+  "lum": 245.0
+ },
+ {
+  "id": "ARC-049",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08544"
+  ],
+  "lum": 146.2
+ },
+ {
+  "id": "ARC-050",
+  "finish": "white",
+  "frames": [
+   "DSC08545"
+  ],
+  "lum": 207.3
+ },
+ {
+  "id": "ARC-051",
+  "finish": "white",
+  "frames": [
+   "DSC08546",
+   "DSC08547"
+  ],
+  "lum": 242.9
+ },
+ {
+  "id": "ARC-052",
+  "finish": "white",
+  "frames": [
+   "DSC08549"
+  ],
+  "lum": 244.4
+ },
+ {
+  "id": "ARC-053",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08550",
+   "DSC08551"
+  ],
+  "lum": 114.7
+ },
+ {
+  "id": "ARC-054",
+  "finish": "white",
+  "frames": [
+   "DSC08552"
+  ],
+  "lum": 225.7
+ },
+ {
+  "id": "ARC-055",
+  "finish": "white",
+  "frames": [
+   "DSC08553",
+   "DSC08554",
+   "DSC08555"
+  ],
+  "lum": 213.2
+ },
+ {
+  "id": "ARC-056",
+  "finish": "black",
+  "frames": [
+   "DSC08556",
+   "DSC08557"
+  ],
+  "lum": 85.7
+ },
+ {
+  "id": "ARC-057",
+  "finish": "black",
+  "frames": [
+   "DSC08558",
+   "DSC08559"
+  ],
+  "lum": 34.5
+ },
+ {
+  "id": "ARC-058",
+  "finish": "black",
+  "frames": [
+   "DSC08560"
+  ],
+  "lum": 70.3
+ },
+ {
+  "id": "ARC-059",
+  "finish": "black",
+  "frames": [
+   "DSC08561",
+   "DSC08562"
+  ],
+  "lum": 49.2
+ },
+ {
+  "id": "ARC-060",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08563",
+   "DSC08564",
+   "DSC08565",
+   "DSC08566"
+  ],
+  "lum": 175.9
+ },
+ {
+  "id": "ARC-061",
+  "finish": "black",
+  "frames": [
+   "DSC08567",
+   "DSC08568",
+   "DSC08569",
+   "DSC08570",
+   "DSC08571",
+   "DSC08572"
+  ],
+  "lum": 59.4
+ },
+ {
+  "id": "ARC-062",
+  "finish": "black",
+  "frames": [
+   "DSC08573"
+  ],
+  "lum": 31.6
+ },
+ {
+  "id": "ARC-063",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08574",
+   "DSC08575"
+  ],
+  "lum": 119.3
+ },
+ {
+  "id": "ARC-064",
+  "finish": "black",
+  "frames": [
+   "DSC08577"
+  ],
+  "lum": 57.9
+ },
+ {
+  "id": "ARC-065",
+  "finish": "black",
+  "frames": [
+   "DSC08578",
+   "DSC08579",
+   "DSC08580",
+   "DSC08581",
+   "DSC08582",
+   "DSC08583",
+   "DSC08584",
+   "DSC08585",
+   "DSC08586"
+  ],
+  "lum": 66.3
+ },
+ {
+  "id": "ARC-066",
+  "finish": "black",
+  "frames": [
+   "DSC08587"
+  ],
+  "lum": 33.6
+ },
+ {
+  "id": "ARC-067",
+  "finish": "black",
+  "frames": [
+   "DSC08588"
+  ],
+  "lum": 50.8
+ },
+ {
+  "id": "ARC-068",
+  "finish": "black",
+  "frames": [
+   "DSC08590"
+  ],
+  "lum": 71.2
+ },
+ {
+  "id": "ARC-069",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08591",
+   "DSC08592"
+  ],
+  "lum": 162.1
+ },
+ {
+  "id": "ARC-070",
+  "finish": "two-tone",
+  "frames": [
+   "DSC08593",
+   "DSC08594"
+  ],
+  "lum": 205.9
+ },
+ {
+  "id": "ARC-071",
+  "finish": "white",
+  "frames": [
+   "DSC08595",
+   "DSC08596"
+  ],
+  "lum": 217.5
+ },
+ {
+  "id": "ARC-072",
+  "finish": "black",
+  "frames": [
+   "DSC08597",
+   "DSC08598",
+   "DSC08599",
+   "DSC08600",
+   "DSC08601"
+  ],
+  "lum": 47.3
+ },
+ {
+  "id": "ARC-073",
+  "finish": "black",
+  "frames": [
+   "DSC08602",
+   "DSC08603",
+   "DSC08604"
+  ],
+  "lum": 49.6
+ }
+]
