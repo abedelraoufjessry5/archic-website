@@ -66,7 +66,7 @@
     document.head.appendChild(s);
   }
   function navItem() {
-    if (!document.getElementById("store-nav-css")) { var c = document.createElement("style"); c.id = "store-nav-css"; c.textContent = ".bar .ni a{white-space:nowrap}"; document.head.appendChild(c); }
+    if (!document.getElementById("store-nav-css")) { var c = document.createElement("style"); c.id = "store-nav-css"; c.textContent = ".bar .ni a{white-space:nowrap}@media (max-width:1240px){.bar .nav .ni a{padding-left:8px;padding-right:8px}}"; document.head.appendChild(c); }
     document.querySelectorAll('a[href="#/tools"]').forEach(function (a) {
       var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode || box.parentNode.querySelector('[data-store-nav]')) return;
       if (box === a && a.parentNode.querySelector('a[href="#/store"]')) return;
