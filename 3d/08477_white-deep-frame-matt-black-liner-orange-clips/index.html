@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARCHIC White deep frame matt black liner orange clips 3D</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: technical lighting catalogue, quiet and exact
+   IDEA: a product turntable in a dark showroom — the fixture is the only object
+   PICTURE: the live 3D fixture fills the frame; light-on turns it over into the ceiling and throws its beam
+   COLOUR and TYPE: ARCHIC navy #1F214A field, orange #F78D13 only on active controls, off-white text; Outfit / Tajawal
+   LAYOUT: full-bleed stage, one caption top-start, one control bar bottom-centre */
+:root{--navy:#1F214A;--orange:#F78D13;--off:#F9F9F9;--muted:#8A8CA8;--dim:0;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:transparent}
+body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-font-smoothing:antialiased}
+.bg-navy body{background:radial-gradient(60% 55% at 50% 44%,rgba(247,141,19,.10),transparent 70%),radial-gradient(120% 90% at 50% 40%,#2a2d63 0%,#1F214A 52%,#141533 100%)}
+.bg-light body{background:radial-gradient(110% 90% at 50% 40%,#ffffff 0%,#ececee 60%,#dedee2 100%);color:#393E3C}
+#dim{position:fixed;inset:0;pointer-events:none;opacity:var(--dim);background:radial-gradient(120% 100% at 50% 40%,#0d0e24,#06071a)}
+.bg-light #dim{background:radial-gradient(120% 100% at 50% 40%,#2a2b30,#141518)}
+.bg-transparent #dim{display:none}
+#stage{position:fixed;inset:0;touch-action:none;cursor:grab}
+.grab #stage{cursor:grabbing}
+#stage canvas{display:block;width:100%;height:100%}
+.cap{position:fixed;inset-block-start:clamp(14px,3vw,28px);inset-inline-start:clamp(14px,3vw,32px);pointer-events:none;transition:opacity .6s}
+.cap b{display:block;font-weight:400;font-size:clamp(17px,2.2vw,22px);letter-spacing:.02em}
+.cap span{display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.bg-light .cap span{color:#6a6d78}
+.bar{position:fixed;inset-inline:0;inset-block-end:clamp(12px,3vw,26px);display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 12px;pointer-events:none}
+.bar>*{pointer-events:auto}
+.bar button{font:inherit;font-size:14px;color:inherit;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(249,249,249,.22);background:rgba(20,21,51,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);cursor:pointer;transition:border-color .25s,background .25s,color .25s}
+.bg-light .bar button{border-color:rgba(57,62,60,.25);background:rgba(255,255,255,.7)}
+.bar button:hover{border-color:rgba(247,141,19,.7)}
+.bar button[aria-pressed=true]{border-color:var(--orange);box-shadow:inset 0 0 0 1px var(--orange)}
+.bar button:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+#cct{display:flex;gap:6px;max-width:0;overflow:hidden;opacity:0;transition:max-width .5s,opacity .4s}
+.lit #cct{max-width:320px;opacity:1}
+#cct button{padding:0 12px;font-variant-numeric:tabular-nums}
+.ui-0 .bar,.ui-0 .cap{display:none}
+#load{position:fixed;inset:0;display:grid;place-items:center;color:var(--muted);font-size:13px;letter-spacing:.04em;transition:opacity .6s;pointer-events:none}
+.ready #load{opacity:0}
+[dir=rtl] body{font-family:Tajawal,Outfit,system-ui,sans-serif}
+@media (max-width:560px){.bar button{padding:0 14px;font-size:13px}.cap span{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+<script>
+(function(){var q=new URLSearchParams(location.search),r=document.documentElement;
+r.classList.add('bg-'+(q.get('bg')||'navy'));if(q.get('ui')==='0'||q.get('capture')==='1')r.classList.add('ui-0');
+if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
+</script>
+</head>
+<body>
+<div id="dim"></div>
+<div id="stage" aria-label="3D model: White deep frame matt black liner orange clips, 08477. Drag to rotate."></div>
+<div id="load" data-en="Loading 3D model…" data-ar="جارٍ تحميل المجسّم…">Loading 3D model…</div>
+<div class="cap">
+  <b data-en="White deep frame matt black liner orange clips" data-ar="White deep frame matt black liner orange clips">White deep frame matt black liner orange clips</b>
+  <span data-en="08477 · drag to turn, scroll to zoom" data-ar="08477 · اسحب للتدوير، مرّر للتكبير">08477 · drag to turn, scroll to zoom</span>
+</div>
+<nav class="bar" aria-label="Viewer controls">
+  <button id="b-show" aria-pressed="true" data-en="Showcase" data-ar="عرض تلقائي">Showcase</button>
+  <button id="b-light" aria-pressed="false" data-en="Light on" data-ar="تشغيل الإنارة">Light on</button>
+  <button id="b-explode" aria-pressed="false" data-en="Exploded" data-ar="تفكيك">Exploded</button>
+  <button id="b-clips" data-en="Spring clips" data-ar="النوابض">Spring clips</button>
+  <div id="cct" role="group" aria-label="Colour temperature">
+    <button data-k="3000" aria-pressed="true">3000K</button>
+    <button data-k="4000" aria-pressed="false">4000K</button>
+    <button data-k="6000" aria-pressed="false">6000K</button>
+  </div>
+</nav>
+<script>
+(function(){if(document.documentElement.lang!=='ar')return;document.querySelectorAll('[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-ar')});})();
+</script>
+<script>window.__ARCHIC_RIG={"height": 38, "light": false, "aperture": {"y": -30, "r": 16.3}, "explode": {"liner": [0, 34, 0], "clip0": [22, 0, 0], "clip1": [-22, 0, 0]}, "clips": [{"group": "clip0", "pivot": [29.8, -34.0, 0], "axis": [0, 0, 1]}, {"group": "clip1", "pivot": [-29.8, -34.0, 0], "axis": [0, 0, -1]}], "clip_rest": 0, "clip_fold": 110, "id": "08477", "name": "white-deep-frame-matt-black-liner-orange-clips", "zoho": null, "frames": ["08477", "08478", "08479", "08480"]};</script>
+<script>
+(function(){var L=document.getElementById('load');
+fetch('model.glb').then(function(r){if(!r.ok)throw r.status;return r.blob()}).then(function(b){return new Promise(function(res){var f=new FileReader();f.onload=function(){res(String(f.result).split(',')[1])};f.readAsDataURL(b)})}).then(function(g){window.__ARCHIC={rig:window.__ARCHIC_RIG,glb:g};var s=document.createElement('script');s.src='../viewer.js?v=90718541';document.body.appendChild(s)}).catch(function(e){if(L)L.textContent='3D model could not load ('+e+')'});})();
+</script>
+
+<script>(function(){if(window.top!==window||/capture=1|ui=0/.test(location.search))return;var a=document.createElement("a");a.href="../"+(document.documentElement.lang==="ar"?"?lang=ar":"");a.textContent=document.documentElement.lang==="ar"?"← كل المنتجات":"← All products";a.style.cssText="position:fixed;top:14px;inset-inline-end:16px;z-index:5;color:#F9F9F9;font:13px Outfit,Tajawal,system-ui,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;background:rgba(31,33,74,.6)";document.body.appendChild(a)})();</script>
+</body>
+</html>
