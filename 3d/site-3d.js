@@ -29,15 +29,14 @@
       '" title="3D" loading="lazy" allow="fullscreen" style="display:block;width:100%;height:100%;min-height:420px;border:0;border-radius:inherit;background:#1F214A"></iframe>';
     well.classList.add("m3d");
   }
-  /* brand banners: a live 3D scene made of the real models (shown with ?hero3d=1 until approved) */
+  /* brand banners: a live 3D scene made of the real models */
   var HERO = { "#/archi": "archi" };
   function hero() {
-    if (!(/[?&]hero3d=1/.test(location.search) || window.ARCHIC_HERO3D)) return;
-    var k = HERO[location.hash.replace(/\/$/, "")]; if (!k) return;
+        var k = HERO[location.hash.replace(/\/$/, "")]; if (!k) return;
     var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
     bg.setAttribute("data-hero3d", k);
     var ar = (document.documentElement.lang || "ar") !== "en";
-    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/?v=21383238' + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
+    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/?v=01631628' + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
       'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
     var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
   }
