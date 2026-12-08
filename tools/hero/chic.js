@@ -17,7 +17,7 @@ const PIECES = [
 
 const cv = document.getElementById('c');
 const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: !!SHOT });
-R.setPixelRatio(Math.min(devicePixelRatio, 2));
+R.setPixelRatio(Math.min(devicePixelRatio, 1.5));
 R.outputEncoding = THREE.sRGBEncoding; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.1;
 const S = new THREE.Scene();
 S.environment = new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(), 0.04).texture;
@@ -60,7 +60,7 @@ if (AR) document.documentElement.dir = 'rtl';
 const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const seg = (t, a, b) => cl((t - a) / (b - a));
-const T = 8, LOOP = T * PIECES.length;
+const T = 8, LOOP = T * PIECES.length, SPEED = 1.4; // about 5.7 s per piece
 let shown = -1;
 
 function pose(t) {
@@ -94,6 +94,6 @@ new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(cv);
 function start() {
   size();
   if (SHOT != null || STILL) { pose(SHOT != null ? +SHOT : 5); R.render(S, cam); document.body.dataset.ready = 1; return; }
-  const loop = now => { requestAnimationFrame(loop); if (!vis) return; if (t0 == null) t0 = now; pose(((now - t0) / 1000) % LOOP); R.render(S, cam); };
+  const loop = now => { requestAnimationFrame(loop); if (!vis) return; if (t0 == null) t0 = now; pose(((now - t0) / 1000 * SPEED) % LOOP); R.render(S, cam); };
   requestAnimationFrame(loop);
 }

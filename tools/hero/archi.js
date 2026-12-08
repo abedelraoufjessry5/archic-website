@@ -14,7 +14,7 @@ const M = s => `../models/${s}.glb`;
 
 const cv = document.getElementById('c');
 const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: !!SHOT });
-R.setPixelRatio(Math.min(devicePixelRatio, 2));
+R.setPixelRatio(Math.min(devicePixelRatio, 1.5));
 R.outputEncoding = THREE.sRGBEncoding; R.toneMapping = THREE.ACESFilmicToneMapping; R.toneMappingExposure = 1.05;
 R.shadowMap.enabled = true; R.shadowMap.type = THREE.PCFSoftShadowMap;
 const S = new THREE.Scene();
@@ -123,7 +123,7 @@ const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 const snapE = t => 1 - Math.pow(1 - t, 4);
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const seg = (t, a, b) => cl((t - a) / (b - a));
-const LOOP = 22;
+const LOOP = 22, SPEED = 1.6; // the story runs at 1.6x: one full pass in under 14 s
 const CLOSE = { p: new THREE.Vector3(0.36, -0.12, 0.62), t: new THREE.Vector3(0.02, -0.06, -0.05), fov: 26 };
 const WIDE = { p: new THREE.Vector3(0.98, -0.56, 2.15), t: new THREE.Vector3(0.7, -0.53, -0.14), fov: 30 };
 const tmpP = new THREE.Vector3(), tmpT = new THREE.Vector3();
@@ -171,6 +171,6 @@ new IntersectionObserver(e => { vis = e[0].isIntersecting; }).observe(cv);
 function start() {
   size();
   if (SHOT != null || STILL) { pose(SHOT != null ? +SHOT : 17); R.render(S, cam); document.body.dataset.ready = 1; return; }
-  const loop = now => { requestAnimationFrame(loop); if (!vis) return; if (t0 == null) t0 = now; pose(((now - t0) / 1000) % LOOP); R.render(S, cam); };
+  const loop = now => { requestAnimationFrame(loop); if (!vis) return; if (t0 == null) t0 = now; pose(((now - t0) / 1000 * SPEED) % LOOP); R.render(S, cam); };
   requestAnimationFrame(loop);
 }

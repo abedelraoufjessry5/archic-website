@@ -30,7 +30,15 @@
     well.classList.add("m3d");
   }
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "5d564f80", chic: "7288b7f2" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "2ed9b451", chic: "1714fb12" };
+  // warm the hero while the splash plays, so the scene is ready the moment the page shows
+  var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642", "01655_black-garden-post-double-horn-arms"],
+    chic: ["B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold", "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires", "B4_CM135G_gold-16-head-curved-arm-pendant"] };
+  (function () {
+    var m = /^#\/(archi|chic)\b/.exec(location.hash); if (!m || !window.fetch) return; var k = m[1];
+    ["/3d/hero/" + k + "/" + k + ".js?v=" + HV[k]].concat(HM[k].map(function (n) { return "/3d/hero/models/" + n + ".glb"; }))
+      .forEach(function (u) { try { fetch(u, { credentials: "same-origin" }).then(function (r) { return r.arrayBuffer(); }).catch(function () {}); } catch (e) {} });
+  })();
   function hero() {
         var k = HERO[location.hash.replace(/\/$/, "")]; if (!k) return;
     var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
@@ -66,7 +74,7 @@
       ".st-six{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media (max-width:760px){.st-six{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.st-cat{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f7941d;margin-bottom:4px}" +
       ".st-scroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:20px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.st-scroll .sc{flex:0 0 210px;scroll-snap-align:start}.st-scroll .pc .tx{padding:10px 12px}.st-scroll .pc .tx b{font-size:13px}.st-scroll .pc .fam{font-size:12.5px}.st-scroll .sc-add{padding:9px 10px;font-size:13px}" +
       ".st-nav{display:flex;align-items:center;gap:8px}.st-nav button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(31,30,81,.2);background:#fff;font-size:20px;line-height:1;cursor:pointer;color:#1f1e51}.st-nav .more{margin-inline-start:10px}@media (max-width:760px){.st-scroll .sc{flex-basis:46%}}" +
-      ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}.st-mini .st-scroll .sc{flex:0 0 180px}@media (max-width:640px){.st-mini .st-scroll .sc{flex:0 0 40%}}";
+      ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}.st-mini .st-scroll .sc{flex:0 0 180px}.st-in{margin-top:clamp(44px,6vw,72px)}.st-in>.wrap{padding:0;max-width:none;width:auto;margin:0}@media (max-width:640px){.st-mini .st-scroll .sc{flex:0 0 40%}}";
     document.head.appendChild(s);
   }
   function navItem() {
@@ -136,7 +144,9 @@
     if (ranges && !document.querySelector('#main [data-store-row="ranges"]')) {
       var one = [];
       ORDER.forEach(function (c) { var l = of(c), p = l.filter(function (x) { return main.indexOf(x) < 0; })[0] || l[0]; if (p) one.push(p); });
-      if (one.length) insertAfter(ranges, stRowHTML("ranges", b, one));
+      // inside the ranges section itself, under the last range card: one section, one background
+      var host = ranges.querySelector(".wrap") || ranges;
+      if (one.length) { var d = document.createElement("div"); d.innerHTML = stRowHTML("ranges", b, one).replace(/^<section/, "<div").replace(/<\/section>$/, "</div>"); var n = d.firstChild; n.removeAttribute("style"); n.classList.remove("pad"); n.classList.add("st-in"); host.appendChild(n); }
     }
     if (deep && !document.querySelector('#main [data-store-row="main"]')) insertAfter(deep, stRowHTML("main", b, main));
   }
