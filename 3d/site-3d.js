@@ -116,7 +116,7 @@
     if (document.querySelector("#main [data-store-row]")) return;
     var tile = document.querySelector("#main a.scard, #main a.tile"); if (!tile) return;
     // after the studio shelf (ARCHI) or the showroom mosaic (CHIC); after the ranges if neither is drawn
-    var anchor = document.querySelector("#main .shelf, #main .mosaic"); var sec = (anchor || tile).closest("section"); if (!sec) return;
+    var sec = tile.closest("section"); if (!sec) return;
     var b = m[1], pick = [];
     var ORDER = b === "archi" ? ["spot", "magnetic", "linear", "facade", "outdoor", "drivers", "accessories"] : ["chandeliers", "crystal", "wall", "floor", "modern"];
     for (var round = 0; round < 2; round++) ORDER.forEach(function (s) { var p = prods().filter(function (x) { return x.b === b && x.s === s && x.m3d && pick.indexOf(x) < 0; })[0]; if (p) pick.push(p); });
