@@ -79,7 +79,7 @@ const REP = { 'archi/spot': 'FR047_08453', 'archi/linear': '01699_black-aluminiu
   'archi/magnetic': '02121_black-magnetic-track-4-tube-spot-bar', 'chic/chandeliers': 'B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold', 'chic/crystal': 'B4_CM128G_s-wave-crystal-fringe-pendant-120-gold',
   'chic/wall': 'B4_WM008G_wall-lamp-blade-disc-gold', 'chic/floor': 'B4_CM130G_round-crystal-fringe-floor-lamp-d40-gold', 'chic/modern': 'B4_CM135G_gold-16-head-curved-arm-pendant' };
 const have = new Set(three.map(t => t.slug)); Object.keys(REP).forEach(k => { if (!have.has(REP[k])) delete REP[k]; });
-const BIG = s => '/3d/_t/big/' + s + '.webp';
+const BIG = s => '/3d/_t/big/' + s + '.jpg';
 const linkOf = id => { const l = links.find(x => x[0].id === id); return l ? l[1].slug : null; };
 const secOf = id => { const p = site.find(x => x.id === id || up(x.code) === up(id)); return p ? p.b + '/' + p.s : null; };
 const byFrame = n => { const c = frameOf[n] || []; return c.length ? c[0].slug : null; };
