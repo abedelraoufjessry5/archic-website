@@ -29,8 +29,21 @@
       '" title="3D" loading="lazy" allow="fullscreen" style="display:block;width:100%;height:100%;min-height:420px;border:0;border-radius:inherit;background:#1F214A"></iframe>';
     well.classList.add("m3d");
   }
+  /* brand banners: a live 3D scene made of the real models (shown with ?hero3d=1 until approved) */
+  var HERO = { "#/archi": "archi" };
+  function hero() {
+    if (!(/[?&]hero3d=1/.test(location.search) || window.ARCHIC_HERO3D)) return;
+    var k = HERO[location.hash.replace(/\/$/, "")]; if (!k) return;
+    var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
+    bg.setAttribute("data-hero3d", k);
+    var ar = (document.documentElement.lang || "ar") !== "en";
+    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/' + (ar ? "?lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
+      'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
+    var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
+  }
+  function tick() { swap(); hero(); }
   var t = null;
-  new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; swap(); }, 60); })
+  new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
     .observe(document.documentElement, { childList: true, subtree: true });
-  addEventListener("hashchange", swap); swap();
+  addEventListener("hashchange", tick); tick();
 })();
