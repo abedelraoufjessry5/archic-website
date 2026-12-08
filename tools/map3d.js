@@ -116,6 +116,12 @@ for (const f of ls('scenes')) {
   if (m) { const s = CHICM[m[1]] || REP[NEWSEC['chic-' + m[1]]] || REP['chic/chandeliers']; put('img/scenes/' + f, s, 'showroom piece visual'); }
 }
 
+// design pictures (made for ARCHIC) take the place of the room pictures they were made for, once they are on the server
+const DESIGN_DIR = '/var/www/archic-3d/designs/';
+const DESIGN = { 'img/scenes/spot-boutique.jpg': 'archi-spot.jpg', 'img/scenes/mag-kitchen.jpg': 'archi-magnetic.jpg', 'img/scenes/linear-corridor.jpg': 'archi-linear.jpg',
+  'img/scenes/facade-villa.jpg': 'archi-facade.jpg', 'img/scenes/garden.jpg': 'archi-outdoor.jpg' };
+for (const k in DESIGN) { try { const st = fs.statSync(DESIGN_DIR + DESIGN[k]); images[k] = '/3d/designs/' + DESIGN[k] + '?v=' + Math.round(st.mtimeMs / 1000).toString(36); imgWhy.push(k + ' -> design ' + DESIGN[k]); } catch (e) {} }
+
 // ---- report
 const L = []; const nm = p => (p.n && (p.n.en || p.n.ar)) || '';
 L.push('ARCHIC: site products <-> 3D', 'site lighting products: ' + site.length + '   3D models: ' + three.length, '');
