@@ -3,7 +3,7 @@
   "use strict";
   /* 3D pictures sit whole in any frame, on the viewer's own navy */
   var st = document.createElement("style");
-  st.textContent = 'img[src^="/3d/_t/"]{object-fit:contain!important;background:#28284f}';
+  st.textContent = 'img[src^="/3d/_t/"]{object-fit:contain!important;background:#28284f}.bgimg img[src^="/3d/_t/"],.bhero img[src^="/3d/_t/"]{object-position:82% 50%}';
   (document.head || document.documentElement).appendChild(st);
   function current() {
     var m = /^#\/p\/([^?]+)/.exec(location.hash); if (!m) return null;

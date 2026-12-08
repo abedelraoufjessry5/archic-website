@@ -101,12 +101,17 @@ const FEAT = {}; try { const a = fs.readFileSync(SITE + '/js/app.js', 'utf8'); f
 const slugOfId = id => linkOf(id) || ((dups.find(d => d[0].id === id) || [])[1] || {}).slug || null;
 // a product hidden because it is listed twice: links to it open the listing that kept the 3D
 const LK = {}; dups.forEach(([p, t]) => { const k = links.find(l => l[1].slug === t.slug); if (k) { LK['#/p/' + p.id] = '#/p/' + k[0].id; LK['#/p/' + encodeURIComponent(p.id)] = '#/p/' + encodeURIComponent(k[0].id); } });
+// room / ambience pictures (banners, brand cards, section tiles): the owner asked for these to go too. ARCHI WAY's (way-*) stay.
+const SCENE = { 'spot-living': 'archi/spot', 'spot-boutique': '08578_twin-white-oval-frame-raised-black-cones-black-clips', 'mag-kitchen': 'archi/magnetic',
+  'linear-corridor': 'archi/linear', 'facade-villa': 'archi/facade', 'garden': 'archi/outdoor', 'sec-drivers': 'archi/drivers', 'sec-accessories': 'archi/accessories',
+  'chic-lobby': 'chic/chandeliers', 'chic-dining': '01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires', 'chic-crystal2': 'chic/crystal', 'chic-floor': 'chic/floor', 'chic-wall': 'chic/wall' };
 const DISC = '01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires';
 const LEAF = '01487_gold-ring-u-crystal-bar-chandelier-canopy';
 const CHICM = { discs: have.has(DISC) ? DISC : null, leaf: have.has(LEAF) ? LEAF : null };
 for (const f of ls('scenes')) {
   let m = f.match(/^feat-DSC0*(\d+)\./i);
   if (m) { const id = FEAT[+m[1]], s = (id && slugOfId(id)) || byFrame(+m[1]); put('img/scenes/' + f, s || REP['archi/spot'], id && slugOfId(id) ? 'the 3D of ' + id + ', which this picture opens' : s ? 'same photo set' : 'ARCHI spot section'); continue; }
+  if (SCENE[f.replace(/\.\w+$/, '')]) { const k = f.replace(/\.\w+$/, ''), v = SCENE[k]; const sl = have.has(v) ? v : REP[v]; put('img/scenes/' + f, sl, 'room picture: ' + (have.has(v) ? v : v)); continue; }
   m = f.match(/^chic-m-([a-z]+)\./);
   if (m) { const s = CHICM[m[1]] || REP[NEWSEC['chic-' + m[1]]] || REP['chic/chandeliers']; put('img/scenes/' + f, s, 'showroom piece visual'); }
 }
