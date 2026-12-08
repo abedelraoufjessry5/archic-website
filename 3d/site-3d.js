@@ -64,6 +64,8 @@
       ".st-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0 22px}.st-bar button{border:1px solid rgba(31,30,81,.18);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}" +
       ".st-bar button.on{background:#1f1e51;color:#fff;border-color:#1f1e51}.st-bar input{margin-inline-start:auto;border:1px solid rgba(31,30,81,.18);border-radius:999px;padding:9px 16px;font:inherit;min-width:220px}" +
       ".st-six{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media (max-width:760px){.st-six{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.st-cat{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f7941d;margin-bottom:4px}" +
+      ".st-scroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:20px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.st-scroll .sc{flex:0 0 210px;scroll-snap-align:start}.st-scroll .pc .tx{padding:10px 12px}.st-scroll .pc .tx b{font-size:13px}.st-scroll .pc .fam{font-size:12.5px}.st-scroll .sc-add{padding:9px 10px;font-size:13px}" +
+      ".st-nav{display:flex;align-items:center;gap:8px}.st-nav button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(31,30,81,.2);background:#fff;font-size:20px;line-height:1;cursor:pointer;color:#1f1e51}.st-nav .more{margin-inline-start:10px}@media (max-width:760px){.st-scroll .sc{flex-basis:46%}}" +
       ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}";
     document.head.appendChild(s);
   }
@@ -111,19 +113,25 @@
   document.addEventListener("input", function (e) { if (e.target.closest && e.target.closest("[data-store] .st-bar input")) { stF.q = e.target.value; var pos = e.target.selectionStart; drawStore(); var i = document.querySelector("[data-store] .st-bar input"); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (x) {} } } });
   function storeRow() {
     var m = /^#\/(archi|chic)\/?$/.exec(location.hash); if (!m) return;
+    if (document.querySelector("#main [data-store-row]")) return;
     var tile = document.querySelector("#main a.scard, #main a.tile"); if (!tile) return;
-    var sec = tile.closest("section"); if (!sec || (sec.nextElementSibling && sec.nextElementSibling.hasAttribute("data-store-row"))) return;
+    // after the studio shelf (ARCHI) or the showroom mosaic (CHIC); after the ranges if neither is drawn
+    var anchor = document.querySelector("#main .shelf, #main .mosaic"); var sec = (anchor || tile).closest("section"); if (!sec) return;
     var b = m[1], pick = [];
-    var ORDER = b === "archi" ? ["spot", "magnetic", "linear", "facade", "outdoor", "drivers"] : ["chandeliers", "crystal", "wall", "floor", "modern", "chandeliers"];
-    ORDER.forEach(function (s) { var p = prods().filter(function (x) { return x.b === b && x.s === s && x.m3d && pick.indexOf(x) < 0; })[0]; if (p) pick.push(p); });
-    prods().forEach(function (p) { if (p.b === b && p.m3d && pick.length < 6 && pick.indexOf(p) < 0) pick.push(p); });
-    pick = pick.slice(0, 6);
+    var ORDER = b === "archi" ? ["spot", "magnetic", "linear", "facade", "outdoor", "drivers", "accessories"] : ["chandeliers", "crystal", "wall", "floor", "modern"];
+    for (var round = 0; round < 2; round++) ORDER.forEach(function (s) { var p = prods().filter(function (x) { return x.b === b && x.s === s && x.m3d && pick.indexOf(x) < 0; })[0]; if (p) pick.push(p); });
     css();
     var s = document.createElement("section"); s.className = "pad st-row"; s.setAttribute("data-store-row", "1"); s.style.background = "var(--paper)";
     s.innerHTML = '<div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Store", "المتجر")) + "</span><h2>" + esc(T("Order from the store", "اطلب من المتجر")) +
-      '</h2></div><a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div><div class="pgrid st-six" style="margin-top:22px">' + pick.map(function (p) { return card(p, true); }).join("") + "</div></div>";
+      '</h2></div><div class="st-nav"><button type="button" class="st-prev" aria-label="' + esc(T("Previous", "السابق")) + '">‹</button><button type="button" class="st-next" aria-label="' + esc(T("Next", "التالي")) + '">›</button>' +
+      '<a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div></div><div class="st-scroll">' + pick.map(function (p) { return card(p, true); }).join("") + "</div></div>";
     sec.parentNode.insertBefore(s, sec.nextSibling);
   }
+  document.addEventListener("click", function (e) {
+    var bt = e.target.closest && e.target.closest("[data-store-row] .st-prev, [data-store-row] .st-next"); if (!bt) return;
+    var sc = bt.closest("[data-store-row]").querySelector(".st-scroll"); var dir = bt.classList.contains("st-next") ? 1 : -1; if (getComputedStyle(sc).direction === "rtl") dir = -dir;
+    sc.scrollBy({ left: dir * sc.clientWidth * 0.8, behavior: "smooth" });
+  });
   function tick() { swap(); hero(); navItem(); storePage(); storeRow(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
