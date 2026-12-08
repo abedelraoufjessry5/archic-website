@@ -4,12 +4,13 @@
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
 import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+import { MeshoptDecoder } from 'three/examples/jsm/libs/meshopt_decoder.module.js';
 
 const Q = new URLSearchParams(location.search);
 const AR = Q.get('lang') === 'ar';
 const STILL = Q.has('still') || matchMedia('(prefers-reduced-motion: reduce)').matches;
 const SHOT = Q.get('t');
-const M = s => `../../${s}/model.glb`;
+const M = s => `../models/${s}.glb`;
 
 const cv = document.getElementById('c');
 const R = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, preserveDrawingBuffer: !!SHOT });
@@ -87,7 +88,7 @@ const pSpots = [spotL(0xffd9a8, 0.9, 1, 1.4), spotL(0xffd9a8, 0.9, 1, 1.4)];
 const pGlows = [glow(0.06), glow(0.06)];
 
 // ---------- products ----------
-const L = new GLTFLoader();
+const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
 const load = s => new Promise((res, rej) => L.load(M(s), g => res(g.scene), undefined, rej));
 const P = {};
 const emitOf = (root, re) => { const a = []; root.traverse(o => { let n = o; while (n && !(n.name && /^[a-z]/i.test(n.name))) n = n.parent;
