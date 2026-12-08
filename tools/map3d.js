@@ -124,6 +124,9 @@ const DESIGN = { 'img/scenes/spot-boutique.jpg': 'archi-spot.jpg', 'img/scenes/m
   // CHIC range tiles: each piece in a room, from its own 3D model
   'img/scenes/chic-dining.jpg': 'chic-chandeliers.jpg', 'img/scenes/chic-crystal2.jpg': 'chic-crystal.jpg', 'img/scenes/chic-wall.jpg': 'chic-wall.jpg',
   'img/scenes/chic-floor.jpg': 'chic-floor.jpg', 'img/scenes/chic-lobby.jpg': 'chic-modern.jpg',
+  // CHIC showroom mosaic: each piece hung in the showroom, from its own 3D model
+  'img/scenes/chic-m-discs.jpg': 'show-discs.jpg', 'img/scenes/chic-m-leaf.jpg': 'show-leaf.jpg', 'img/scenes/chic-m-crystal.jpg': 'show-crystal.jpg',
+  'img/scenes/chic-m-modern.jpg': 'show-modern.jpg', 'img/scenes/chic-m-wall.jpg': 'show-wall.jpg', 'img/scenes/chic-m-hero.jpg': 'show-hero.jpg',
   // the studio shelf: each product installed in a ceiling, cut in section, from its own 3D model
   'img/scenes/feat-DSC08453.jpg': 'studio-deep-cone.jpg', 'img/scenes/feat-DSC08456.jpg': 'studio-deep-cone-below.jpg', 'img/scenes/feat-DSC08469.jpg': 'studio-wide-flange.jpg',
   'img/scenes/feat-DSC08477.jpg': 'studio-deep-frame-white.jpg', 'img/scenes/feat-DSC08578.jpg': 'studio-twin-oval.jpg', 'img/scenes/feat-DSC08529.jpg': 'studio-cob-engine.jpg' };
