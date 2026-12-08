@@ -30,13 +30,13 @@
     well.classList.add("m3d");
   }
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "5d564f80", chic: "7288b7f2" };
   function hero() {
         var k = HERO[location.hash.replace(/\/$/, "")]; if (!k) return;
     var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
     bg.setAttribute("data-hero3d", k);
     var ar = (document.documentElement.lang || "ar") !== "en";
-    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/?v=5d564f80' + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
+    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/?v=' + HV[k] + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
       'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
     var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
   }
