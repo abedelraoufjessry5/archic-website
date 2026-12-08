@@ -21,14 +21,11 @@ blk='''    location ^~ /3d/ {
         add_header Cache-Control "public, max-age=300";
     }
 '''
-out=[];i=0
-# insert before the first "location / {" of every server block that proxies to the app
-parts=re.split(r'(\n\s*location / \{)',s)
-res=parts[0]
-for k in range(1,len(parts),2):
-    res+='\n'+blk.rstrip('\n')+parts[k]+parts[k+1]
+m=list(re.finditer(r'\n([ \t]*)server_name[ \t]+archic\.co;[^\n]*\n',s))
+if len(m)!=1: print('could not find exactly one "server_name archic.co;" line, found',len(m)); sys.exit(1)
+res=s[:m[0].end()]+blk+s[m[0].end():]
 open(p,'w').write(res)
-print('inserted', (len(parts)-1)//2)
+print('inserted into the archic.co server block')
 PY
   if ${NGINX_TEST:-nginx -t}; then ${NGINX_RELOAD:-systemctl reload nginx}; echo "nginx reloaded"; else cp "$TMP/orig.conf" "$F"; echo "nginx test failed - restored"; exit 1; fi
 else echo "nginx already has /3d/"; fi
