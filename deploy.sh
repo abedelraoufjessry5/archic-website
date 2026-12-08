@@ -21,6 +21,9 @@ blk='''    location ^~ /3d/ {
         add_header Cache-Control "public, max-age=300";
     }
 '''
+import os
+if os.path.exists('/etc/nginx/snippets/archic-headers.conf'):
+    blk=blk.replace('        add_header Cache-Control','        include snippets/archic-headers.conf;\n        add_header Cache-Control')
 m=list(re.finditer(r'\n([ \t]*)server_name[ \t]+archic\.co;[^\n]*\n',s))
 if len(m)!=1: print('could not find exactly one "server_name archic.co;" line, found',len(m)); sys.exit(1)
 res=s[:m[0].end()]+blk+s[m[0].end():]
