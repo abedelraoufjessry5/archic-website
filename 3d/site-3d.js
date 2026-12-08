@@ -37,7 +37,7 @@
     var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
     bg.setAttribute("data-hero3d", k);
     var ar = (document.documentElement.lang || "ar") !== "en";
-    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/' + (ar ? "?lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
+    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/?v=21383238' + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
       'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
     var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
   }
