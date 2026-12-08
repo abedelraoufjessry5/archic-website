@@ -1,0 +1,98 @@
+// ARCHIC: link site products <-> Zoho <-> 3D models, build the content-panel patch.
+// node map3d.js <in.json> <outdir>            -> report + patch (changes nothing on the site)
+// node map3d.js <in.json> <outdir> --apply     -> also backs up data/, writes the patch into draft.json (preview)
+// node map3d.js <in.json> <outdir> --publish   -> also writes it into live.json (visitors see it)
+'use strict';
+const fs = require('fs'), vm = require('vm'), path = require('path');
+const [, , IN, OUT] = process.argv; const APPLY = process.argv.includes('--apply'), PUBLISH = process.argv.includes('--publish');
+const SITE = '/opt/archic', JS = SITE + '/js/';
+fs.mkdirSync(OUT, { recursive: true });
+
+// ---- load the site's own catalogue exactly as the browser builds it
+const noop = () => {}; const el = () => ({ addEventListener: noop, appendChild: noop, setAttribute: noop, style: {}, classList: { add: noop, remove: noop } });
+const ctx = { console, setTimeout: noop, clearTimeout: noop, navigator: { userAgent: '' }, location: { hash: '', search: '', pathname: '/', origin: 'https://archic.co' },
+  localStorage: { getItem: () => null, setItem: noop }, addEventListener: noop,
+  document: { addEventListener: noop, querySelector: () => null, querySelectorAll: () => [], getElementById: () => null, createElement: el, documentElement: { lang: 'ar' }, body: el() } };
+ctx.window = ctx; ctx.self = ctx; vm.createContext(ctx);
+for (const f of ['data.js', 'tiles.js', 'chic-photos.js', 'studio-refs.js', 'studio-refs2.js', 'way-data.js']) {
+  try { vm.runInContext(fs.readFileSync(JS + f, 'utf8'), ctx, { filename: f }); } catch (e) { console.log('note: ' + f + ': ' + e.message); }
+}
+const D = ctx.ARCHIC_DATA; if (!D || !Array.isArray(D.products)) { console.log('could not read the catalogue'); process.exit(1); }
+const site = D.products.filter(p => p.b !== 'archiway');
+const { three, zoho } = JSON.parse(fs.readFileSync(IN, 'utf8'));
+
+// ---- helpers
+const up = s => String(s || '').toUpperCase();
+const confirmed = t => ['high', 'medium', 'b4'].includes(t.conf);
+const normName = (name, code) => up(name).replace(up(code), ' ').replace(/[一-鿿]/g, ' ').replace(/LED/g, ' ').replace(/[^A-Z0-9*+.]/g, ' ').replace(/\s+/g, ' ').trim();
+const zByCode = {}; zoho.forEach(z => { const c = up(z.sku) || up((z.name.match(/^[A-Za-z0-9+\-]+/) || [''])[0]); if (c && !zByCode[c]) zByCode[c] = z; });
+const W = s => (up(s).match(/\d+(?:\.\d+)?\s*\*\s*\d+(?:\.\d+)?W|\d+(?:\.\d+)?W/) || [''])[0].replace(/\s/g, '');
+const dims = s => up(s).replace(/MM|SIZE|[ØΦ⊘φ]/g, '').replace(/[X×]/g, '*').replace(/[^0-9*H.]/g, '').replace(/^\*+|\*+$/g, '');
+const fin = s => { s = up(s).replace(/\s/g, ''); if (!s) return ''; if (/GR/.test(s)) return 'GR'; if (/^WH/.test(s)) return /BK/.test(s) ? 'WH+BK' : 'WH'; if (/^BK|BLACK/.test(s)) return 'BK'; return s; };
+const frameOf = {}; three.forEach(t => (t.frames || []).forEach(n => { (frameOf[n] = frameOf[n] || []).push(t); }));
+const t3byCode = {}; three.forEach(t => { if (t.code) (t3byCode[up(t.code)] = t3byCode[up(t.code)] || []).push(t); });
+
+// spec keys of a 3D product read from its Zoho name
+const zspec = t => { const n = t.zname || ''; const m = n.match(/(?:DIM\.|SIZE|Dimension:)\s*([^\s,]+(?:\s*\*\s*[^\s,]+)*)/i) || n.match(/\b(\d+\*\d+(?:\*[hH]?\d+)?)\b/);
+  const c = n.match(/(?:COLOR|Body color)\s*:?\s*([A-Za-z+ ]+?)(?:\s+Reflect|\s*$|\s+[A-Z][a-z])/i);
+  return { w: W(n), d: m ? dims(m[1]) : '', f: fin(c ? c[1] : (/GREY/i.test(n) ? 'GR' : '')) }; };
+
+const links = [], doubt = [], used = new Set(), dups = [];
+// the same Zoho product modelled twice (two photo sets): keep the first model only
+const uniq = arr => { const seen = new Set(); return arr.filter(t => { const k = confirmed(t) && t.code ? up(t.code) : t.slug; if (seen.has(k)) return false; seen.add(k); return true; }); };
+const twin = new Set(); { const seen = new Set(); three.forEach(t => { const k = confirmed(t) && t.code ? up(t.code) : t.slug; if (seen.has(k)) twin.add(t.slug); seen.add(k); }); }
+for (const p of site) {
+  let hit = null, how = '';
+  if (p.studio) { const n = parseInt(String(p.studio).replace(/\D/g, ''), 10); const c = frameOf[n] || []; if (c.length === 1) { hit = c[0]; how = 'same photo set (' + p.studio + ')'; } }
+  if (!hit && t3byCode[up(p.code)]) { const c = uniq(t3byCode[up(p.code)].filter(confirmed)); if (c.length === 1) { hit = c[0]; how = 'same code'; } }
+  if (!hit) { const z = zByCode[up(p.code)]; if (z) { const key = normName(z.name, p.code); const c = uniq(three.filter(t => confirmed(t) && t.zname && normName(t.zname, t.code) === key));
+      if (c.length === 1) { hit = c[0]; how = 'Zoho ' + p.code + ' = Zoho ' + c[0].code + ' (same spec line)'; } else if (c.length > 1) doubt.push([p.id, 'several 3D with the same Zoho spec: ' + c.map(x => x.code).join(', ')]); } }
+  if (!hit) { const sp = p.sp || {}; const w = W(sp.power), d = dims(sp.dimensions);
+    const f = fin(sp.finish) || ((up(p.code).match(/(GR|BK|WH)\d?$/) || [])[1] ? fin(up(p.code).match(/(GR|BK|WH)\d?$/)[1]) : '');
+    if (w && d && !f) { const c = uniq(three.filter(t => confirmed(t) && t.zname && zspec(t).w === w && zspec(t).d === d)); if (c.length) doubt.push([p.id, 'power + size match ' + c.map(x => x.code).join(', ') + ' but the site gives no colour (' + w + ', ' + sp.dimensions + ')']); }
+    if (w && d && f) { const c = uniq(three.filter(t => { if (!confirmed(t) || !t.zname) return false; const z = zspec(t); return z.w === w && z.d === d && z.f === f; }));
+      if (c.length === 1) { hit = c[0]; how = 'same power + size' + (f ? ' + finish' : '') + ' (' + w + ', ' + sp.dimensions + ')'; } else if (c.length > 1) doubt.push([p.id, 'several 3D match ' + w + ' ' + sp.dimensions + ': ' + c.map(x => x.code).join(', ')]); } }
+  if (hit) { if (used.has(hit.slug)) { dups.push([p, hit]); continue; } links.push([p, hit, how]); used.add(hit.slug); }
+}
+
+// ---- patch for the content panel
+const T = s => '/3d/_t/' + s + '.webp';
+const P = {}, added = [];
+const named = t => confirmed(t) || !t.code;           // Zoho names only where the Zoho code is confirmed; photo names otherwise
+for (const [p, t] of links) {
+  const o = { src: T(t.slug), m3d: t.slug };
+  if (named(t)) { o.n = { en: t.t_en, ar: t.t_ar }; o.d = { en: t.d_en, ar: t.d_ar }; }
+  P[p.id] = o;
+}
+const hiddenIds = [];
+for (const p of site) if (!P[p.id]) { P[p.id] = { hidden: true }; hiddenIds.push(p); }
+for (const t of three) if (!used.has(t.slug) && !twin.has(t.slug) && !(confirmed(t) && t.code && links.some(l => up(l[1].code) === up(t.code) && confirmed(l[1])))) {
+  const id = '3D-' + (t.code && confirmed(t) ? t.code : t.slug.replace(/^B\d_/, '').split('_')[0]);
+  const spx = {}; for (const [k, v] of Object.entries(t.sp || {})) { const key = { 'Power': 'power', 'Output power': 'power', 'Colour temperature': 'cct', 'Size': 'dimensions', 'Protection': 'ip', 'Voltage': 'voltage', 'Output voltage': 'voltage', 'LED chips': 'led', 'Factory model': 'model', 'Finish': 'finish', 'Material': 'material', 'Colour': 'finish' }[k]; if (key && confirmed(t)) spx[key] = v; }
+  added.push({ id: added.some(a => a.id === id) ? id + '-' + t.slug.slice(-5) : id, code: (t.code && confirmed(t)) ? t.code : '', f: t.f, b: t.b, s: t.s,
+    n: { en: t.t_en, ar: t.t_ar }, d: { en: t.d_en, ar: t.d_ar }, sp: spx, src: T(t.slug), m3d: t.slug, req: true });
+}
+
+// ---- report
+const L = []; const nm = p => (p.n && (p.n.en || p.n.ar)) || '';
+L.push('ARCHIC: site products <-> 3D', 'site lighting products: ' + site.length + '   3D models: ' + three.length, '');
+L.push('LINKED (' + links.length + ')'); links.forEach(([p, t, how]) => L.push('  ' + p.id.padEnd(14) + ' -> ' + t.slug + '   [' + how + ']' + (confirmed(t) || !t.code ? '' : '   (Zoho code to confirm: ' + t.code + ')')));
+L.push('', 'SAME PRODUCT LISTED TWICE ON THE SITE: hidden, the first one keeps the 3D (' + dups.length + ')'); dups.forEach(([p, t]) => L.push('  ' + p.id.padEnd(14) + nm(p) + '  = ' + t.slug));
+L.push('', 'DOUBTFUL, NOT LINKED (' + doubt.length + ')'); doubt.forEach(d => L.push('  ' + d[0] + ': ' + d[1]));
+L.push('', 'NEW ON THE SITE: 3D models not on the site yet (' + added.length + ')'); added.forEach(a => L.push('  ' + a.id.padEnd(16) + a.b + '/' + a.s + '  ' + a.n.en));
+L.push('', 'HIDDEN: site products with no 3D yet (' + hiddenIds.length + ')'); hiddenIds.forEach(p => L.push('  ' + p.id.padEnd(14) + (p.b + '/' + p.s).padEnd(20) + nm(p)));
+fs.writeFileSync(path.join(OUT, 'report.txt'), L.join('\n'));
+fs.writeFileSync(path.join(OUT, 'no3d.json'), JSON.stringify(hiddenIds.map(p => ({ id: p.id, code: p.code, section: p.b + '/' + p.s, en: (p.n || {}).en || '', ar: (p.n || {}).ar || '', sp: p.sp || {} })), null, 1));
+const patch = { products: P, added };
+fs.writeFileSync(path.join(OUT, 'patch.json'), JSON.stringify(patch));
+console.log('linked', links.length, 'doubtful', doubt.length, 'added', added.length, 'hidden', hiddenIds.length);
+
+// ---- apply
+if (APPLY || PUBLISH) {
+  const bk = '/root/archic-data-backup-' + new Date().toISOString().replace(/[:.]/g, '-');
+  fs.mkdirSync(bk, { recursive: true });
+  for (const f of ['draft.json', 'live.json']) fs.copyFileSync(SITE + '/data/' + f, bk + '/' + f);
+  const merge = f => { const c = JSON.parse(fs.readFileSync(SITE + '/data/' + f, 'utf8')); c.products = Object.assign({}, c.products || {}, P); c.added = added; fs.writeFileSync(SITE + '/data/' + f, JSON.stringify(c, null, 1)); };
+  merge('draft.json'); if (PUBLISH) merge('live.json');
+  console.log('backup: ' + bk + '   written: draft.json' + (PUBLISH ? ' + live.json' : ''));
+}
