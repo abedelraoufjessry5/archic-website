@@ -16,7 +16,7 @@ p=sys.argv[1]; s=open(p).read()
 blk='''    location ^~ /3d/ {
         alias /var/www/archic-3d/;
         index index.html;
-        types { text/html html; application/javascript js; model/gltf-binary glb; image/webp webp; application/json json; }
+        types { text/html html; application/javascript js; model/gltf-binary glb; image/webp webp; image/jpeg jpg jpeg; image/png png; application/json json; }
         gzip on; gzip_types application/javascript model/gltf-binary application/json;
         add_header Cache-Control "public, max-age=300";
     }
