@@ -79,7 +79,7 @@ const REP = { 'archi/spot': 'FR047_08453', 'archi/linear': '01699_black-aluminiu
   'archi/magnetic': '02121_black-magnetic-track-4-tube-spot-bar', 'chic/chandeliers': 'B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold', 'chic/crystal': 'B4_CM128G_s-wave-crystal-fringe-pendant-120-gold',
   'chic/wall': 'B4_WM008G_wall-lamp-blade-disc-gold', 'chic/floor': 'B4_CM130G_round-crystal-fringe-floor-lamp-d40-gold', 'chic/modern': 'B4_CM135G_gold-16-head-curved-arm-pendant' };
 const have = new Set(three.map(t => t.slug)); Object.keys(REP).forEach(k => { if (!have.has(REP[k])) delete REP[k]; });
-const BIG = s => '/3d/_t/' + s + '.webp';
+const BIG = s => '/3d/_t/big/' + s + '.webp';
 const linkOf = id => { const l = links.find(x => x[0].id === id); return l ? l[1].slug : null; };
 const secOf = id => { const p = site.find(x => x.id === id || up(x.code) === up(id)); return p ? p.b + '/' + p.s : null; };
 const byFrame = n => { const c = frameOf[n] || []; return c.length ? c[0].slug : null; };
@@ -95,6 +95,21 @@ const NEWSEC = { 'archi-linear': 'archi/linear', 'archi-facade': 'archi/facade',
   'archi-controller': 'archi/accessories', 'archi-magnetic': 'archi/magnetic', 'archi-magnetic-3': 'archi/magnetic', 'chic-chandeliers': 'chic/chandeliers', 'chic-hero': 'chic/chandeliers', 'chic-crystal': 'chic/crystal',
   'chic-discs': 'chic/chandeliers', 'chic-wall': 'chic/wall', 'chic-modern': 'chic/modern' };
 for (const f of ls('new')) { const k = f.replace(/\.\w+$/, ''); put('img/new/' + f, REP[NEWSEC[k]], 'section ' + (NEWSEC[k] || '?')); }
+// scene visuals that were made from the old product photos (the studio shelf, the CHIC showroom mosaic); room ambience scenes stay
+// the studio shelf: which product each scene picture opens (as written in app.js)
+const FEAT = {}; try { const a = fs.readFileSync(SITE + '/js/app.js', 'utf8'); for (const m of a.matchAll(/DSC0*(\d+):\s*"(ARC-\d+)"/g)) FEAT[+m[1]] = m[2]; } catch (e) {}
+const slugOfId = id => linkOf(id) || ((dups.find(d => d[0].id === id) || [])[1] || {}).slug || null;
+// a product hidden because it is listed twice: links to it open the listing that kept the 3D
+const LK = {}; dups.forEach(([p, t]) => { const k = links.find(l => l[1].slug === t.slug); if (k) { LK['#/p/' + p.id] = '#/p/' + k[0].id; LK['#/p/' + encodeURIComponent(p.id)] = '#/p/' + encodeURIComponent(k[0].id); } });
+const DISC = '01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires';
+const LEAF = '01487_gold-ring-u-crystal-bar-chandelier-canopy';
+const CHICM = { discs: have.has(DISC) ? DISC : null, leaf: have.has(LEAF) ? LEAF : null };
+for (const f of ls('scenes')) {
+  let m = f.match(/^feat-DSC0*(\d+)\./i);
+  if (m) { const id = FEAT[+m[1]], s = (id && slugOfId(id)) || byFrame(+m[1]); put('img/scenes/' + f, s || REP['archi/spot'], id && slugOfId(id) ? 'the 3D of ' + id + ', which this picture opens' : s ? 'same photo set' : 'ARCHI spot section'); continue; }
+  m = f.match(/^chic-m-([a-z]+)\./);
+  if (m) { const s = CHICM[m[1]] || REP[NEWSEC['chic-' + m[1]]] || REP['chic/chandeliers']; put('img/scenes/' + f, s, 'showroom piece visual'); }
+}
 
 // ---- report
 const L = []; const nm = p => (p.n && (p.n.en || p.n.ar)) || '';
@@ -106,9 +121,10 @@ L.push('', 'NEW ON THE SITE: 3D models not on the site yet (' + added.length + '
 L.push('', 'HIDDEN: site products with no 3D yet (' + hiddenIds.length + ')'); hiddenIds.forEach(p => L.push('  ' + p.id.padEnd(14) + (p.b + '/' + p.s).padEnd(20) + nm(p)));
 L.push('', 'PICTURES ELSEWHERE ON THE SITE (' + imgWhy.length + ')'); imgWhy.forEach(x => L.push('  ' + x));
 fs.writeFileSync(path.join(OUT, 'report.txt'), L.join('\n'));
-fs.writeFileSync(path.join(OUT, 'no3d.json'), JSON.stringify(hiddenIds.map(p => ({ id: p.id, code: p.code, section: p.b + '/' + p.s, en: (p.n || {}).en || '', ar: (p.n || {}).ar || '', sp: p.sp || {} })), null, 1));
+const dupIds = new Set(dups.map(d => d[0].id));
+fs.writeFileSync(path.join(OUT, 'no3d.json'), JSON.stringify(hiddenIds.filter(p => !dupIds.has(p.id)).map(p => ({ id: p.id, code: p.code, section: p.b + '/' + p.s, en: (p.n || {}).en || '', ar: (p.n || {}).ar || '', sp: p.sp || {} })), null, 1));
 
-const patch = { products: P, added, images };
+const patch = { products: P, added, images, links: LK };
 fs.writeFileSync(path.join(OUT, 'patch.json'), JSON.stringify(patch));
 console.log('linked', links.length, 'doubtful', doubt.length, 'added', added.length, 'hidden', hiddenIds.length);
 
@@ -117,7 +133,7 @@ if (APPLY || PUBLISH) {
   const bk = '/root/archic-data-backup-' + new Date().toISOString().replace(/[:.]/g, '-');
   fs.mkdirSync(bk, { recursive: true });
   for (const f of ['draft.json', 'live.json']) fs.copyFileSync(SITE + '/data/' + f, bk + '/' + f);
-  const merge = f => { const c = JSON.parse(fs.readFileSync(SITE + '/data/' + f, 'utf8')); c.products = Object.assign({}, c.products || {}, P); c.added = added; c.images = Object.assign({}, c.images || {}, images); fs.writeFileSync(SITE + '/data/' + f, JSON.stringify(c, null, 1)); };
+  const merge = f => { const c = JSON.parse(fs.readFileSync(SITE + '/data/' + f, 'utf8')); c.products = Object.assign({}, c.products || {}, P); c.added = added; c.images = Object.assign({}, c.images || {}, images); c.links = Object.assign({}, c.links || {}, LK); fs.writeFileSync(SITE + '/data/' + f, JSON.stringify(c, null, 1)); };
   merge('draft.json'); if (PUBLISH) merge('live.json');
   console.log('backup: ' + bk + '   written: draft.json' + (PUBLISH ? ' + live.json' : ''));
 }

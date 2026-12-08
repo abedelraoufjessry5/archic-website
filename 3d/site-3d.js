@@ -1,6 +1,10 @@
 /* ARCHIC: show the product's 3D model in place of its photo on the product page. */
 (function () {
   "use strict";
+  /* 3D pictures sit whole in any frame, on the viewer's own navy */
+  var st = document.createElement("style");
+  st.textContent = 'img[src^="/3d/_t/"]{object-fit:contain!important;background:#28284f}';
+  (document.head || document.documentElement).appendChild(st);
   function current() {
     var m = /^#\/p\/([^?]+)/.exec(location.hash); if (!m) return null;
     var id = m[1]; try { id = decodeURIComponent(id); } catch (e) {}
