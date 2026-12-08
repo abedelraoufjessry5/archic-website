@@ -66,6 +66,7 @@
     document.head.appendChild(s);
   }
   function navItem() {
+    if (!document.getElementById("store-nav-css")) { var c = document.createElement("style"); c.id = "store-nav-css"; c.textContent = ".bar .ni a{white-space:nowrap}"; document.head.appendChild(c); }
     document.querySelectorAll('a[href="#/tools"]').forEach(function (a) {
       var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode || box.parentNode.querySelector('[data-store-nav]')) return;
       if (box === a && a.parentNode.querySelector('a[href="#/store"]')) return;
@@ -108,7 +109,7 @@
   document.addEventListener("input", function (e) { if (e.target.closest && e.target.closest("[data-store] .st-bar input")) { stF.q = e.target.value; var pos = e.target.selectionStart; drawStore(); var i = document.querySelector("[data-store] .st-bar input"); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (x) {} } } });
   function storeRow() {
     var m = /^#\/(archi|chic)\/?$/.exec(location.hash); if (!m) return;
-    var tile = document.querySelector("#main a.tile"); if (!tile) return;
+    var tile = document.querySelector("#main a.scard, #main a.tile"); if (!tile) return;
     var sec = tile.closest("section"); if (!sec || (sec.nextElementSibling && sec.nextElementSibling.hasAttribute("data-store-row"))) return;
     var b = m[1], seen = {}, pick = [];
     prods().forEach(function (p) { if (p.b === b && p.m3d && !seen[p.s] && pick.length < 5) { seen[p.s] = 1; pick.push(p); } });
