@@ -73,6 +73,29 @@ for (const t of three) if (!used.has(t.slug) && !twin.has(t.slug) && !(confirmed
     n: { en: t.t_en, ar: t.t_ar }, d: { en: t.d_en, ar: t.d_ar }, sp: spx, src: T(t.slug), m3d: t.slug, req: true });
 }
 
+// ---- every old product photo used elsewhere on the site (banners, tiles, covers) -> a 3D picture
+const REP = { 'archi/spot': 'FR047_08453', 'archi/linear': '01699_black-aluminium-profile-opal-cover', 'archi/facade': 'OM033_01684',
+  'archi/outdoor': '01655_black-garden-post-double-horn-arms', 'archi/drivers': 'PS008_01883', 'archi/accessories': '02036_beige-flat-y-splitter-cable-two-5pin-connectors-one-bare-leg',
+  'archi/magnetic': '02121_black-magnetic-track-4-tube-spot-bar', 'chic/chandeliers': 'B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold', 'chic/crystal': 'B4_CM128G_s-wave-crystal-fringe-pendant-120-gold',
+  'chic/wall': 'B4_WM008G_wall-lamp-blade-disc-gold', 'chic/floor': 'B4_CM130G_round-crystal-fringe-floor-lamp-d40-gold', 'chic/modern': 'B4_CM135G_gold-16-head-curved-arm-pendant' };
+const have = new Set(three.map(t => t.slug)); Object.keys(REP).forEach(k => { if (!have.has(REP[k])) delete REP[k]; });
+const BIG = s => '/3d/_t/' + s + '.webp';
+const linkOf = id => { const l = links.find(x => x[0].id === id); return l ? l[1].slug : null; };
+const secOf = id => { const p = site.find(x => x.id === id || up(x.code) === up(id)); return p ? p.b + '/' + p.s : null; };
+const byFrame = n => { const c = frameOf[n] || []; return c.length ? c[0].slug : null; };
+const images = {}, imgWhy = [];
+const ls = d => { try { return fs.readdirSync(SITE + '/img/' + d).filter(f => /\.(jpe?g|png|webp)$/i.test(f)); } catch (e) { return []; } };
+const put = (key, slug, why) => { if (slug) { images[key] = BIG(slug); imgWhy.push(key + ' -> ' + slug + '  [' + why + ']'); } else imgWhy.push(key + ' -> (left as is: no 3D to show)'); };
+for (const f of ls('')) if (/^DSC\d+/i.test(f)) { const n = parseInt(f.replace(/\D/g, ''), 10); put('img/' + f, byFrame(n) || REP['archi/spot'], byFrame(n) ? 'same photo set' : 'ARCHI spot section'); }
+for (const d of ['cat', 'catn', 'chic']) for (const f of ls(d)) { const id = f.replace(/-p\d+\.\w+$|\.\w+$/, ''); const s = linkOf(id) || REP[secOf(id)]; put('img/' + d + '/' + f, s, linkOf(id) ? 'its own 3D' : 'section ' + secOf(id)); }
+for (const f of ls('studio')) { const n = parseInt(f.replace(/\D/g, ''), 10); const s = byFrame(n); put('img/studio/' + f, s || REP['archi/spot'], s ? 'same photo set' : 'ARCHI spot section'); }
+for (const f of ls('studio2')) { const id = f.replace(/\.\w+$/, ''); const s = linkOf(id) || REP[secOf(id)]; put('img/studio2/' + f, s, linkOf(id) ? 'its own 3D' : 'section ' + secOf(id)); }
+for (const f of ls('mag')) { const m = f.match(/^p(\d{4})/); const s = m ? byFrame(parseInt(m[1], 10)) : null; put('img/mag/' + f, s || REP['archi/magnetic'], s ? 'same photo set' : 'magnetic section'); }
+const NEWSEC = { 'archi-linear': 'archi/linear', 'archi-facade': 'archi/facade', 'archi-neon': 'archi/facade', 'archi-outdoor': 'archi/outdoor', 'archi-outdoor-wall': 'archi/outdoor', 'archi-drivers': 'archi/drivers',
+  'archi-controller': 'archi/accessories', 'archi-magnetic': 'archi/magnetic', 'archi-magnetic-3': 'archi/magnetic', 'chic-chandeliers': 'chic/chandeliers', 'chic-hero': 'chic/chandeliers', 'chic-crystal': 'chic/crystal',
+  'chic-discs': 'chic/chandeliers', 'chic-wall': 'chic/wall', 'chic-modern': 'chic/modern' };
+for (const f of ls('new')) { const k = f.replace(/\.\w+$/, ''); put('img/new/' + f, REP[NEWSEC[k]], 'section ' + (NEWSEC[k] || '?')); }
+
 // ---- report
 const L = []; const nm = p => (p.n && (p.n.en || p.n.ar)) || '';
 L.push('ARCHIC: site products <-> 3D', 'site lighting products: ' + site.length + '   3D models: ' + three.length, '');
@@ -81,9 +104,11 @@ L.push('', 'SAME PRODUCT LISTED TWICE ON THE SITE: hidden, the first one keeps t
 L.push('', 'DOUBTFUL, NOT LINKED (' + doubt.length + ')'); doubt.forEach(d => L.push('  ' + d[0] + ': ' + d[1]));
 L.push('', 'NEW ON THE SITE: 3D models not on the site yet (' + added.length + ')'); added.forEach(a => L.push('  ' + a.id.padEnd(16) + a.b + '/' + a.s + '  ' + a.n.en));
 L.push('', 'HIDDEN: site products with no 3D yet (' + hiddenIds.length + ')'); hiddenIds.forEach(p => L.push('  ' + p.id.padEnd(14) + (p.b + '/' + p.s).padEnd(20) + nm(p)));
+L.push('', 'PICTURES ELSEWHERE ON THE SITE (' + imgWhy.length + ')'); imgWhy.forEach(x => L.push('  ' + x));
 fs.writeFileSync(path.join(OUT, 'report.txt'), L.join('\n'));
 fs.writeFileSync(path.join(OUT, 'no3d.json'), JSON.stringify(hiddenIds.map(p => ({ id: p.id, code: p.code, section: p.b + '/' + p.s, en: (p.n || {}).en || '', ar: (p.n || {}).ar || '', sp: p.sp || {} })), null, 1));
-const patch = { products: P, added };
+
+const patch = { products: P, added, images };
 fs.writeFileSync(path.join(OUT, 'patch.json'), JSON.stringify(patch));
 console.log('linked', links.length, 'doubtful', doubt.length, 'added', added.length, 'hidden', hiddenIds.length);
 
@@ -92,7 +117,7 @@ if (APPLY || PUBLISH) {
   const bk = '/root/archic-data-backup-' + new Date().toISOString().replace(/[:.]/g, '-');
   fs.mkdirSync(bk, { recursive: true });
   for (const f of ['draft.json', 'live.json']) fs.copyFileSync(SITE + '/data/' + f, bk + '/' + f);
-  const merge = f => { const c = JSON.parse(fs.readFileSync(SITE + '/data/' + f, 'utf8')); c.products = Object.assign({}, c.products || {}, P); c.added = added; fs.writeFileSync(SITE + '/data/' + f, JSON.stringify(c, null, 1)); };
+  const merge = f => { const c = JSON.parse(fs.readFileSync(SITE + '/data/' + f, 'utf8')); c.products = Object.assign({}, c.products || {}, P); c.added = added; c.images = Object.assign({}, c.images || {}, images); fs.writeFileSync(SITE + '/data/' + f, JSON.stringify(c, null, 1)); };
   merge('draft.json'); if (PUBLISH) merge('live.json');
   console.log('backup: ' + bk + '   written: draft.json' + (PUBLISH ? ' + live.json' : ''));
 }
