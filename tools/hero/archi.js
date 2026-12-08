@@ -34,7 +34,7 @@ const rim = new THREE.DirectionalLight(0x8fa0ff, 0.9); rim.position.set(-0.8, 0.
 // gypsum board, cut through the hole so its section shows
 const BT = 0.0125, HOLE = 0.046, Y0 = 0.0015, WALLZ = 0.42;
 const sh = new THREE.Shape();
-sh.moveTo(-0.5, 0); sh.lineTo(-HOLE, 0); sh.absarc(0, 0, HOLE, Math.PI, 0, true); sh.lineTo(0.5, 0); sh.lineTo(0.5, WALLZ); sh.lineTo(-0.5, WALLZ); sh.lineTo(-0.5, 0);
+sh.moveTo(-0.24, 0); sh.lineTo(-HOLE, 0); sh.absarc(0, 0, HOLE, Math.PI, 0, true); sh.lineTo(0.5, 0); sh.lineTo(0.5, WALLZ); sh.lineTo(-0.24, WALLZ); sh.lineTo(-0.24, 0);
 const bg = new THREE.ExtrudeGeometry(sh, { depth: BT, bevelEnabled: false, curveSegments: 64 });
 bg.rotateX(-Math.PI / 2); bg.translate(0, Y0, 0);
 // flip so the shape's +y runs to -z (behind the cut)
