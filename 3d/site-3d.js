@@ -40,7 +40,86 @@
       'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
     var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
   }
-  function tick() { swap(); hero(); }
+  /* ---------- the store: a nav item, a page of every product with «Add to cart», and a row under the ranges ---------- */
+  var AR = function () { return (document.documentElement.lang || "ar") !== "en"; };
+  var T = function (en, ar) { return AR() ? ar : en; };
+  var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
+  var Lx = function (v) { return !v ? "" : typeof v === "string" ? v : (AR() ? (v.ar || v.en) : (v.en || v.ar)) || ""; };
+  function prods() { var D = window.ARCHIC_DATA || {}; return (D.products || []).filter(function (p) { return p.b !== "archiway"; }); }
+  function nameOf(p) { var D = window.ARCHIC_DATA || {}; return Lx(p.n) || Lx(((D.fams || {})[p.f] || {}).n) || p.code || p.id; }
+  var SECN = { spot: ["Spots & downlights", "سبوت وداون لايت"], magnetic: ["Magnetic track", "المسار المغناطيسي"], linear: ["Linear", "الإنارة الخطية"], facade: ["Facade", "الواجهات"],
+    outdoor: ["Outdoor", "الخارجية"], drivers: ["Drivers", "المحوّلات"], accessories: ["Accessories", "الإكسسوارات"], chandeliers: ["Chandeliers", "الثريات"], crystal: ["Crystal", "الكريستال"],
+    wall: ["Wall brackets", "الجداريات"], floor: ["Floor & table", "الأرضية والطاولة"], modern: ["Modern 2026", "مودرن 2026"] };
+  function card(p) {
+    var img = p.src || (p.img ? "img/cat/" + p.img : "");
+    return '<div class="sc"><a class="pc" href="#/p/' + encodeURIComponent(p.id) + '"><div class="im">' + (img ? '<img loading="lazy" src="' + esc(img) + '" alt="' + esc(nameOf(p)) + '">' : "") +
+      '</div><div class="tx"><b dir="ltr">' + esc(p.code || p.id) + '</b> <span class="fam">' + esc(nameOf(p)) + '</span></div></a>' +
+      '<button type="button" class="btn cart-add sc-add" data-cart="' + esc(p.id) + '"><span>' + esc(T("Add to cart", "أضف إلى السلة")) + "</span></button></div>";
+  }
+  function css() {
+    if (document.getElementById("store-css")) return; var s = document.createElement("style"); s.id = "store-css";
+    s.textContent = ".sc{display:flex;flex-direction:column;gap:8px}.sc .pc{flex:1}.sc-add{width:100%;justify-content:center}" +
+      ".st-head{background:linear-gradient(120deg,#1f1e51,#2b2a68);color:#fff;padding:64px 0 40px}.st-head h1{margin:6px 0 8px;font-size:clamp(30px,4vw,46px)}.st-head p{opacity:.8;max-width:640px;margin:0}" +
+      ".st-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0 22px}.st-bar button{border:1px solid rgba(31,30,81,.18);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}" +
+      ".st-bar button.on{background:#1f1e51;color:#fff;border-color:#1f1e51}.st-bar input{margin-inline-start:auto;border:1px solid rgba(31,30,81,.18);border-radius:999px;padding:9px 16px;font:inherit;min-width:220px}" +
+      ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}";
+    document.head.appendChild(s);
+  }
+  function navItem() {
+    document.querySelectorAll('a[href="#/tools"]').forEach(function (a) {
+      var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode || box.parentNode.querySelector('[data-store-nav]')) return;
+      if (box === a && a.parentNode.querySelector('a[href="#/store"]')) return;
+      var n = box.cloneNode(true); n.setAttribute("data-store-nav", "1"); var l = n.matches("a") ? n : n.querySelector("a");
+      l.setAttribute("href", "#/store"); l.setAttribute("data-nav", "store"); l.classList.remove("on"); l.textContent = T("Store", "المتجر");
+      if (/^#\/store/.test(location.hash)) l.classList.add("on");
+      box.parentNode.insertBefore(n, box);
+    });
+  }
+  var stF = { b: "", s: "", q: "" };
+  function storePage() {
+    if (!/^#\/store/.test(location.hash)) return;
+    var main = document.getElementById("main"); if (!main) return;
+    if (main.querySelector("[data-store]")) return;
+    var m = /[?&]b=(archi|chic)/.exec(location.hash); if (m) stF.b = m[1];
+    css(); document.title = T("Store — ARCHIC", "المتجر — ARCHIC");
+    main.innerHTML = '<div class="view-in" data-store="1"><section class="st-head"><div class="wrap"><span class="eyebrow label" style="color:#f7941d">ARCHIC</span><h1>' + esc(T("Store", "المتجر")) + "</h1><p>" +
+      esc(T("Pick the pieces, add them to your cart, and send the order on WhatsApp. We confirm prices, availability and delivery with you there.", "اختار القطع، ضيفها عالسلة، وابعت الطلب عالواتساب. منأكّد معك الأسعار والتوفّر والتوصيل هونيك.")) +
+      '</p></div></section><section class="pad" style="padding-top:0"><div class="wrap"><div class="st-bar"></div><p class="st-n"></p><div class="pgrid st-grid"></div></div></section></div>';
+    drawStore(); window.scrollTo(0, 0);
+  }
+  function drawStore() {
+    var root = document.querySelector("[data-store]"); if (!root) return;
+    var all = prods(), bar = root.querySelector(".st-bar");
+    var secs = []; all.forEach(function (p) { if ((!stF.b || p.b === stF.b) && secs.indexOf(p.s) < 0) secs.push(p.s); });
+    var chip = function (k, v, on, label) { return '<button type="button" data-' + k + '="' + v + '" class="' + (on ? "on" : "") + '">' + esc(label) + "</button>"; };
+    bar.innerHTML = chip("b", "", !stF.b, T("All", "الكل")) + chip("b", "archi", stF.b === "archi", "ARCHI") + chip("b", "chic", stF.b === "chic", "CHIC") + '<span style="width:12px"></span>' +
+      secs.map(function (s) { var n = SECN[s] || [s, s]; return chip("s", s, stF.s === s, T(n[0], n[1])); }).join("") +
+      '<input type="search" placeholder="' + esc(T("Search a code or a name", "دوّر على كود أو اسم")) + '" value="' + esc(stF.q) + '">';
+    var q = stF.q.trim().toLowerCase();
+    var list = all.filter(function (p) { return (!stF.b || p.b === stF.b) && (!stF.s || p.s === stF.s) && (!q || (String(p.code || p.id) + " " + nameOf(p)).toLowerCase().indexOf(q) >= 0); });
+    root.querySelector(".st-n").textContent = list.length + " " + T("products", "منتج");
+    root.querySelector(".st-grid").innerHTML = list.map(card).join("");
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest("[data-store] .st-bar button"); if (!b) return;
+    if (b.hasAttribute("data-b")) { stF.b = b.getAttribute("data-b"); stF.s = ""; } else { var s = b.getAttribute("data-s"); stF.s = stF.s === s ? "" : s; }
+    drawStore();
+  });
+  document.addEventListener("input", function (e) { if (e.target.closest && e.target.closest("[data-store] .st-bar input")) { stF.q = e.target.value; var pos = e.target.selectionStart; drawStore(); var i = document.querySelector("[data-store] .st-bar input"); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (x) {} } } });
+  function storeRow() {
+    var m = /^#\/(archi|chic)\/?$/.exec(location.hash); if (!m) return;
+    var tile = document.querySelector("#main a.tile"); if (!tile) return;
+    var sec = tile.closest("section"); if (!sec || (sec.nextElementSibling && sec.nextElementSibling.hasAttribute("data-store-row"))) return;
+    var b = m[1], seen = {}, pick = [];
+    prods().forEach(function (p) { if (p.b === b && p.m3d && !seen[p.s] && pick.length < 5) { seen[p.s] = 1; pick.push(p); } });
+    prods().forEach(function (p) { if (p.b === b && p.m3d && pick.length < 5 && pick.indexOf(p) < 0) pick.push(p); });
+    css();
+    var s = document.createElement("section"); s.className = "pad st-row"; s.setAttribute("data-store-row", "1"); s.style.background = "var(--paper)";
+    s.innerHTML = '<div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Store", "المتجر")) + "</span><h2>" + esc(T("Order from the store", "اطلب من المتجر")) +
+      '</h2></div><a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div><div class="pgrid" style="margin-top:22px">' + pick.map(card).join("") + "</div></div>";
+    sec.parentNode.insertBefore(s, sec.nextSibling);
+  }
+  function tick() { swap(); hero(); navItem(); storePage(); storeRow(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
     .observe(document.documentElement, { childList: true, subtree: true });
