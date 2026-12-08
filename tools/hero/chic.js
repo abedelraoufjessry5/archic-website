@@ -72,14 +72,14 @@ function pose(t) {
     hud.innerHTML = `<div class="t">CHIC · ${AR ? 'قطع بتنحفظ بالذاكرة' : 'the pieces a room is remembered by'}</div><div class="n"><b>0${i + 1}</b>${AR ? p.ar : p.en}</div>`; }
   it.g.rotation.y = -0.5 + u * 0.12;
   const on = seg(u, 1.4, 2.6);
-  it.emit.forEach(x => x.material.emissiveIntensity = 4 * on);
+  it.emit.forEach(x => x.material.emissiveIntensity = 6 * on);
   it.sprites.children.forEach((s, k) => s.material.opacity = on * (0.55 + 0.35 * Math.sin(t * 2.2 + k)));
-  warm.intensity = 2.2 * on; warm.position.set(0, -it.h / 2 + it.w * 0.2, 0);
-  // frame the lit body (the wires run up out of the frame), seen a little from below
-  const ty = -it.h / 2 + it.w * 0.32, d = Math.max(it.w * 2.6, 1.05);
+  warm.intensity = 3.2 * on; warm.position.set(0, -it.h / 2 + it.w * 0.2, 0);
+  // frame the whole piece, canopy to body, seen a little from below
+  const d = Math.max(it.h * 2.15, it.w * 2.6, 1.1);
   const th = 0.32 + 0.1 * Math.sin(u / T * Math.PI);
-  cam.position.set(Math.sin(th) * d, ty - it.w * 0.28 + 0.05 * ease(seg(u, 0, T)), Math.cos(th) * d);
-  cam.lookAt(0, ty + it.w * 0.05, 0);
+  cam.position.set(Math.sin(th) * d, -it.h * 0.12 + 0.04 * ease(seg(u, 0, T)), Math.cos(th) * d);
+  cam.lookAt(0, -it.h * 0.04, 0);
 }
 
 function size() {

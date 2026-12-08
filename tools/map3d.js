@@ -130,7 +130,7 @@ const DESIGN = { 'img/scenes/spot-boutique.jpg': 'archi-spot.jpg', 'img/scenes/m
   // the studio shelf: each product installed in a ceiling, cut in section, from its own 3D model
   'img/scenes/feat-DSC08453.jpg': 'studio-deep-cone.jpg', 'img/scenes/feat-DSC08456.jpg': 'studio-deep-cone-below.jpg', 'img/scenes/feat-DSC08469.jpg': 'studio-wide-flange.jpg',
   'img/scenes/feat-DSC08477.jpg': 'studio-deep-frame-white.jpg', 'img/scenes/feat-DSC08578.jpg': 'studio-twin-oval.jpg', 'img/scenes/feat-DSC08529.jpg': 'studio-cob-engine.jpg' };
-for (const k in DESIGN) { try { const st = fs.statSync(DESIGN_DIR + DESIGN[k]); images[k] = '/3d/designs/' + DESIGN[k] + '?v=' + Math.round(st.mtimeMs / 1000).toString(36); imgWhy.push(k + ' -> design ' + DESIGN[k]); } catch (e) {} }
+for (const k in DESIGN) { try { const wp = DESIGN[k].replace(/\.jpg$/, '.webp'); if (fs.existsSync(DESIGN_DIR + wp)) DESIGN[k] = wp; const st = fs.statSync(DESIGN_DIR + DESIGN[k]); images[k] = '/3d/designs/' + DESIGN[k] + '?v=' + Math.round(st.mtimeMs / 1000).toString(36); imgWhy.push(k + ' -> design ' + DESIGN[k]); } catch (e) {} }
 
 // ---- report
 const L = []; const nm = p => (p.n && (p.n.en || p.n.ar)) || '';

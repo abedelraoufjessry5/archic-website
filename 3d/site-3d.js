@@ -30,7 +30,7 @@
     well.classList.add("m3d");
   }
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "2ed9b451", chic: "1714fb12" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "2ed9b451", chic: "1a1ce128" };
   // warm the hero while the splash plays, so the scene is ready the moment the page shows
   var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642", "01655_black-garden-post-double-horn-arms"],
     chic: ["B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold", "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires", "B4_CM135G_gold-16-head-curved-arm-pendant"] };
@@ -155,7 +155,11 @@
     var sc = bt.closest("[data-store-row]").querySelector(".st-scroll"); var dir = bt.classList.contains("st-next") ? 1 : -1; if (getComputedStyle(sc).direction === "rtl") dir = -dir;
     sc.scrollBy({ left: dir * sc.clientWidth * 0.8, behavior: "smooth" });
   });
-  function tick() { swap(); hero(); navItem(); storePage(); storeRow(); }
+  // the top bar goes ARCHI · CHIC · ARCHI WAY · Store · Tools · Downloads · Contact (no Products)
+  function navTrim() { var a = document.querySelector('.bar .nav .ni > a[href="#/products"]'); if (a && a.parentElement.style.display !== "none") a.parentElement.style.display = "none"; }
+  // pictures on the brand pages load straight away, not as they scroll into view
+  function eager() { if (!/^#\/(archi|chic)\/?$/.test(location.hash)) return; var l = document.querySelectorAll('#main img[loading="lazy"]'); for (var i = 0; i < l.length; i++) l[i].loading = "eager"; }
+  function tick() { swap(); hero(); navItem(); navTrim(); storePage(); storeRow(); eager(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
     .observe(document.documentElement, { childList: true, subtree: true });
