@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARCHIC CM065G Gold ring crystal-bar chandelier Ø600 3D</title>
+<title>ARCHIC CM065G Gold ring crystal-bar chandelier Ø600 · 3D</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -44,6 +44,18 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 [dir=rtl] body{font-family:Tajawal,Outfit,system-ui,sans-serif}
 @media (max-width:560px){.bar button{padding:0 14px;font-size:13px}.cap span{display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+#b-info{display:inline-flex;align-items:center;gap:6px}
+.info{position:fixed;inset-block-start:calc(clamp(14px,3vw,28px) + 62px);inset-inline-start:clamp(14px,3vw,32px);width:min(340px,calc(100vw - 28px));max-height:calc(100vh - 210px);overflow:auto;background:rgba(20,21,51,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(249,249,249,.14);border-radius:14px;padding:14px 16px;font-size:13.5px;line-height:1.6;z-index:3}
+.info[hidden]{display:none}
+.info p{margin:0 0 10px}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin:0;font-size:12.5px}
+.info dt{color:var(--muted)}.info dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.bg-light .info{background:rgba(255,255,255,.85);border-color:rgba(57,62,60,.18)}
+.ui-0 .info{display:none}
+[dir=rtl] .info dd{text-align:right}
+@media (max-width:700px){.cap{inset-inline-end:128px}}
+@media (max-width:700px){.info{inset-block-start:auto;inset-block-end:calc(clamp(12px,3vw,26px) + 112px);inset-inline:14px;width:auto;max-height:40vh}}
 </style>
 <script>
 (function(){var q=new URLSearchParams(location.search),r=document.documentElement;
@@ -59,6 +71,7 @@ if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
   <b data-en="Gold ring crystal-bar chandelier Ø600" data-ar="ثريا حلقة ذهبية بقضبان كريستال Ø600">Gold ring crystal-bar chandelier Ø600</b>
   <span data-en="CM065G · drag to turn, scroll to zoom" data-ar="CM065G · اسحب للتدوير، مرّر للتكبير">CM065G · drag to turn, scroll to zoom</span>
 </div>
+<aside id="info" class="info" hidden aria-label="Product details"><p data-en="Gold ring crystal-bar chandelier Ø600, with built-in LED lighting (6 × 6W+20W, warm white 3000K). Made of metal + crystal." data-ar="ثريا حلقة ذهبية بقضبان كريستال Ø600، بإنارة LED مدمجة (6 × 6W+20W، أبيض دافئ 3000K). مصنوعة من المعدن والكريستال.">Gold ring crystal-bar chandelier Ø600, with built-in LED lighting (6 × 6W+20W, warm white 3000K). Made of metal + crystal.</p><dl><dt data-en="Code" data-ar="الرمز">Code</dt><dd dir="ltr">CM065G</dd><dt data-en="Power" data-ar="القدرة">Power</dt><dd dir="ltr">6 × 6W+20W</dd><dt data-en="Colour temperature" data-ar="درجة اللون">Colour temperature</dt><dd dir="ltr">3000K</dd><dt data-en="Size" data-ar="المقاس">Size</dt><dd dir="ltr">Ø600 × H1200</dd><dt data-en="LED chips" data-ar="شرائح LED">LED chips</dt><dd dir="ltr">Osram</dd><dt data-en="Material" data-ar="المادة">Material</dt><dd dir="ltr">Metal + crystal</dd></dl></aside>
 <nav class="bar" aria-label="Viewer controls">
   <button id="b-show" aria-pressed="true" data-en="Showcase" data-ar="عرض تلقائي">Showcase</button>
   <button id="b-light" aria-pressed="false" data-en="Light on" data-ar="تشغيل الإنارة">Light on</button>
@@ -69,6 +82,9 @@ if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
     <button data-k="4000" aria-pressed="false">4000K</button>
     <button data-k="6000" aria-pressed="false">6000K</button>
   </div>
+  
+  
+  <button id="b-info" aria-pressed="false" data-en="Details" data-ar="التفاصيل">Details</button>
 </nav>
 <script>
 (function(){if(document.documentElement.lang!=='ar')return;document.querySelectorAll('[data-ar]').forEach(function(e){e.textContent=e.getAttribute('data-ar')});})();
@@ -80,5 +96,9 @@ fetch('model.glb').then(function(r){if(!r.ok)throw r.status;return r.blob()}).th
 </script>
 
 <script>(function(){if(window.top!==window||/capture=1|ui=0/.test(location.search))return;var a=document.createElement("a");a.href="../"+(document.documentElement.lang==="ar"?"?lang=ar":"");a.textContent=document.documentElement.lang==="ar"?"← كل المنتجات":"← All products";a.style.cssText="position:fixed;top:14px;inset-inline-end:16px;z-index:5;color:#F9F9F9;font:13px Outfit,Tajawal,system-ui,sans-serif;text-decoration:none;border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 12px;background:rgba(31,33,74,.6)";document.body.appendChild(a)})();</script>
+<script>(function(){var b=document.getElementById('b-info'),p=document.getElementById('info');if(!b||!p)return;
+function set(o){p.hidden=!o;b.setAttribute('aria-pressed',o?'true':'false')}
+set(window.matchMedia('(min-width:900px)').matches&&!/capture=1|ui=0/.test(location.search));
+b.addEventListener('click',function(){set(p.hidden)});})();</script>
 </body>
 </html>
