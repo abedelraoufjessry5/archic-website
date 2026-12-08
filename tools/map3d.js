@@ -121,6 +121,9 @@ const DESIGN_DIR = '/var/www/archic-3d/designs/';
 const DESIGN = { 'img/scenes/spot-boutique.jpg': 'archi-spot.jpg', 'img/scenes/mag-kitchen.jpg': 'archi-magnetic.jpg', 'img/scenes/linear-corridor.jpg': 'archi-linear.jpg',
   'img/scenes/facade-villa.jpg': 'archi-facade.jpg', 'img/scenes/garden.jpg': 'archi-outdoor.jpg',
   'img/scenes/sec-drivers.jpg': 'archi-drivers.jpg', 'img/scenes/sec-accessories.jpg': 'archi-accessories.jpg',
+  // CHIC range tiles: each piece in a room, from its own 3D model
+  'img/scenes/chic-dining.jpg': 'chic-chandeliers.jpg', 'img/scenes/chic-crystal2.jpg': 'chic-crystal.jpg', 'img/scenes/chic-wall.jpg': 'chic-wall.jpg',
+  'img/scenes/chic-floor.jpg': 'chic-floor.jpg', 'img/scenes/chic-lobby.jpg': 'chic-modern.jpg',
   // the studio shelf: each product installed in a ceiling, cut in section, from its own 3D model
   'img/scenes/feat-DSC08453.jpg': 'studio-deep-cone.jpg', 'img/scenes/feat-DSC08456.jpg': 'studio-deep-cone-below.jpg', 'img/scenes/feat-DSC08469.jpg': 'studio-wide-flange.jpg',
   'img/scenes/feat-DSC08477.jpg': 'studio-deep-frame-white.jpg', 'img/scenes/feat-DSC08578.jpg': 'studio-twin-oval.jpg', 'img/scenes/feat-DSC08529.jpg': 'studio-cob-engine.jpg' };
