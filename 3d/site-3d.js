@@ -66,7 +66,7 @@
       ".st-six{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media (max-width:760px){.st-six{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.st-cat{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f7941d;margin-bottom:4px}" +
       ".st-scroll{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:20px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}.st-scroll .sc{flex:0 0 210px;scroll-snap-align:start}.st-scroll .pc .tx{padding:10px 12px}.st-scroll .pc .tx b{font-size:13px}.st-scroll .pc .fam{font-size:12.5px}.st-scroll .sc-add{padding:9px 10px;font-size:13px}" +
       ".st-nav{display:flex;align-items:center;gap:8px}.st-nav button{width:38px;height:38px;border-radius:50%;border:1px solid rgba(31,30,81,.2);background:#fff;font-size:20px;line-height:1;cursor:pointer;color:#1f1e51}.st-nav .more{margin-inline-start:10px}@media (max-width:760px){.st-scroll .sc{flex-basis:46%}}" +
-      ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}";
+      ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}.st-mini .st-scroll .sc{flex:0 0 180px}@media (max-width:640px){.st-mini .st-scroll .sc{flex:0 0 40%}}";
     document.head.appendChild(s);
   }
   function navItem() {
@@ -111,21 +111,34 @@
     drawStore();
   });
   document.addEventListener("input", function (e) { if (e.target.closest && e.target.closest("[data-store] .st-bar input")) { stF.q = e.target.value; var pos = e.target.selectionStart; drawStore(); var i = document.querySelector("[data-store] .st-bar input"); if (i) { i.focus(); try { i.setSelectionRange(pos, pos); } catch (x) {} } } });
+  function stRowHTML(kind, b, pick) {
+    var mini = kind === "ranges";
+    return '<section class="pad st-row' + (mini ? " st-mini" : "") + '" data-store-row="' + kind + '" style="background:var(--paper)"><div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Store", "المتجر")) + "</span><h2>" +
+      esc(mini ? T("One from each range", "قطعة من كل فئة") : T("Order from the store", "اطلب من المتجر")) +
+      '</h2></div><div class="st-nav"><button type="button" class="st-prev" aria-label="' + esc(T("Previous", "السابق")) + '">‹</button><button type="button" class="st-next" aria-label="' + esc(T("Next", "التالي")) + '">›</button>' +
+      '<a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div></div><div class="st-scroll">' + pick.map(function (p) { return card(p, true); }).join("") + "</div></div></section>";
+  }
+  function insertAfter(sec, html) { var d = document.createElement("div"); d.innerHTML = html; var n = d.firstChild; sec.parentNode.insertBefore(n, sec.nextSibling); }
   function storeRow() {
     var m = /^#\/(archi|chic)\/?$/.exec(location.hash); if (!m) return;
-    if (document.querySelector("#main [data-store-row]")) return;
-    var tile = document.querySelector("#main a.scard, #main a.tile"); if (!tile) return;
-    // after the studio shelf (ARCHI) or the showroom mosaic (CHIC); after the ranges if neither is drawn
-    var sec = tile.closest("section"); if (!sec) return;
-    var b = m[1], pick = [];
+    var b = m[1];
     var ORDER = b === "archi" ? ["spot", "magnetic", "linear", "facade", "outdoor", "drivers", "accessories"] : ["chandeliers", "crystal", "wall", "floor", "modern"];
-    for (var round = 0; round < 2; round++) ORDER.forEach(function (s) { var p = prods().filter(function (x) { return x.b === b && x.s === s && x.m3d && pick.indexOf(x) < 0; })[0]; if (p) pick.push(p); });
+    var of = function (cat) { return prods().filter(function (x) { return x.b === b && x.s === cat && x.m3d; }); };
+    // the main row: first two pieces of each range, under the studio shelf (ARCHI) or the showroom mosaic (CHIC)
+    var main = [];
+    for (var round = 0; round < 2; round++) ORDER.forEach(function (c) { var p = of(c).filter(function (x) { return main.indexOf(x) < 0; })[0]; if (p) main.push(p); });
+    var tile = document.querySelector("#main a.scard, #main a.tile");
+    var ranges = tile && tile.closest("section");
+    var deep = document.querySelector("#main .shelf, #main .mosaic"); deep = deep && deep.closest("section");
+    if (!ranges && !deep) return;
     css();
-    var s = document.createElement("section"); s.className = "pad st-row"; s.setAttribute("data-store-row", "1"); s.style.background = "var(--paper)";
-    s.innerHTML = '<div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Store", "المتجر")) + "</span><h2>" + esc(T("Order from the store", "اطلب من المتجر")) +
-      '</h2></div><div class="st-nav"><button type="button" class="st-prev" aria-label="' + esc(T("Previous", "السابق")) + '">‹</button><button type="button" class="st-next" aria-label="' + esc(T("Next", "التالي")) + '">›</button>' +
-      '<a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div></div><div class="st-scroll">' + pick.map(function (p) { return card(p, true); }).join("") + "</div></div>";
-    sec.parentNode.insertBefore(s, sec.nextSibling);
+    // one piece from each range, right under the ranges; a different piece from the main row where the range has one
+    if (ranges && !document.querySelector('#main [data-store-row="ranges"]')) {
+      var one = [];
+      ORDER.forEach(function (c) { var l = of(c), p = l.filter(function (x) { return main.indexOf(x) < 0; })[0] || l[0]; if (p) one.push(p); });
+      if (one.length) insertAfter(ranges, stRowHTML("ranges", b, one));
+    }
+    if (deep && !document.querySelector('#main [data-store-row="main"]')) insertAfter(deep, stRowHTML("main", b, main));
   }
   document.addEventListener("click", function (e) {
     var bt = e.target.closest && e.target.closest("[data-store-row] .st-prev, [data-store-row] .st-next"); if (!bt) return;
