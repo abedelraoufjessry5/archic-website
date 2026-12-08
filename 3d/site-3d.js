@@ -1,0 +1,24 @@
+/* ARCHIC: show the product's 3D model in place of its photo on the product page. */
+(function () {
+  "use strict";
+  function current() {
+    var m = /^#\/p\/([^?]+)/.exec(location.hash); if (!m) return null;
+    var id = m[1]; try { id = decodeURIComponent(id); } catch (e) {}
+    var D = window.ARCHIC_DATA; if (!D || !D.products) return null;
+    for (var i = 0; i < D.products.length; i++) if (D.products[i].id === id) return D.products[i];
+    return null;
+  }
+  function swap() {
+    var p = current(); if (!p || !p.m3d) return;
+    var well = document.querySelector(".pwell"); if (!well || well.getAttribute("data-m3d") === p.m3d) return;
+    well.setAttribute("data-m3d", p.m3d);
+    var ar = (document.documentElement.lang || "ar") !== "en";
+    well.innerHTML = '<iframe src="/3d/' + encodeURIComponent(p.m3d) + '/?embed=1' + (ar ? "&lang=ar" : "") +
+      '" title="3D" loading="lazy" allow="fullscreen" style="display:block;width:100%;height:100%;min-height:420px;border:0;border-radius:inherit;background:#1F214A"></iframe>';
+    well.classList.add("m3d");
+  }
+  var t = null;
+  new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; swap(); }, 60); })
+    .observe(document.documentElement, { childList: true, subtree: true });
+  addEventListener("hashchange", swap); swap();
+})();

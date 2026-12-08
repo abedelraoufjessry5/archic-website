@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARCHIC PS011 LED power supply 24V 800W · 3D</title>
+<title>ARCHIC LED power supply, metal case · 3D</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -53,6 +53,7 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 .info dt{color:var(--muted)}.info dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .bg-light .info{background:rgba(255,255,255,.85);border-color:rgba(57,62,60,.18)}
 .ui-0 .info{display:none}
+.embed .cap,.embed #info,.embed #b-info{display:none}
 [dir=rtl] .info dd{text-align:right}
 @media (max-width:700px){.cap{inset-inline-end:128px}}
 @media (max-width:700px){.info{inset-block-start:auto;inset-block-end:calc(clamp(12px,3vw,26px) + 112px);inset-inline:14px;width:auto;max-height:40vh}}
@@ -62,16 +63,17 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 r.classList.add('bg-'+(q.get('bg')||'navy'));if(q.get('ui')==='0'||q.get('capture')==='1')r.classList.add('ui-0');
 if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
 </script>
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed')</script>
 </head>
 <body>
 <div id="dim"></div>
 <div id="stage" aria-label="3D model: Power supply 24V 800W, PS011. Drag to rotate."></div>
 <div id="load" data-en="Loading 3D model…" data-ar="جارٍ تحميل المجسّم…">Loading 3D model…</div>
 <div class="cap">
-  <b data-en="LED power supply 24V 800W" data-ar="مزوّد طاقة LED ‏24V ‏800W">LED power supply 24V 800W</b>
+  <b data-en="LED power supply, metal case" data-ar="مزوّد طاقة LED بعلبة معدنية">LED power supply, metal case</b>
   <span data-en="PS011 · drag to turn, scroll to zoom" data-ar="PS011 · اسحب للتدوير، مرّر للتكبير">PS011 · drag to turn, scroll to zoom</span>
 </div>
-<aside id="info" class="info" hidden aria-label="Product details"><p data-en="24V LED power supply rated 800W, for LED strips, profiles and other 24V lighting." data-ar="مزوّد طاقة LED بجهد 24V وقدرة 800W، لأشرطة الـLED والبروفايلات وكل إنارة تعمل على 24V.">24V LED power supply rated 800W, for LED strips, profiles and other 24V lighting.</p><dl><dt data-en="Code" data-ar="الرمز">Code</dt><dd dir="ltr">PS011</dd><dt data-en="Output power" data-ar="القدرة">Output power</dt><dd dir="ltr">800W</dd><dt data-en="Output voltage" data-ar="جهد الخرج">Output voltage</dt><dd dir="ltr">24V</dd></dl></aside>
+<aside id="info" class="info" hidden aria-label="Product details"><p data-en="A 24V LED power supply in a perforated metal case." data-ar="مزوّد طاقة LED بجهد 24V في علبة معدنية مثقّبة.">A 24V LED power supply in a perforated metal case.</p></aside>
 <nav class="bar" aria-label="Viewer controls">
   <button id="b-show" aria-pressed="true" data-en="Showcase" data-ar="عرض تلقائي">Showcase</button>
   <button id="b-light" aria-pressed="false" data-en="Light on" data-ar="تشغيل الإنارة">Light on</button>
@@ -82,6 +84,7 @@ if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
     <button data-k="4000" aria-pressed="false">4000K</button>
     <button data-k="6000" aria-pressed="false">6000K</button>
   </div>
+  
   
   
   <button id="b-info" aria-pressed="false" data-en="Details" data-ar="التفاصيل">Details</button>

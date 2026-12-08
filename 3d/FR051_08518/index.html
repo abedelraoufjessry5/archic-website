@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ARCHIC FR051 Downlight frame, round, sandy white · 3D</title>
+<title>ARCHIC Round downlight frame, white, ARCHI · 3D</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -53,6 +53,7 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 .info dt{color:var(--muted)}.info dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .bg-light .info{background:rgba(255,255,255,.85);border-color:rgba(57,62,60,.18)}
 .ui-0 .info{display:none}
+.embed .cap,.embed #info,.embed #b-info{display:none}
 [dir=rtl] .info dd{text-align:right}
 @media (max-width:700px){.cap{inset-inline-end:128px}}
 @media (max-width:700px){.info{inset-block-start:auto;inset-block-end:calc(clamp(12px,3vw,26px) + 112px);inset-inline:14px;width:auto;max-height:40vh}}
@@ -62,16 +63,17 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 r.classList.add('bg-'+(q.get('bg')||'navy'));if(q.get('ui')==='0'||q.get('capture')==='1')r.classList.add('ui-0');
 if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
 </script>
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed')</script>
 </head>
 <body>
 <div id="dim"></div>
 <div id="stage" aria-label="3D model: Downlight frame, FR051 · H801L-RD · sandy white. Drag to rotate."></div>
 <div id="load" data-en="Loading 3D model…" data-ar="جارٍ تحميل المجسّم…">Loading 3D model…</div>
 <div class="cap">
-  <b data-en="Downlight frame, round, sandy white" data-ar="إطار سبوت غاطس دائري، أبيض رملي">Downlight frame, round, sandy white</b>
+  <b data-en="Round downlight frame, white, ARCHI" data-ar="إطار سبوت دائري أبيض، ARCHI">Round downlight frame, white, ARCHI</b>
   <span data-en="FR051 · H801L-RD · sandy white · drag to turn, scroll to zoom" data-ar="FR051 · H801L-RD · أبيض رملي · اسحب للتدوير، مرّر للتكبير">FR051 · H801L-RD · sandy white · drag to turn, scroll to zoom</span>
 </div>
-<aside id="info" class="info" hidden aria-label="Product details"><p data-en="Recessed downlight frame, round, finish: sandy white. Factory model H801L-RD." data-ar="إطار سبوت غاطس دائري، اللون: أبيض رملي. موديل المصنع H801L-RD.">Recessed downlight frame, round, finish: sandy white. Factory model H801L-RD.</p><dl><dt data-en="Code" data-ar="الرمز">Code</dt><dd dir="ltr">FR051</dd><dt data-en="Factory model" data-ar="موديل المصنع">Factory model</dt><dd dir="ltr">H801L-RD</dd><dt data-en="Finish" data-ar="اللون">Finish</dt><dd dir="ltr">sandy white</dd></dl></aside>
+<aside id="info" class="info" hidden aria-label="Product details"><p data-en="A round white recessed downlight frame with the ARCHI mark and spring clips." data-ar="إطار سبوت غاطس دائري أبيض عليه شعار ARCHI، بنوابض تثبيت.">A round white recessed downlight frame with the ARCHI mark and spring clips.</p></aside>
 <nav class="bar" aria-label="Viewer controls">
   <button id="b-show" aria-pressed="true" data-en="Showcase" data-ar="عرض تلقائي">Showcase</button>
   <button id="b-light" aria-pressed="false" data-en="Light on" data-ar="تشغيل الإنارة">Light on</button>
@@ -82,6 +84,7 @@ if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
     <button data-k="4000" aria-pressed="false">4000K</button>
     <button data-k="6000" aria-pressed="false">6000K</button>
   </div>
+  
   
   
   <button id="b-info" aria-pressed="false" data-en="Details" data-ar="التفاصيل">Details</button>

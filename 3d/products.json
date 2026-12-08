@@ -3122,92 +3122,30 @@
 {
 "slug": "CM061G_01441",
 "title": "ARCHIC CM061G Gold disc ring chandelier Ø600 3D",
-"en": "Gold disc ring chandelier Ø600",
-"ar": "ثريا حلقة أقراص ذهبية Ø600",
+"en": "Hammered gold disc ring chandelier",
+"ar": "ثريا حلقة أقراص ذهبية مطروقة",
 "spec": "CM061G",
 "code": "CM061G",
 "glb_kb": 1931,
 "hang": false,
 "stand": false,
-"d_en": "Gold disc ring chandelier Ø600, with built-in LED lighting (12 × 4W, warm white 3000K). Made of metal + glass.",
-"d_ar": "ثريا حلقة أقراص ذهبية Ø600، بإنارة LED مدمجة (12 × 4W، أبيض دافئ 3000K). مصنوعة من المعدن والزجاج.",
-"specs": [
-[
-"Code",
-"الرمز",
-"CM061G"
-],
-[
-"Power",
-"القدرة",
-"12 × 4W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3000K"
-],
-[
-"Size",
-"المقاس",
-"Ø600 × H1200"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-],
-[
-"Material",
-"المادة",
-"Metal + glass"
-]
-]
+"d_en": "A ring chandelier of hammered gold discs, hung from a round canopy.",
+"d_ar": "ثريا حلقية من أقراص ذهبية مطروقة، معلّقة من قاعدة سقف دائرية.",
+"specs": []
 },
 {
 "slug": "CM062G_01444",
 "title": "ARCHIC CM062G Gold disc ring chandelier Ø600 3D",
-"en": "Gold disc ring chandelier Ø600",
-"ar": "ثريا حلقة أقراص ذهبية Ø600",
+"en": "Hammered gold disc ring chandelier, open ring",
+"ar": "ثريا حلقة أقراص ذهبية مطروقة، حلقة مفتوحة",
 "spec": "CM062G",
 "code": "CM062G",
 "glb_kb": 1849,
 "hang": false,
 "stand": false,
-"d_en": "Gold disc ring chandelier Ø600, with built-in LED lighting (8 × 4W, warm white 3000K). Made of metal + glass.",
-"d_ar": "ثريا حلقة أقراص ذهبية Ø600، بإنارة LED مدمجة (8 × 4W، أبيض دافئ 3000K). مصنوعة من المعدن والزجاج.",
-"specs": [
-[
-"Code",
-"الرمز",
-"CM062G"
-],
-[
-"Power",
-"القدرة",
-"8 × 4W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3000K"
-],
-[
-"Size",
-"المقاس",
-"Ø600 × H1200"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-],
-[
-"Material",
-"المادة",
-"Metal + glass"
-]
-]
+"d_en": "A ring chandelier of spaced hammered gold discs, hung from a round canopy.",
+"d_ar": "ثريا حلقية من أقراص ذهبية مطروقة متباعدة، معلّقة من قاعدة سقف دائرية.",
+"specs": []
 },
 {
 "slug": "CM063G_01447",
@@ -3257,212 +3195,72 @@
 {
 "slug": "CM065G_01485",
 "title": "ARCHIC CM065G Gold ring crystal-bar chandelier Ø600 3D",
-"en": "Gold ring crystal-bar chandelier Ø600",
-"ar": "ثريا حلقة ذهبية بقضبان كريستال Ø600",
+"en": "Gold ring chandelier with U crystal bars",
+"ar": "ثريا حلقة ذهبية بقضبان كريستال على شكل U",
 "spec": "CM065G",
 "code": "CM065G",
 "glb_kb": 224,
 "hang": false,
 "stand": false,
-"d_en": "Gold ring crystal-bar chandelier Ø600, with built-in LED lighting (6 × 6W+20W, warm white 3000K). Made of metal + crystal.",
-"d_ar": "ثريا حلقة ذهبية بقضبان كريستال Ø600، بإنارة LED مدمجة (6 × 6W+20W، أبيض دافئ 3000K). مصنوعة من المعدن والكريستال.",
-"specs": [
-[
-"Code",
-"الرمز",
-"CM065G"
-],
-[
-"Power",
-"القدرة",
-"6 × 6W+20W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3000K"
-],
-[
-"Size",
-"المقاس",
-"Ø600 × H1200"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-],
-[
-"Material",
-"المادة",
-"Metal + crystal"
-]
-]
+"d_en": "A gold ring chandelier with U-shaped crystal bars.",
+"d_ar": "ثريا حلقة ذهبية بقضبان كريستال على شكل حرف U.",
+"specs": []
 },
 {
 "slug": "CM072G_01452",
 "title": "ARCHIC CM072G Gold disc light L260 3D",
-"en": "Gold disc light L260",
-"ar": "إنارة أقراص ذهبية L260",
+"en": "Hammered gold disc light",
+"ar": "إضاءة قرص ذهبي مطروق",
 "spec": "CM072G",
 "code": "CM072G",
 "glb_kb": 1464,
 "hang": false,
 "stand": false,
-"d_en": "Gold disc light L260, with built-in LED lighting (2 × 4W, warm white 3000K). Made of metal + glass.",
-"d_ar": "إنارة أقراص ذهبية L260، بإنارة LED مدمجة (2 × 4W، أبيض دافئ 3000K). مصنوعة من المعدن والزجاج.",
-"specs": [
-[
-"Code",
-"الرمز",
-"CM072G"
-],
-[
-"Power",
-"القدرة",
-"2 × 4W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3000K"
-],
-[
-"Size",
-"المقاس",
-"L260 × H75"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-],
-[
-"Material",
-"المادة",
-"Metal + glass"
-]
-]
+"d_en": "A single hammered gold disc light with a glass centre.",
+"d_ar": "إضاءة من قرص ذهبي مطروق واحد بوسط زجاجي.",
+"specs": []
 },
 {
 "slug": "DL001W_01546",
 "title": "ARCHIC DL001W COB downlight 12W 3D",
-"en": "COB downlight 12W",
-"ar": "داونلايت COB ‏12W",
+"en": "COB downlight drum, white, black inside",
+"ar": "داونلايت COB أسطواني أبيض وأسود من الداخل",
 "spec": "DL001W",
 "code": "DL001W",
 "glb_kb": 83,
 "hang": false,
 "stand": false,
-"d_en": "COB downlight, 12W, 3 colour temperatures, Osram chips, white + matt black finish.",
-"d_ar": "داونلايت COB، 12W، بثلاث درجات لون، بشرائح Osram، لون أبيض + أسود مطفي.",
-"specs": [
-[
-"Code",
-"الرمز",
-"DL001W"
-],
-[
-"Power",
-"القدرة",
-"12W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3 CCT"
-],
-[
-"Size",
-"المقاس",
-"75 × 83mm"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-]
-]
+"d_en": "A round white COB downlight drum, black inside.",
+"d_ar": "داونلايت COB أسطواني أبيض، أسود من الداخل.",
+"specs": []
 },
 {
 "slug": "DL002B_01559",
 "title": "ARCHIC DL002B COB downlight 18W 3D",
-"en": "COB downlight 18W",
-"ar": "داونلايت COB ‏18W",
+"en": "COB downlight drum, black, black chrome reflector",
+"ar": "داونلايت COB أسطواني أسود بعاكس كروم أسود",
 "spec": "DL002B",
 "code": "DL002B",
 "glb_kb": 83,
 "hang": false,
 "stand": false,
-"d_en": "COB downlight, 18W, 3 colour temperatures, Osram chips, black + black chrome finish.",
-"d_ar": "داونلايت COB، 18W، بثلاث درجات لون، بشرائح Osram، لون أسود + كروم أسود.",
-"specs": [
-[
-"Code",
-"الرمز",
-"DL002B"
-],
-[
-"Power",
-"القدرة",
-"18W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3 CCT"
-],
-[
-"Size",
-"المقاس",
-"96 × 95mm"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-]
-]
+"d_en": "A round black COB downlight drum with a black chrome reflector.",
+"d_ar": "داونلايت COB أسطواني أسود بعاكس من الكروم الأسود.",
+"specs": []
 },
 {
 "slug": "DL003_01962",
 "title": "ARCHIC DL003 COB downlight 22W 3D",
-"en": "COB downlight 22W",
-"ar": "داونلايت COB ‏22W",
+"en": "COB downlight drum, black, black chrome reflector",
+"ar": "داونلايت COB أسطواني أسود بعاكس كروم أسود",
 "spec": "DL003",
 "code": "DL003",
 "glb_kb": 83,
 "hang": false,
 "stand": false,
-"d_en": "COB downlight, 22W, 3 colour temperatures, Osram chips, black + black chrome finish.",
-"d_ar": "داونلايت COB، 22W، بثلاث درجات لون، بشرائح Osram، لون أسود + كروم أسود.",
-"specs": [
-[
-"Code",
-"الرمز",
-"DL003"
-],
-[
-"Power",
-"القدرة",
-"22W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3 CCT"
-],
-[
-"Size",
-"المقاس",
-"118 × 110mm"
-],
-[
-"LED chips",
-"شرائح LED",
-"Osram"
-]
-]
+"d_en": "A round black COB downlight drum with a black chrome reflector.",
+"d_ar": "داونلايت COB أسطواني أسود بعاكس من الكروم الأسود.",
+"specs": []
 },
 {
 "slug": "DL005B_01530",
@@ -3772,32 +3570,16 @@
 {
 "slug": "FR041_08467",
 "title": "ARCHIC FR041 Downlight frame 3D",
-"en": "Downlight frame, round, black chrome + black",
-"ar": "إطار سبوت غاطس دائري، كروم أسود + أسود",
+"en": "Round downlight frame, black, wide flange",
+"ar": "إطار سبوت دائري أسود بحافة عريضة",
 "spec": "FR041 · H 505P RD · black chrome + black",
 "code": "FR041",
 "glb_kb": 353,
 "hang": false,
 "stand": false,
-"d_en": "Recessed downlight frame, round, finish: black chrome + black. Factory model H 505P RD.",
-"d_ar": "إطار سبوت غاطس دائري، اللون: كروم أسود + أسود. موديل المصنع H 505P RD.",
-"specs": [
-[
-"Code",
-"الرمز",
-"FR041"
-],
-[
-"Factory model",
-"موديل المصنع",
-"H 505P RD"
-],
-[
-"Finish",
-"اللون",
-"black chrome + black"
-]
-]
+"d_en": "A round black recessed downlight frame with a wide flange, a black reflector and spring clips.",
+"d_ar": "إطار سبوت غاطس دائري أسود بحافة عريضة وعاكس أسود ونوابض تثبيت.",
+"specs": []
 },
 {
 "slug": "FR041_08567",
@@ -3832,92 +3614,44 @@
 {
 "slug": "FR047_08453",
 "title": "ARCHIC FR047 Downlight frame 3D",
-"en": "Downlight frame, round, black",
-"ar": "إطار سبوت غاطس دائري، أسود",
+"en": "Deep cone downlight frame, black",
+"ar": "إطار داونلايت بمخروط عميق، أسود",
 "spec": "FR047 · H905 RD · black",
 "code": "FR047",
 "glb_kb": 2065,
 "hang": false,
 "stand": false,
-"d_en": "Recessed downlight frame, round, finish: black. Factory model H905 RD.",
-"d_ar": "إطار سبوت غاطس دائري، اللون: أسود. موديل المصنع H905 RD.",
-"specs": [
-[
-"Code",
-"الرمز",
-"FR047"
-],
-[
-"Factory model",
-"موديل المصنع",
-"H905 RD"
-],
-[
-"Finish",
-"اللون",
-"black"
-]
-]
+"d_en": "A black recessed downlight frame with a deep cone and wire spring clips.",
+"d_ar": "إطار داونلايت غاطس أسود بمخروط عميق ونوابض سلكية.",
+"specs": []
 },
 {
 "slug": "FR050_08497",
 "title": "ARCHIC FR050 Downlight frame 3D",
-"en": "Downlight frame, square, sandy white",
-"ar": "إطار سبوت غاطس مربّع، أبيض رملي",
+"en": "Square downlight frame, white",
+"ar": "إطار سبوت مربّع أبيض",
 "spec": "FR050 · H201-SQ · sandy white",
 "code": "FR050",
 "glb_kb": 599,
 "hang": false,
 "stand": false,
-"d_en": "Recessed downlight frame, square, finish: sandy white. Factory model H201-SQ.",
-"d_ar": "إطار سبوت غاطس مربّع، اللون: أبيض رملي. موديل المصنع H201-SQ.",
-"specs": [
-[
-"Code",
-"الرمز",
-"FR050"
-],
-[
-"Factory model",
-"موديل المصنع",
-"H201-SQ"
-],
-[
-"Finish",
-"اللون",
-"sandy white"
-]
-]
+"d_en": "A square white recessed downlight frame with spring clips.",
+"d_ar": "إطار سبوت غاطس مربّع أبيض بنوابض تثبيت.",
+"specs": []
 },
 {
 "slug": "FR051_08518",
 "title": "ARCHIC FR051 Downlight frame 3D",
-"en": "Downlight frame, round, sandy white",
-"ar": "إطار سبوت غاطس دائري، أبيض رملي",
+"en": "Round downlight frame, white, ARCHI",
+"ar": "إطار سبوت دائري أبيض، ARCHI",
 "spec": "FR051 · H801L-RD · sandy white",
 "code": "FR051",
 "glb_kb": 345,
 "hang": false,
 "stand": false,
-"d_en": "Recessed downlight frame, round, finish: sandy white. Factory model H801L-RD.",
-"d_ar": "إطار سبوت غاطس دائري، اللون: أبيض رملي. موديل المصنع H801L-RD.",
-"specs": [
-[
-"Code",
-"الرمز",
-"FR051"
-],
-[
-"Factory model",
-"موديل المصنع",
-"H801L-RD"
-],
-[
-"Finish",
-"اللون",
-"sandy white"
-]
-]
+"d_en": "A round white recessed downlight frame with the ARCHI mark and spring clips.",
+"d_ar": "إطار سبوت غاطس دائري أبيض عليه شعار ARCHI، بنوابض تثبيت.",
+"specs": []
 },
 {
 "slug": "FR053_08507",
@@ -4042,32 +3776,16 @@
 {
 "slug": "FR058_08513",
 "title": "ARCHIC FR058 Downlight frame 3D",
-"en": "Downlight frame, round, matt black + white",
-"ar": "إطار سبوت غاطس دائري، أسود مطفي + أبيض",
+"en": "Round downlight frame, white, black inside",
+"ar": "إطار سبوت دائري أبيض وأسود من الداخل",
 "spec": "FR058 · WPD-220RD · matt black + white",
 "code": "FR058",
 "glb_kb": 504,
 "hang": false,
 "stand": false,
-"d_en": "Recessed downlight frame, round, finish: matt black + white. Factory model WPD-220RD.",
-"d_ar": "إطار سبوت غاطس دائري، اللون: أسود مطفي + أبيض. موديل المصنع WPD-220RD.",
-"specs": [
-[
-"Code",
-"الرمز",
-"FR058"
-],
-[
-"Factory model",
-"موديل المصنع",
-"WPD-220RD"
-],
-[
-"Finish",
-"اللون",
-"matt black + white"
-]
-]
+"d_en": "A round white recessed downlight frame, black inside, with spring clips.",
+"d_ar": "إطار سبوت غاطس دائري أبيض، أسود من الداخل، بنوابض تثبيت.",
+"specs": []
 },
 {
 "slug": "FR059_08556",
@@ -4676,32 +4394,16 @@
 {
 "slug": "PS011_01592",
 "title": "ARCHIC PS011 Power supply 24V 800W 3D",
-"en": "LED power supply 24V 800W",
-"ar": "مزوّد طاقة LED ‏24V ‏800W",
+"en": "LED power supply, metal case",
+"ar": "مزوّد طاقة LED بعلبة معدنية",
 "spec": "PS011",
 "code": "PS011",
 "glb_kb": 760,
 "hang": false,
 "stand": false,
-"d_en": "24V LED power supply rated 800W, for LED strips, profiles and other 24V lighting.",
-"d_ar": "مزوّد طاقة LED بجهد 24V وقدرة 800W، لأشرطة الـLED والبروفايلات وكل إنارة تعمل على 24V.",
-"specs": [
-[
-"Code",
-"الرمز",
-"PS011"
-],
-[
-"Output power",
-"القدرة",
-"800W"
-],
-[
-"Output voltage",
-"جهد الخرج",
-"24V"
-]
-]
+"d_en": "A 24V LED power supply in a perforated metal case.",
+"d_ar": "مزوّد طاقة LED بجهد 24V في علبة معدنية مثقّبة.",
+"specs": []
 },
 {
 "slug": "PS012_01596",
@@ -4986,42 +4688,16 @@
 {
 "slug": "SF004W_01899",
 "title": "ARCHIC SF004W LED downlight 3D",
-"en": "Surface COB downlight 12W",
-"ar": "داونلايت COB سطحي 12W",
+"en": "Surface COB downlight, white",
+"ar": "داونلايت COB سطحي أبيض",
 "spec": "SF004W",
 "code": "SF004W",
 "glb_kb": 243,
 "hang": false,
 "stand": false,
-"d_en": "Surface-mounted COB downlight with one head in an aluminium body, white finish, 3 colour temperatures.",
-"d_ar": "داونلايت COB سطحي برأس واحد وجسم ألمنيوم، لون أبيض، بثلاث درجات لون.",
-"specs": [
-[
-"Code",
-"الرمز",
-"SF004W"
-],
-[
-"Power",
-"القدرة",
-"12W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3 CCT"
-],
-[
-"Size",
-"المقاس",
-"L150 × H90 × θ75"
-],
-[
-"Material",
-"المادة",
-"Aluminium"
-]
-]
+"d_en": "A white surface-mounted COB downlight with one round head, shown with its driver.",
+"d_ar": "داونلايت COB سطحي أبيض برأس دائري واحد، مع الدرايفر.",
+"specs": []
 },
 {
 "slug": "SF005B_01812",
@@ -5066,42 +4742,16 @@
 {
 "slug": "SF005W_01981",
 "title": "ARCHIC SF005W LED downlight 3D",
-"en": "Surface COB downlight 12W",
-"ar": "داونلايت COB سطحي 12W",
+"en": "Surface COB downlight, square head, white",
+"ar": "داونلايت COB سطحي برأس مربّع، أبيض",
 "spec": "SF005W",
 "code": "SF005W",
 "glb_kb": 191,
 "hang": false,
 "stand": false,
-"d_en": "Surface-mounted COB downlight with one head in an aluminium body, white + matt black finish, 3 colour temperatures.",
-"d_ar": "داونلايت COB سطحي برأس واحد وجسم ألمنيوم، لون أبيض + أسود مطفي، بثلاث درجات لون.",
-"specs": [
-[
-"Code",
-"الرمز",
-"SF005W"
-],
-[
-"Power",
-"القدرة",
-"12W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3 CCT"
-],
-[
-"Size",
-"المقاس",
-"L150 × H90 × θ75"
-],
-[
-"Material",
-"المادة",
-"Aluminium"
-]
-]
+"d_en": "A white surface-mounted COB downlight with one square head.",
+"d_ar": "داونلايت COB سطحي أبيض برأس مربّع واحد.",
+"specs": []
 },
 {
 "slug": "SF006B_01789",
@@ -5306,42 +4956,16 @@
 {
 "slug": "SF008W_02022",
 "title": "ARCHIC SF008W LED downlight 3D",
-"en": "Surface COB downlight, 2 heads, 2 × 12W",
-"ar": "داونلايت COB سطحي برأسين، 2 × 12W",
+"en": "Surface COB downlight, 2 square heads, white",
+"ar": "داونلايت COB سطحي برأسين مربّعين، أبيض",
 "spec": "SF008W",
 "code": "SF008W",
 "glb_kb": 164,
 "hang": false,
 "stand": false,
-"d_en": "Surface-mounted COB downlight with 2 heads in an aluminium body, white + matt black finish, 3 colour temperatures.",
-"d_ar": "داونلايت COB سطحي برأسين وجسم ألمنيوم، لون أبيض + أسود مطفي، بثلاث درجات لون.",
-"specs": [
-[
-"Code",
-"الرمز",
-"SF008W"
-],
-[
-"Power",
-"القدرة",
-"2 × 12W"
-],
-[
-"Colour temperature",
-"درجة اللون",
-"3 CCT"
-],
-[
-"Size",
-"المقاس",
-"L220 × H90 × θ75"
-],
-[
-"Material",
-"المادة",
-"Aluminium"
-]
-]
+"d_en": "A white surface-mounted COB downlight with two square heads.",
+"d_ar": "داونلايت COB سطحي أبيض برأسين مربّعين.",
+"specs": []
 },
 {
 "slug": "SF009B_01970",

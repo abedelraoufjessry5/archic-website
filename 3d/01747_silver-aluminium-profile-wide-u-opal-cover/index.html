@@ -53,6 +53,7 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 .info dt{color:var(--muted)}.info dd{margin:0;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 .bg-light .info{background:rgba(255,255,255,.85);border-color:rgba(57,62,60,.18)}
 .ui-0 .info{display:none}
+.embed .cap,.embed #info,.embed #b-info{display:none}
 [dir=rtl] .info dd{text-align:right}
 @media (max-width:700px){.cap{inset-inline-end:128px}}
 @media (max-width:700px){.info{inset-block-start:auto;inset-block-end:calc(clamp(12px,3vw,26px) + 112px);inset-inline:14px;width:auto;max-height:40vh}}
@@ -62,6 +63,7 @@ body{font:15px/1.4 Outfit,Tajawal,system-ui,sans-serif;color:var(--off);-webkit-
 r.classList.add('bg-'+(q.get('bg')||'navy'));if(q.get('ui')==='0'||q.get('capture')==='1')r.classList.add('ui-0');
 if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
 </script>
+<script>if(/[?&]embed=1/.test(location.search))document.documentElement.classList.add('embed')</script>
 </head>
 <body>
 <div id="dim"></div>
@@ -82,6 +84,7 @@ if(q.get('lang')==='ar'){r.lang='ar';r.dir='rtl';}})();
     <button data-k="4000" aria-pressed="false">4000K</button>
     <button data-k="6000" aria-pressed="false">6000K</button>
   </div>
+  
   
   
   <button id="b-info" aria-pressed="false" data-en="Details" data-ar="التفاصيل">Details</button>
