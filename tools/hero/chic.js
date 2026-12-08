@@ -78,8 +78,8 @@ function pose(t) {
   // the whole body in the middle of the frame, the wires running up towards the canopy
   const ty = -it.h / 2 + it.w * 0.3, d = Math.max(it.w * 3.3, it.h * 1.25, 1.3);
   const th = 0.32 + 0.1 * Math.sin(u / T * Math.PI);
-  cam.position.set(Math.sin(th) * d, ty - it.w * 0.12 + 0.04 * ease(seg(u, 0, T)), Math.cos(th) * d);
-  cam.lookAt(0, ty + it.w * 0.32, 0);
+  cam.position.set(Math.sin(th) * d, ty - it.w * 0.22 + 0.04 * ease(seg(u, 0, T)), Math.cos(th) * d);
+  cam.lookAt(0, ty - it.w * 0.06, 0);
 }
 
 function size() {
