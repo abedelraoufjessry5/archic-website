@@ -50,10 +50,11 @@
   var SECN = { spot: ["Spots & downlights", "سبوت وداون لايت"], magnetic: ["Magnetic track", "المسار المغناطيسي"], linear: ["Linear", "الإنارة الخطية"], facade: ["Facade", "الواجهات"],
     outdoor: ["Outdoor", "الخارجية"], drivers: ["Drivers", "المحوّلات"], accessories: ["Accessories", "الإكسسوارات"], chandeliers: ["Chandeliers", "الثريات"], crystal: ["Crystal", "الكريستال"],
     wall: ["Wall brackets", "الجداريات"], floor: ["Floor & table", "الأرضية والطاولة"], modern: ["Modern 2026", "مودرن 2026"] };
-  function card(p) {
+  function card(p, cat) {
     var img = p.src || (p.img ? "img/cat/" + p.img : "");
+    var sn = SECN[p.s] || [p.s, p.s];
     return '<div class="sc"><a class="pc" href="#/p/' + encodeURIComponent(p.id) + '"><div class="im">' + (img ? '<img loading="lazy" src="' + esc(img) + '" alt="' + esc(nameOf(p)) + '">' : "") +
-      '</div><div class="tx"><b dir="ltr">' + esc(p.code || p.id) + '</b> <span class="fam">' + esc(nameOf(p)) + '</span></div></a>' +
+      '</div><div class="tx">' + (cat ? '<span class="st-cat">' + esc(T(sn[0], sn[1])) + "</span>" : "") + '<b dir="ltr">' + esc(p.code || p.id) + '</b> <span class="fam">' + esc(nameOf(p)) + '</span></div></a>' +
       '<button type="button" class="btn cart-add sc-add" data-cart="' + esc(p.id) + '"><span>' + esc(T("Add to cart", "أضف إلى السلة")) + "</span></button></div>";
   }
   function css() {
@@ -62,6 +63,7 @@
       ".st-head{background:linear-gradient(120deg,#1f1e51,#2b2a68);color:#fff;padding:64px 0 40px}.st-head h1{margin:6px 0 8px;font-size:clamp(30px,4vw,46px)}.st-head p{opacity:.8;max-width:640px;margin:0}" +
       ".st-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:26px 0 22px}.st-bar button{border:1px solid rgba(31,30,81,.18);background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;cursor:pointer}" +
       ".st-bar button.on{background:#1f1e51;color:#fff;border-color:#1f1e51}.st-bar input{margin-inline-start:auto;border:1px solid rgba(31,30,81,.18);border-radius:999px;padding:9px 16px;font:inherit;min-width:220px}" +
+      ".st-six{grid-template-columns:repeat(3,minmax(0,1fr))!important}@media (max-width:760px){.st-six{grid-template-columns:repeat(2,minmax(0,1fr))!important}}.st-cat{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#f7941d;margin-bottom:4px}" +
       ".st-n{font-size:13px;opacity:.6;margin:0 0 14px}.st-row .shead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap}.st-row .more{font-weight:600}";
     document.head.appendChild(s);
   }
@@ -111,13 +113,15 @@
     var m = /^#\/(archi|chic)\/?$/.exec(location.hash); if (!m) return;
     var tile = document.querySelector("#main a.scard, #main a.tile"); if (!tile) return;
     var sec = tile.closest("section"); if (!sec || (sec.nextElementSibling && sec.nextElementSibling.hasAttribute("data-store-row"))) return;
-    var b = m[1], seen = {}, pick = [];
-    prods().forEach(function (p) { if (p.b === b && p.m3d && !seen[p.s] && pick.length < 5) { seen[p.s] = 1; pick.push(p); } });
-    prods().forEach(function (p) { if (p.b === b && p.m3d && pick.length < 5 && pick.indexOf(p) < 0) pick.push(p); });
+    var b = m[1], pick = [];
+    var ORDER = b === "archi" ? ["spot", "magnetic", "linear", "facade", "outdoor", "drivers"] : ["chandeliers", "crystal", "wall", "floor", "modern", "chandeliers"];
+    ORDER.forEach(function (s) { var p = prods().filter(function (x) { return x.b === b && x.s === s && x.m3d && pick.indexOf(x) < 0; })[0]; if (p) pick.push(p); });
+    prods().forEach(function (p) { if (p.b === b && p.m3d && pick.length < 6 && pick.indexOf(p) < 0) pick.push(p); });
+    pick = pick.slice(0, 6);
     css();
     var s = document.createElement("section"); s.className = "pad st-row"; s.setAttribute("data-store-row", "1"); s.style.background = "var(--paper)";
     s.innerHTML = '<div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Store", "المتجر")) + "</span><h2>" + esc(T("Order from the store", "اطلب من المتجر")) +
-      '</h2></div><a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div><div class="pgrid" style="margin-top:22px">' + pick.map(card).join("") + "</div></div>";
+      '</h2></div><a class="more" href="#/store?b=' + b + '">' + esc(T("Open the store →", "افتح المتجر ←")) + '</a></div><div class="pgrid st-six" style="margin-top:22px">' + pick.map(function (p) { return card(p, true); }).join("") + "</div></div>";
     sec.parentNode.insertBefore(s, sec.nextSibling);
   }
   function tick() { swap(); hero(); navItem(); storePage(); storeRow(); }
