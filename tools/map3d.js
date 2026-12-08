@@ -119,7 +119,11 @@ for (const f of ls('scenes')) {
 // design pictures (made for ARCHIC) take the place of the room pictures they were made for, once they are on the server
 const DESIGN_DIR = '/var/www/archic-3d/designs/';
 const DESIGN = { 'img/scenes/spot-boutique.jpg': 'archi-spot.jpg', 'img/scenes/mag-kitchen.jpg': 'archi-magnetic.jpg', 'img/scenes/linear-corridor.jpg': 'archi-linear.jpg',
-  'img/scenes/facade-villa.jpg': 'archi-facade.jpg', 'img/scenes/garden.jpg': 'archi-outdoor.jpg' };
+  'img/scenes/facade-villa.jpg': 'archi-facade.jpg', 'img/scenes/garden.jpg': 'archi-outdoor.jpg',
+  'img/scenes/sec-drivers.jpg': 'archi-drivers.jpg', 'img/scenes/sec-accessories.jpg': 'archi-accessories.jpg',
+  // the studio shelf: each product installed in a ceiling, cut in section, from its own 3D model
+  'img/scenes/feat-DSC08453.jpg': 'studio-deep-cone.jpg', 'img/scenes/feat-DSC08456.jpg': 'studio-deep-cone-below.jpg', 'img/scenes/feat-DSC08469.jpg': 'studio-wide-flange.jpg',
+  'img/scenes/feat-DSC08477.jpg': 'studio-deep-frame-white.jpg', 'img/scenes/feat-DSC08578.jpg': 'studio-twin-oval.jpg', 'img/scenes/feat-DSC08529.jpg': 'studio-cob-engine.jpg' };
 for (const k in DESIGN) { try { const st = fs.statSync(DESIGN_DIR + DESIGN[k]); images[k] = '/3d/designs/' + DESIGN[k] + '?v=' + Math.round(st.mtimeMs / 1000).toString(36); imgWhy.push(k + ' -> design ' + DESIGN[k]); } catch (e) {} }
 
 // ---- report
