@@ -12,7 +12,15 @@
     for (var i = 0; i < D.products.length; i++) if (D.products[i].id === id) return D.products[i];
     return null;
   }
+  /* a listing hidden because it was listed twice: its old address opens the listing that kept the 3D */
+  function redirect() {
+    var m = /^#\/p\/([^?]+)/.exec(location.hash); if (!m) return false;
+    var L = (window.ARCHIC_CMS || {}).links || {}, to = L["#/p/" + m[1]];
+    if (to && to !== location.hash) { location.replace(to); return true; }
+    return false;
+  }
   function swap() {
+    if (redirect()) return;
     var p = current(); if (!p || !p.m3d) return;
     var well = document.querySelector(".pwell"); if (!well || well.getAttribute("data-m3d") === p.m3d) return;
     well.setAttribute("data-m3d", p.m3d);
