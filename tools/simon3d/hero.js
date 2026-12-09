@@ -12,7 +12,7 @@ const H = 2.7;            // ceiling height (m)
 const WALL_Z = -0.24;     // the wall behind the track
 const GAP = 0.15;         // space between pieces on the track
 const SETS = {
-  SM: { w: 0.024, codes: ['SM142', 'SM160', 'SM152', 'SM170', 'SM159', 'SM141'] },
+  SM: { w: 0.024, codes: ['SM142', 'SM160', 'SM152', 'SM170', 'SM159', 'SM141'], ctrl: 'SM180' },   // SM180: Simon Classic smart knob
   SMU: { w: 0.034, codes: ['SMU20B', 'SMU53B', 'SMU21B', 'SMU18GR', 'SMU53B', 'SMU9B'] },
 };
 const CCT = { 3000: new THREE.Color(1.0, 0.70, 0.42), 4000: new THREE.Color(1.0, 0.82, 0.64) };
@@ -49,7 +49,7 @@ export function mount(el, opts = {}) {
   const fill = new THREE.DirectionalLight(0x9a9ab4, 1.4); fill.position.set(1.2, -2.2, 3.0); scene.add(fill);
 
   const camera = new THREE.PerspectiveCamera(34, 1, 0.05, 30);
-  const target = new THREE.Vector3(0.52 * SGN, 2.4, -0.05);
+  const target = new THREE.Vector3(0.2 * SGN, 2.08, -0.05);
 
   // ---------- room: ceiling with a recessed track slot, the wall behind, a floor ----------
   const mCeil = new THREE.MeshStandardMaterial({ color: 0x4a4a52, roughness: 0.9 });
@@ -116,6 +116,7 @@ export function mount(el, opts = {}) {
   }
 
   // ---------- state ----------
+  let main = 1, mainTo = 1, autoAt = 0, manualUntil = 0, pressT = -9;
   let sys = opts.sys === 'SMU' ? 'SMU' : 'SM', cct = 3000, pieces = [], phase = 'idle', phaseT = 0, clock = 0, built = false;
   async function buildSet(which) {
     const set = SETS[which];
@@ -128,30 +129,50 @@ export function mount(el, opts = {}) {
     buildCeiling(set.w);
     list.forEach((p, i) => { const L = lights[i]; L.angle = p.beam; L.penumbra = p.penumbra; L.position.set(p.x, H + p.emitY - 0.01, 0); L.target.position.set(p.x, 0, 0); L.intensity = 0; });
     for (let i = list.length; i < POOL; i++) lights[i].intensity = 0;
+    if (set.ctrl) { if (!rigs[set.ctrl]) rigs[set.ctrl] = await rigOf(set.ctrl); list.ctrl = makeCtrl(set.ctrl, await loadCode(set.ctrl), list); }
     return list;
   }
-  function drop(list) { list.forEach((p) => { scene.remove(p.root); p.mats.forEach((m) => m.dispose()); }); }
+  // the switch: Simon's smart knob on the wall under the track, at hand height; it turns the track on and off
+  const CTRL_Y = 1.42;
+  function makeCtrl(code, src, list) {
+    const root = new THREE.Group(), inner = src.clone(true), mats = [], knob = [];
+    inner.traverse((o) => { if (!o.isMesh) return; const m = o.material.clone(); o.material = m; mats.push(m); let p = o; while (p) { if (/^knob/.test(p.name || '')) { knob.push(o); break; } p = p.parent; } });
+    inner.rotation.x = Math.PI / 2;                                  // its top (the knob) faces the room
+    root.add(inner); root.updateMatrixWorld(true);
+    const box = new THREE.Box3().setFromObject(inner);
+    inner.position.set(-(box.min.x + box.max.x) / 2, -(box.min.y + box.max.y) / 2, -box.min.z);
+    const kz = knob.map((o) => o.position.z);
+    const sp = list[2] || list[0]; const x = sp ? sp.x : 0;          // under the middle of the track
+    root.position.set(x, CTRL_Y, WALL_Z + 0.001); scene.add(root);
+    const lamp = new THREE.PointLight(0xfff1dd, 0, 1.1, 2); lamp.position.set(x, CTRL_Y + 0.35, WALL_Z + 0.25); scene.add(lamp);
+    return { code, root, mats, knob, kz, lamp, x, t0: (list.length ? list[list.length - 1].t0 : 0) + 0.9, pressed: 0 };
+  }
+  function drop(list) { list.forEach((p) => { scene.remove(p.root); p.mats.forEach((m) => m.dispose()); }); if (list.ctrl) { scene.remove(list.ctrl.root); scene.remove(list.ctrl.lamp); list.ctrl.mats.forEach((m) => m.dispose()); } }
 
   async function start(which, keep) {
     phase = 'out'; phaseT = 0; const old = pieces;
     const next = await buildSet(which).catch(() => null); if (!next) return;
     const wait = () => new Promise((r) => { const k = () => (phase !== 'out' || phaseT > 0.55 || !old.length) ? r() : setTimeout(k, 30); k(); });
-    await wait(); drop(old); pieces = next; sys = which; phase = 'in'; phaseT = reduce ? 99 : 0; drawUI(); built = true;
+    await wait(); drop(old); pieces = next; sys = which; phase = 'in'; phaseT = reduce ? 99 : 0; main = mainTo = 1; autoAt = 0; drawUI(); built = true;
   }
 
   // ---------- labels ----------
   function drawTags() {
-    tags.innerHTML = pieces.map((p, i) => { const I = info[p.code] || {}; return '<a class="s3-tag" data-i="' + i + '" href="' + (I.id ? '#/p/' + encodeURIComponent(I.id) : '#/simon') + '"><b>' + p.code + '</b>' + (I.label ? '<span>' + I.label + '</span>' : '') + '</a>'; }).join('');
+    tags.innerHTML = pieces.map((p, i) => { const I = info[p.code] || {}; return '<a class="s3-tag" data-i="' + i + '" href="' + (I.id ? '#/p/' + encodeURIComponent(I.id) : '#/simon') + '"><b>' + p.code + '</b>' + (I.label ? '<span>' + I.label + '</span>' : '') + '</a>'; }).join('') +
+      (pieces.ctrl ? '<a class="s3-tag s3-ctl" data-c="1" href="' + ((info[pieces.ctrl.code] || {}).id ? '#/p/' + encodeURIComponent(info[pieces.ctrl.code].id) : '#/simon') + '"><b>' + pieces.ctrl.code + '</b><span>' + (AR ? 'كنترول ذكي' : 'Smart knob') + '</span><i></i></a>' : '');
   }
   const v = new THREE.Vector3();
   function placeTags(w, h) {
     const els = tags.children;
     for (let i = 0; i < els.length; i++) {
+      if (els[i].hasAttribute('data-c')) { const C = pieces.ctrl; if (!C) continue; v.set(C.x + 0.06 * SGN, CTRL_Y, WALL_Z + 0.04).project(camera); const k = clamp01((phaseT - C.t0 - 0.5) / 0.5);
+        els[i].style.transform = 'translate(' + ((v.x * 0.5 + 0.5) * w) + 'px,' + ((-v.y * 0.5 + 0.5) * h) + 'px) translate(' + (RTL ? '-100%' : '0') + ',-50%)'; els[i].style.opacity = phase === 'out' ? 0 : k;
+        els[i].classList.toggle('off', mainTo < 0.5); continue; }
       const p = pieces[+els[i].getAttribute('data-i')]; if (!p) continue;
       v.set(p.x, p.root.position.y + p.drop - 0.035, 0).project(camera);
-      const vis = p.on > 0.6 && v.z < 1;
+      const vis = (phase === 'hold' || p.on > 0.6) && v.z < 1 && phase !== 'out';
       els[i].style.transform = 'translate(' + ((v.x * 0.5 + 0.5) * w) + 'px,' + ((-v.y * 0.5 + 0.5) * h) + 'px) translate(-50%,0)';
-      els[i].style.opacity = vis ? Math.min(1, (p.on - 0.6) * 2.5) : 0;
+      els[i].style.opacity = vis ? (phase === 'hold' ? 1 : Math.min(1, (p.on - 0.6) * 2.5)) : 0;
     }
   }
 
@@ -172,25 +193,42 @@ export function mount(el, opts = {}) {
 
   // ---------- camera: slow drift, drag to look around ----------
   let az0 = 0.42 * SGN, dragAz = 0, dragEl = 0, drag = null;
-  el.addEventListener('pointerdown', (e) => { if (e.target.closest('.s3-ui,.s3-tag')) return; drag = { x: e.clientX, y: e.clientY, a: dragAz, b: dragEl }; el.setPointerCapture(e.pointerId); el.classList.add('grab'); });
+  const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+  const onKnob = (e) => { const C = pieces.ctrl; if (!C || !C.root.visible) return false; const r = el.getBoundingClientRect(); ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1); ray.setFromCamera(ndc, camera); return ray.intersectObject(C.root, true).length > 0; };
+  el.addEventListener('pointermove', (e) => { if (!drag) el.style.cursor = onKnob(e) ? 'pointer' : ''; });
+  el.addEventListener('pointerdown', (e) => { if (e.target.closest('.s3-ui,.s3-tag')) return; drag = { x: e.clientX, y: e.clientY, a: dragAz, b: dragEl, k: onKnob(e) }; el.setPointerCapture(e.pointerId); el.classList.add('grab'); });
   el.addEventListener('pointermove', (e) => { if (!drag) return; dragAz = Math.max(-0.75, Math.min(0.75, drag.a - (e.clientX - drag.x) * 0.005)); dragEl = Math.max(-0.12, Math.min(0.2, drag.b + (e.clientY - drag.y) * 0.003)); });
-  const endDrag = () => { drag = null; el.classList.remove('grab'); };
+  const endDrag = (e) => { if (drag && drag.k && e && e.type === 'pointerup' && Math.abs(e.clientX - drag.x) + Math.abs(e.clientY - drag.y) < 6) toggle(true); drag = null; el.classList.remove('grab'); };
   el.addEventListener('pointerup', endDrag); el.addEventListener('pointercancel', endDrag);
 
   function placeCamera(t) {
     if (!drag) { dragAz *= 0.985; dragEl *= 0.985; }
     const az = az0 + (reduce ? 0 : 0.16 * Math.sin(t * 0.11)) + dragAz;
-    const el_ = -0.27 + (reduce ? 0 : 0.03 * Math.sin(t * 0.07)) + dragEl;
-    const r = small ? 3.3 : 3.0;
+    const el_ = -0.13 + (reduce ? 0 : 0.03 * Math.sin(t * 0.07)) + dragEl;
+    const r = (small ? 3.3 : 3.0) * Math.pow(Math.max(1, 1.3 / (W / Hh)), 0.95);
     camera.position.set(target.x + r * Math.sin(az) * Math.cos(el_), target.y + r * Math.sin(el_), target.z + r * Math.cos(az) * Math.cos(el_));
     camera.lookAt(target);
   }
 
   // ---------- frame ----------
   const col = new THREE.Color();
+  function toggle(manual) { mainTo = mainTo > 0.5 ? 0 : 1; pressT = clock; if (manual) manualUntil = clock + 12; }
   function update(dt) {
     clock += dt; phaseT += dt;
-    const c = CCT[cct];
+    const c = CCT[cct], C = pieces.ctrl;
+    if (C && phase === 'hold' && !reduce && clock > manualUntil) {      // the knob keeps switching the track on and off
+      if (!autoAt) autoAt = clock + 2.6;
+      if (clock > autoAt) { toggle(false); autoAt = clock + (mainTo ? 3.4 : 1.9); }
+    }
+    const pk = clock - pressT, push = pk < 0 ? 0 : pk < 0.12 ? pk / 0.12 : Math.max(0, 1 - (pk - 0.12) / 0.2);
+    if (pk > 0.1) main += (mainTo - main) * Math.min(1, dt * 9);
+    if (C) {
+      const k = phase === 'out' ? 0 : clamp01((phaseT - C.t0) / 0.7), e = easeInOut(k);
+      C.root.position.z = WALL_Z + 0.001 + 0.12 * (1 - e); C.root.visible = phase === 'out' ? phaseT < 0.3 : k > 0;
+      C.mats.forEach((m) => { const tr = e < 0.999; if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; } m.opacity = e; });
+      C.knob.forEach((o, i) => { o.position.z = C.kz[i] - 0.004 * push; });
+      C.lamp.intensity = 0.04 * e;
+    }
     pieces.forEach((p, i) => {
       let y = H, z = 0, tilt = 0, op = 1, on = p.on;
       if (phase === 'in') {
@@ -202,7 +240,7 @@ export function mount(el, opts = {}) {
       } else if (phase === 'out') {
         const k = clamp01(phaseT / 0.5); y = H - 0.5 * k * k; op = 1 - k; on = Math.max(0, 1 - k * 3);
       }
-      p.on = on; p.root.position.set(p.x, y, z); p.root.rotation.z = tilt * (i % 2 ? 1 : -1);
+      on *= main; p.on = on; p.root.position.set(p.x, y, z); p.root.rotation.z = tilt * (i % 2 ? 1 : -1);
       p.mats.forEach((m) => { const tr = op < 0.999; if (m.transparent !== tr) { m.transparent = tr; m.needsUpdate = true; } m.opacity = op; });
       p.glow.forEach((m) => { m.emissive.copy(c); m.emissiveIntensity = 2.2 * on; });
       const L = lights[i]; if (L) { L.color.copy(c); L.intensity = p.power * Math.min(on, 1.4); L.position.y = y + p.emitY - 0.01; }
@@ -221,7 +259,7 @@ export function mount(el, opts = {}) {
     const r = el.getBoundingClientRect(); W = Math.max(1, Math.round(r.width)); Hh = Math.max(1, Math.round(r.height));
     renderer.setSize(W, Hh, false); composer.setSize(W, Hh); bloom.setSize(W, Hh);
     camera.aspect = W / Hh; camera.updateProjectionMatrix();
-    camera.setViewOffset(W, Hh, small ? 0 : -W * 0.11 * SGN, 0, W, Hh);
+    camera.setViewOffset(W, Hh, small ? 0 : -W * (RTL ? 0.1 : 0.06) * SGN, 0, W, Hh);
   }
   const ro = new ResizeObserver(resize); ro.observe(el); resize();
 
@@ -245,8 +283,8 @@ export function mount(el, opts = {}) {
   // test hook: seek to a time and draw one frame (used for screenshots)
   const api = {
     ready: () => built,
-    seek(t) { phase = 'in'; phaseT = 0; clock = 0; last = 0; const st = 1 / 30; for (let s = 0; s < t; s += st) { phaseT += 0; update(st); } placeCamera(clock); composer.render(); placeTags(W, Hh); },
-    set: (k) => start(k), cct: (k) => { cct = k; drawUI(); }, dispose,
+    seek(t) { phase = 'in'; phaseT = 0; clock = 0; last = 0; main = mainTo = 1; autoAt = 0; manualUntil = 0; pressT = -9; const st = 1 / 30; for (let s = 0; s < t; s += st) { if (phase === 'in' && pieces.length && phaseT > pieces[pieces.length - 1].t0 + 2.5) phase = 'hold'; update(st); } placeCamera(clock); composer.render(); placeTags(W, Hh); },
+    set: (k) => start(k), cct: (k) => { cct = k; drawUI(); }, toggle: () => toggle(true), dispose,
   };
   drawUI(); start(sys).then(() => { el.classList.add('ready'); loop(); });
   return api;
