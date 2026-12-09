@@ -1,0 +1,762 @@
+[
+ {
+  "code": "MG78",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 10W, L246 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 10 واط، طول 246 مم، لمسار 20 مم",
+  "desc_en": "Linear grille light with one row of round cells (12 in the picture) on a rounded light face, 22 mm wide and 42 mm high (drawing). It sits on the 20 mm magnetic track (48VDC) by its adapter. The list gives MG79 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل خطية فيها صف واحد من الفتحات الدائرية (12 في الصورة) على وجه إضاءة مدوّر، عرض 22 مم وارتفاع 42 مم حسب الرسم. تركب على المسار المغناطيسي 20 مم (48 فولت DC) عن طريق القاعدة. الجدول يعطي الكود MG79 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L246*W22*H42mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG78.png",
+  "model": "MG78",
+  "status": "ok"
+ },
+ {
+  "code": "MG79",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 10W, L246 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 10 واط، طول 246 مم، لمسار 20 مم",
+  "desc_en": "Linear grille light with one row of round cells (12 in the picture) on a rounded light face, 22 mm wide and 42 mm high (drawing). It sits on the 20 mm magnetic track (48VDC) by its adapter. The list gives MG78 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل خطية فيها صف واحد من الفتحات الدائرية (12 في الصورة) على وجه إضاءة مدوّر، عرض 22 مم وارتفاع 42 مم حسب الرسم. تركب على المسار المغناطيسي 20 مم (48 فولت DC) عن طريق القاعدة. الجدول يعطي الكود MG78 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L246*W22*H42mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG79.png",
+  "model": "MG79",
+  "status": "ok"
+ },
+ {
+  "code": "MG153",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 10W, L246 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 10 واط، طول 246 مم، لمسار 20 مم",
+  "desc_en": "Linear grille light with one row of round cells (12 in the picture) on a rounded light face, 22 mm wide and 42 mm high (drawing). It sits on the 20 mm magnetic track (48VDC) by its adapter. Listed in the second (unlabelled) code column beside MG78 / MG79, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "إنارة جريل خطية فيها صف واحد من الفتحات الدائرية (12 في الصورة) على وجه إضاءة مدوّر، عرض 22 مم وارتفاع 42 مم حسب الرسم. تركب على المسار المغناطيسي 20 مم (48 فولت DC) عن طريق القاعدة. مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG78 / MG79 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L246*W22*H42mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG153.png",
+  "model": "MG153",
+  "status": "ok"
+ },
+ {
+  "code": "MG80",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 15W, L360 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 15 واط، طول 360 مم، لمسار 20 مم",
+  "desc_en": "Linear grille light with one row of round cells (18 in the picture) on a rounded light face, 22 mm wide and 42 mm high (drawing). It sits on the 20 mm magnetic track (48VDC) by its adapter. The list gives MG81 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل خطية فيها صف واحد من الفتحات الدائرية (18 في الصورة) على وجه إضاءة مدوّر، عرض 22 مم وارتفاع 42 مم حسب الرسم. تركب على المسار المغناطيسي 20 مم (48 فولت DC) عن طريق القاعدة. الجدول يعطي الكود MG81 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "15W",
+   "voltage": "48VDC",
+   "dimensions": "L360*W22*H42mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG80.png",
+  "model": "MG80",
+  "status": "ok"
+ },
+ {
+  "code": "MG81",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 15W, L360 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 15 واط، طول 360 مم، لمسار 20 مم",
+  "desc_en": "Linear grille light with one row of round cells (18 in the picture) on a rounded light face, 22 mm wide and 42 mm high (drawing). It sits on the 20 mm magnetic track (48VDC) by its adapter. The list gives MG80 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل خطية فيها صف واحد من الفتحات الدائرية (18 في الصورة) على وجه إضاءة مدوّر، عرض 22 مم وارتفاع 42 مم حسب الرسم. تركب على المسار المغناطيسي 20 مم (48 فولت DC) عن طريق القاعدة. الجدول يعطي الكود MG80 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "15W",
+   "voltage": "48VDC",
+   "dimensions": "L360*W22*H42mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG81.png",
+  "model": "MG81",
+  "status": "ok"
+ },
+ {
+  "code": "MG154",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 15W, L360 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 15 واط، طول 360 مم، لمسار 20 مم",
+  "desc_en": "Linear grille light with one row of round cells (18 in the picture) on a rounded light face, 22 mm wide and 42 mm high (drawing). It sits on the 20 mm magnetic track (48VDC) by its adapter. Listed in the second (unlabelled) code column beside MG80 / MG81, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "إنارة جريل خطية فيها صف واحد من الفتحات الدائرية (18 في الصورة) على وجه إضاءة مدوّر، عرض 22 مم وارتفاع 42 مم حسب الرسم. تركب على المسار المغناطيسي 20 مم (48 فولت DC) عن طريق القاعدة. مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG80 / MG81 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "15W",
+   "voltage": "48VDC",
+   "dimensions": "L360*W22*H42mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG154.png",
+  "model": "MG154",
+  "status": "ok"
+ },
+ {
+  "code": "MG86",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 6W, L118 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 6 واط، طول 118 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (6 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). The list gives MG87 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (6 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG87 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L118*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG86.png",
+  "model": "MG86",
+  "status": "ok"
+ },
+ {
+  "code": "MG87",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 6W, L118 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 6 واط، طول 118 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (6 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). The list gives MG86 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (6 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG86 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L118*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG87.png",
+  "model": "MG87",
+  "status": "ok"
+ },
+ {
+  "code": "MG155",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 6W, L118 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 6 واط، طول 118 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (6 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG86 / MG87, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (6 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG86 / MG87 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L118*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG155.png",
+  "model": "MG155",
+  "status": "ok"
+ },
+ {
+  "code": "MG88",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 12W, L226 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 12 واط، طول 226 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (12 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). The list gives MG89 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (12 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG89 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L226*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG88.png",
+  "model": "MG88",
+  "status": "ok"
+ },
+ {
+  "code": "MG89",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 12W, L226 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 12 واط، طول 226 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (12 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). The list gives MG88 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (12 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG88 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L226*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG89.png",
+  "model": "MG89",
+  "status": "ok"
+ },
+ {
+  "code": "MG156",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 12W, L226 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 12 واط، طول 226 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (12 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG88 / MG89, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (12 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG88 / MG89 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L226*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG156.png",
+  "model": "MG156",
+  "status": "ok"
+ },
+ {
+  "code": "MG90",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 18W, L334 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 18 واط، طول 334 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (18 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). The list gives MG91 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (18 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG91 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "L334*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG90.png",
+  "model": "MG90",
+  "status": "ok"
+ },
+ {
+  "code": "MG91",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 18W, L334 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 18 واط، طول 334 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (18 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). The list gives MG90 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (18 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG90 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "L334*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG91.png",
+  "model": "MG91",
+  "status": "ok"
+ },
+ {
+  "code": "MG157",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light with angled head 18W, L334 mm, for 20 mm track",
+  "name_ar": "إنارة جريل مغناطيسية برأس مائل 18 واط، طول 334 مم، لمسار 20 مم",
+  "desc_en": "A box mount on the adapter with a grille head under it set at an angle, as in the picture; one row of round cells (18 in the picture). 22 mm wide, 84 mm high as drawn. For the 20 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG90 / MG91, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "قاعدة مستطيلة على الأدابتر وتحتها رأس جريل بزاوية مائلة كما في الصورة، فيه صف واحد من الفتحات الدائرية (18 في الصورة). عرض 22 مم وارتفاع 84 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG90 / MG91 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "L334*W22*H84mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG157.png",
+  "model": "MG157",
+  "status": "ok"
+ },
+ {
+  "code": "MG45",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 5W, Ø36 x 90 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 5 واط، قطر 36 × طول 90 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø36 mm and 90 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 125 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG100 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 36 مم وطول 90 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 125 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG100 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "5W",
+   "voltage": "48VDC",
+   "dimensions": "D36*L90*H125mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG45.png",
+  "model": "MG45",
+  "status": "ok"
+ },
+ {
+  "code": "MG100",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 5W, Ø36 x 90 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 5 واط، قطر 36 × طول 90 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø36 mm and 90 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 125 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG45 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 36 مم وطول 90 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 125 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG45 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "5W",
+   "voltage": "48VDC",
+   "dimensions": "D36*L90*H125mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG100.png",
+  "model": "MG100",
+  "status": "ok"
+ },
+ {
+  "code": "MG46",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 7W, Ø36 x 90 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 7 واط، قطر 36 × طول 90 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø36 mm and 90 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 125 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG101 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 36 مم وطول 90 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 125 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG101 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "7W",
+   "voltage": "48VDC",
+   "dimensions": "D36*L90*H125mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG46.png",
+  "model": "MG46",
+  "status": "ok"
+ },
+ {
+  "code": "MG101",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 7W, Ø36 x 90 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 7 واط، قطر 36 × طول 90 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø36 mm and 90 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 125 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG46 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 36 مم وطول 90 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 125 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG46 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "7W",
+   "voltage": "48VDC",
+   "dimensions": "D36*L90*H125mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG101.png",
+  "model": "MG101",
+  "status": "ok"
+ },
+ {
+  "code": "MG158",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 7W, Ø36 x 90 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 7 واط، قطر 36 × طول 90 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø36 mm and 90 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 125 mm (drawing). For the 20 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG46 / MG101, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 36 مم وطول 90 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 125 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG46 / MG101 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "7W",
+   "voltage": "48VDC",
+   "dimensions": "D36*L90*H125mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG158.png",
+  "model": "MG158",
+  "status": "ok"
+ },
+ {
+  "code": "MG47",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 9W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 9 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG102 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG102 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "9W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG47.png",
+  "model": "MG47",
+  "status": "ok"
+ },
+ {
+  "code": "MG102",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 9W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 9 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG47 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG47 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "9W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG102.png",
+  "model": "MG102",
+  "status": "ok"
+ },
+ {
+  "code": "MG48",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 12W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 12 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG103 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG103 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG48.png",
+  "model": "MG48",
+  "status": "ok"
+ },
+ {
+  "code": "MG103",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 12W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 12 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG48 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG48 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG103.png",
+  "model": "MG103",
+  "status": "ok"
+ },
+ {
+  "code": "MG159",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 12W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 12 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG48 / MG103, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG48 / MG103 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG159.png",
+  "model": "MG159",
+  "status": "ok"
+ },
+ {
+  "code": "MG44",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 18W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 18 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG132 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG132 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG44.png",
+  "model": "MG44",
+  "status": "ok"
+ },
+ {
+  "code": "MG132",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 18W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 18 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). The list gives MG44 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). الجدول يعطي الكود MG44 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG132.png",
+  "model": "MG132",
+  "status": "ok"
+ },
+ {
+  "code": "MG160",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic cylinder spot on stem 18W, Ø48 x 150 mm, for 20 mm track",
+  "name_ar": "سبوت مغناطيسي أسطواني بذراع 18 واط، قطر 48 × طول 150 مم، لمسار 20 مم",
+  "desc_en": "A round tube spot, Ø48 mm and 150 mm long, on a short stem under the track adapter; the picture shows the head at an angle. Total height 185 mm (drawing). For the 20 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG44 / MG132, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "سبوت أنبوبي دائري، قطر 48 مم وطول 150 مم، على ذراع قصير تحت الأدابتر، والرأس مائل في الصورة. الارتفاع الكلي 185 مم حسب الرسم. للمسار المغناطيسي 20 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG44 / MG132 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "D48*L150*H185mm",
+   "track": "20mm"
+  },
+  "pic": "pics/MG160.png",
+  "model": "MG160",
+  "status": "ok"
+ },
+ {
+  "code": "MG22",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with diffuser 12W, L265 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية بناشر ضوء 12 واط، طول 265 مم، لمسار 35 مم",
+  "desc_en": "Rectangular linear light, 34 mm wide and 50.5 mm high, with a white diffuser along the light face (picture) and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG104 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة خطية مستطيلة، عرض 34 مم وارتفاع 50.5 مم، بناشر ضوء أبيض على طول وجه الإضاءة (حسب الصورة) وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG104 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L265*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG22.png",
+  "model": "MG22",
+  "status": "ok"
+ },
+ {
+  "code": "MG104",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with diffuser 12W, L265 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية بناشر ضوء 12 واط، طول 265 مم، لمسار 35 مم",
+  "desc_en": "Rectangular linear light, 34 mm wide and 50.5 mm high, with a white diffuser along the light face (picture) and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG22 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة خطية مستطيلة، عرض 34 مم وارتفاع 50.5 مم، بناشر ضوء أبيض على طول وجه الإضاءة (حسب الصورة) وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG22 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L265*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG104.png",
+  "model": "MG104",
+  "status": "ok"
+ },
+ {
+  "code": "MG161",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with diffuser 12W, L265 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية بناشر ضوء 12 واط، طول 265 مم، لمسار 35 مم",
+  "desc_en": "Rectangular linear light, 34 mm wide and 50.5 mm high, with a white diffuser along the light face (picture) and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG22 / MG104, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "إنارة خطية مستطيلة، عرض 34 مم وارتفاع 50.5 مم، بناشر ضوء أبيض على طول وجه الإضاءة (حسب الصورة) وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG22 / MG104 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L265*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG161.png",
+  "model": "MG161",
+  "status": "ok"
+ },
+ {
+  "code": "MG23",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with diffuser 24W, L530 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية بناشر ضوء 24 واط، طول 530 مم، لمسار 35 مم",
+  "desc_en": "Rectangular linear light, 34 mm wide and 50.5 mm high, with a white diffuser along the light face (picture) and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG105 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة خطية مستطيلة، عرض 34 مم وارتفاع 50.5 مم، بناشر ضوء أبيض على طول وجه الإضاءة (حسب الصورة) وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG105 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "24W",
+   "voltage": "48VDC",
+   "dimensions": "L530*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG23.png",
+  "model": "MG23",
+  "status": "ok"
+ },
+ {
+  "code": "MG105",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with diffuser 24W, L530 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية بناشر ضوء 24 واط، طول 530 مم، لمسار 35 مم",
+  "desc_en": "Rectangular linear light, 34 mm wide and 50.5 mm high, with a white diffuser along the light face (picture) and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG23 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة خطية مستطيلة، عرض 34 مم وارتفاع 50.5 مم، بناشر ضوء أبيض على طول وجه الإضاءة (حسب الصورة) وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG23 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "24W",
+   "voltage": "48VDC",
+   "dimensions": "L530*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG105.png",
+  "model": "MG105",
+  "status": "ok"
+ },
+ {
+  "code": "MG162",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with diffuser 24W, L530 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية بناشر ضوء 24 واط، طول 530 مم، لمسار 35 مم",
+  "desc_en": "Rectangular linear light, 34 mm wide and 50.5 mm high, with a white diffuser along the light face (picture) and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG23 / MG105, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "إنارة خطية مستطيلة، عرض 34 مم وارتفاع 50.5 مم، بناشر ضوء أبيض على طول وجه الإضاءة (حسب الصورة) وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG23 / MG105 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "24W",
+   "voltage": "48VDC",
+   "dimensions": "L530*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG162.png",
+  "model": "MG162",
+  "status": "ok"
+ },
+ {
+  "code": "MG24",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 10W, L135 mm, for 35 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 10 واط، طول 135 مم، لمسار 35 مم",
+  "desc_en": "Rectangular grille light, 34 mm wide and 50.5 mm high, with one row of square cells (5 in the picture), each with a small LED lens inside, and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG107 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل مستطيلة، عرض 34 مم وارتفاع 50.5 مم، فيها صف واحد من الخلايا المربعة (5 في الصورة) وداخل كل خلية عدسة LED صغيرة، وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG107 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L135*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG24.png",
+  "model": "MG24",
+  "status": "ok"
+ },
+ {
+  "code": "MG107",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 10W, L135 mm, for 35 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 10 واط، طول 135 مم، لمسار 35 مم",
+  "desc_en": "Rectangular grille light, 34 mm wide and 50.5 mm high, with one row of square cells (5 in the picture), each with a small LED lens inside, and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG24 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل مستطيلة، عرض 34 مم وارتفاع 50.5 مم، فيها صف واحد من الخلايا المربعة (5 في الصورة) وداخل كل خلية عدسة LED صغيرة، وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG24 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L135*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG107.png",
+  "model": "MG107",
+  "status": "ok"
+ },
+ {
+  "code": "MG163",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 10W, L135 mm, for 35 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 10 واط، طول 135 مم، لمسار 35 مم",
+  "desc_en": "Rectangular grille light, 34 mm wide and 50.5 mm high, with one row of square cells (5 in the picture), each with a small LED lens inside, and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG24 / MG107, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "إنارة جريل مستطيلة، عرض 34 مم وارتفاع 50.5 مم، فيها صف واحد من الخلايا المربعة (5 في الصورة) وداخل كل خلية عدسة LED صغيرة، وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG24 / MG107 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L135*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG163.png",
+  "model": "MG163",
+  "status": "ok"
+ },
+ {
+  "code": "MG25",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 20W, L270 mm, for 35 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 20 واط، طول 270 مم، لمسار 35 مم",
+  "desc_en": "Rectangular grille light, 34 mm wide and 50.5 mm high, with one row of square cells (10 in the picture), each with a small LED lens inside, and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG108 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل مستطيلة، عرض 34 مم وارتفاع 50.5 مم، فيها صف واحد من الخلايا المربعة (10 في الصورة) وداخل كل خلية عدسة LED صغيرة، وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG108 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L270*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG25.png",
+  "model": "MG25",
+  "status": "ok"
+ },
+ {
+  "code": "MG108",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 20W, L270 mm, for 35 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 20 واط، طول 270 مم، لمسار 35 مم",
+  "desc_en": "Rectangular grille light, 34 mm wide and 50.5 mm high, with one row of square cells (10 in the picture), each with a small LED lens inside, and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). The list gives MG25 the same picture and specifications and does not say what differs between the two codes.",
+  "desc_ar": "إنارة جريل مستطيلة، عرض 34 مم وارتفاع 50.5 مم، فيها صف واحد من الخلايا المربعة (10 في الصورة) وداخل كل خلية عدسة LED صغيرة، وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). الجدول يعطي الكود MG25 نفس الصورة والمواصفات ولا يذكر الفرق بين الكودين.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L270*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG108.png",
+  "model": "MG108",
+  "status": "ok"
+ },
+ {
+  "code": "MG164",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light 20W, L270 mm, for 35 mm track",
+  "name_ar": "إنارة جريل مغناطيسية 20 واط، طول 270 مم، لمسار 35 مم",
+  "desc_en": "Rectangular grille light, 34 mm wide and 50.5 mm high, with one row of square cells (10 in the picture), each with a small LED lens inside, and a 100 mm adapter on the back (drawing). For the 35 mm magnetic track (48VDC). Listed in the second (unlabelled) code column beside MG25 / MG108, with the same picture and size; the list does not say what differs.",
+  "desc_ar": "إنارة جريل مستطيلة، عرض 34 مم وارتفاع 50.5 مم، فيها صف واحد من الخلايا المربعة (10 في الصورة) وداخل كل خلية عدسة LED صغيرة، وأدابتر بطول 100 مم من الخلف (حسب الرسم). للمسار المغناطيسي 35 مم (48 فولت DC). مذكور في عمود الكود الثاني (بدون عنوان) بجانب MG25 / MG108 بنفس الصورة والقياس، والجدول لا يذكر الفرق.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L270*W34*H50.5",
+   "track": "35mm"
+  },
+  "pic": "pics/MG164.png",
+  "model": "MG164",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,549 @@
+[
+ {
+  "code": "MG1",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Tracks",
+  "name_en": "Magnetic track 20 mm, 27x52 mm profile",
+  "name_ar": "مسار مغناطيسي 20 مم، بروفايل 27×52 مم",
+  "desc_en": "Magnetic track profile for 20 mm magnetic lights, 48V DC, 1 m long. Deep U section with the conductors and magnet strip at the bottom of the channel.",
+  "desc_ar": "بروفايل مسار مغناطيسي لإنارة مغناطيسية عرض 20 مم، 48 فولت DC، بطول 1 متر. مقطع U عميق والموصلات والشريط المغناطيسي في أسفل القناة.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "dimensions": "L1000*W27*H52 mm"
+  },
+  "pic": "pics/MG1.png",
+  "model": "MG1",
+  "status": "ok"
+ },
+ {
+  "code": "MG2",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Tracks",
+  "name_en": "Magnetic track 20 mm with side wings, 72x47 mm",
+  "name_ar": "مسار مغناطيسي 20 مم بأجنحة جانبية، 72×47 مم",
+  "desc_en": "Magnetic track profile for 20 mm magnetic lights, 48V DC, 1 m long, with side wings.",
+  "desc_ar": "بروفايل مسار مغناطيسي لإنارة مغناطيسية عرض 20 مم، 48 فولت DC، بطول 1 متر، مع أجنحة جانبية.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "dimensions": "L1000*W72*H47 mm"
+  },
+  "pic": "pics/MG2.png",
+  "model": "MG2",
+  "status": "ok"
+ },
+ {
+  "code": "MG3",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Tracks",
+  "name_en": "Magnetic track 35 mm, 38x79 mm profile",
+  "name_ar": "مسار مغناطيسي 35 مم، بروفايل 38×79 مم",
+  "desc_en": "Magnetic track profile for 35 mm magnetic lights, 48V DC, 1 m long. Deep U section with the conductors and magnet strip at the bottom.",
+  "desc_ar": "بروفايل مسار مغناطيسي لإنارة مغناطيسية عرض 35 مم، 48 فولت DC، بطول 1 متر. مقطع U عميق والموصلات والشريط المغناطيسي في الأسفل.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "dimensions": "L1000*W38*H79 mm"
+  },
+  "pic": "pics/MG3.png",
+  "model": "MG3",
+  "status": "ok"
+ },
+ {
+  "code": "MG4",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Tracks",
+  "name_en": "Magnetic track 35 mm with side wings, 85x72 mm",
+  "name_ar": "مسار مغناطيسي 35 مم بأجنحة جانبية، 85×72 مم",
+  "desc_en": "Magnetic track profile for 35 mm magnetic lights, 48V DC, 1 m long, with side wings.",
+  "desc_ar": "بروفايل مسار مغناطيسي لإنارة مغناطيسية عرض 35 مم، 48 فولت DC، بطول 1 متر، مع أجنحة جانبية.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "dimensions": "L1000*W85*H72 mm"
+  },
+  "pic": "pics/MG4.png",
+  "model": "MG4",
+  "status": "ok"
+ },
+ {
+  "code": "MG128",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Tracks",
+  "name_en": "Magnetic track 20 mm, slim 27x28 mm profile",
+  "name_ar": "مسار مغناطيسي 20 مم، بروفايل نحيف 27×28 مم",
+  "desc_en": "Slim magnetic track profile for 20 mm magnetic lights, 48V DC, 1 m long.",
+  "desc_ar": "بروفايل مسار مغناطيسي نحيف لإنارة مغناطيسية عرض 20 مم، 48 فولت DC، بطول 1 متر.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "dimensions": "L1000*W27*H28 mm"
+  },
+  "pic": "pics/MG128.png",
+  "model": "MG128",
+  "status": "ok"
+ },
+ {
+  "code": "MG6",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° L corner for 20 mm magnetic track, 80x80 mm",
+  "name_ar": "زاوية وصل L 90° لمسار مغناطيسي 20 مم، 80×80 مم",
+  "desc_en": "L-shaped 90° corner that joins two 20 mm magnetic tracks on the same ceiling plane, 48V DC, with an L joining plate.",
+  "desc_ar": "زاوية وصل على شكل L بزاوية 90° تربط مسارين مغناطيسيين 20 مم على نفس مستوى السقف، 48 فولت DC، مع صفيحة وصل على شكل L.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "80*80mm"
+  },
+  "pic": "pics/MG6.png",
+  "model": "MG6",
+  "status": "ok"
+ },
+ {
+  "code": "MG8",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° inside corner, ceiling to wall, for 20 mm magnetic track, 80x80 mm",
+  "name_ar": "زاوية وصل داخلية 90° من السقف إلى الجدار لمسار مغناطيسي 20 مم، 80×80 مم",
+  "desc_en": "90° inside corner that carries a 20 mm magnetic track from the ceiling down onto the wall, 48V DC.",
+  "desc_ar": "زاوية وصل داخلية 90° تنقل المسار المغناطيسي 20 مم من السقف إلى الجدار، 48 فولت DC.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "80*80mm"
+  },
+  "pic": "pics/MG8.png",
+  "model": "MG8",
+  "status": "ok"
+ },
+ {
+  "code": "MG10",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° L corner for 20 mm magnetic track with side wings, 100x100 mm",
+  "name_ar": "زاوية وصل L 90° لمسار مغناطيسي 20 مم بأجنحة، 100×100 مم",
+  "desc_en": "L-shaped 90° corner with side wings for the 20 mm magnetic track with side wings, 48V DC, with contact tabs at both ends.",
+  "desc_ar": "زاوية وصل L بزاوية 90° بأجنحة جانبية للمسار المغناطيسي 20 مم ذي الأجنحة، 48 فولت DC، مع ألسنة توصيل في الطرفين.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "100*100mm"
+  },
+  "pic": "pics/MG10.png",
+  "model": "MG10",
+  "status": "ok"
+ },
+ {
+  "code": "MG12",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "Wall-to-wall inside connector for 20 mm magnetic track with side wings, 100x100 mm",
+  "name_ar": "وصلة جدار إلى جدار داخلية لمسار مغناطيسي 20 مم بأجنحة، 100×100 مم",
+  "desc_en": "Wall to wall connector (in): 90° inside corner with wings for the 20 mm magnetic track with side wings, 48V DC.",
+  "desc_ar": "وصلة جدار إلى جدار (داخلية): زاوية داخلية 90° بأجنحة للمسار المغناطيسي 20 مم ذي الأجنحة، 48 فولت DC.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "100*100mm"
+  },
+  "pic": "pics/MG12.png",
+  "model": "MG12",
+  "status": "ok"
+ },
+ {
+  "code": "MG130",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° corner, ceiling to ceiling (C to C), for 20 mm magnetic track",
+  "name_ar": "زاوية وصل 90° سقف إلى سقف (C to C) لمسار مغناطيسي 20 مم",
+  "desc_en": "90° corner (C to C) that joins two 20 mm magnetic tracks on the ceiling, 48V DC.",
+  "desc_ar": "زاوية وصل 90° (سقف إلى سقف) تربط مسارين مغناطيسيين 20 مم على السقف، 48 فولت DC.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "type": "Join L"
+  },
+  "pic": "pics/MG130.png",
+  "model": "MG130",
+  "status": "ok"
+ },
+ {
+  "code": "MG131",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° inside corner, ceiling to wall (C to W), for 20 mm magnetic track, 80x80 mm",
+  "name_ar": "زاوية وصل داخلية 90° سقف إلى جدار (C to W) لمسار مغناطيسي 20 مم، 80×80 مم",
+  "desc_en": "90° corner IN (C to W): inside corner that carries a 20 mm magnetic track from the ceiling onto the wall, 48V DC.",
+  "desc_ar": "زاوية داخلية 90° (من السقف إلى الجدار) تنقل المسار المغناطيسي 20 مم من السقف إلى الجدار، 48 فولت DC.",
+  "sp": {
+   "track": "20mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "80*80mm"
+  },
+  "pic": "pics/MG131.png",
+  "model": "MG131",
+  "status": "ok"
+ },
+ {
+  "code": "MG5",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° L corner for 35 mm magnetic track, 40x40 mm",
+  "name_ar": "زاوية وصل L 90° لمسار مغناطيسي 35 مم، 40×40 مم",
+  "desc_en": "L-shaped 90° corner for the 35 mm magnetic track, 48V DC.",
+  "desc_ar": "زاوية وصل على شكل L بزاوية 90° للمسار المغناطيسي 35 مم، 48 فولت DC.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "40*40mm"
+  },
+  "pic": "pics/MG5.png",
+  "model": null,
+  "status": "failed: picture and drawing are the same as the 20 mm MG6; SIZE 40*40 mm cannot be fitted to the 35 mm profile (38x79 mm), so the shape cannot be built without guessing"
+ },
+ {
+  "code": "MG7",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° inside corner, ceiling to wall, for 35 mm magnetic track, 40x40 mm",
+  "name_ar": "زاوية وصل داخلية 90° من السقف إلى الجدار لمسار مغناطيسي 35 مم، 40×40 مم",
+  "desc_en": "90° inside corner for the 35 mm magnetic track, 48V DC.",
+  "desc_ar": "زاوية وصل داخلية 90° للمسار المغناطيسي 35 مم، 48 فولت DC.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "40*40mm"
+  },
+  "pic": "pics/MG7.png",
+  "model": null,
+  "status": "failed: picture and drawing are the same as the 20 mm MG8; SIZE 40*40 mm cannot be fitted to the 35 mm profile (38x79 mm), so the shape cannot be built without guessing"
+ },
+ {
+  "code": "MG9",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "90° L-joint for 35 mm magnetic track with side wings, 100x100 mm",
+  "name_ar": "وصلة L 90° لمسار مغناطيسي 35 مم بأجنحة، 100×100 مم",
+  "desc_en": "L-joint 90° with side wings for the 35 mm magnetic track with side wings, 48V DC, with contact tabs at both ends.",
+  "desc_ar": "وصلة L بزاوية 90° بأجنحة جانبية للمسار المغناطيسي 35 مم ذي الأجنحة، 48 فولت DC، مع ألسنة توصيل في الطرفين.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "100*100mm"
+  },
+  "pic": "pics/MG9.png",
+  "model": "MG9",
+  "status": "ok"
+ },
+ {
+  "code": "MG11",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "Wall-to-wall inside connector for 35 mm magnetic track with side wings, 100x100 mm",
+  "name_ar": "وصلة جدار إلى جدار داخلية لمسار مغناطيسي 35 مم بأجنحة، 100×100 مم",
+  "desc_en": "Wall to wall connector (in): 90° inside corner with wings for the 35 mm magnetic track with side wings, 48V DC.",
+  "desc_ar": "وصلة جدار إلى جدار (داخلية): زاوية داخلية 90° بأجنحة للمسار المغناطيسي 35 مم ذي الأجنحة، 48 فولت DC.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "type": "Join L",
+   "dimensions": "100*100mm"
+  },
+  "pic": "pics/MG11.png",
+  "model": "MG11",
+  "status": "ok"
+ },
+ {
+  "code": "MG14",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Power supplies & feeds",
+  "name_en": "Power feed connector with 150 cm cable",
+  "name_ar": "وصلة تغذية كهرباء للمسار مع سلك 150 سم",
+  "desc_en": "Connector block that slides into the magnetic track and feeds it power through a 150 cm cable.",
+  "desc_ar": "قطعة توصيل تدخل في المسار المغناطيسي وتغذيه بالكهرباء عبر سلك بطول 150 سم.",
+  "sp": {
+   "dimensions": "( 150cm wire)"
+  },
+  "pic": "pics/MG14.png",
+  "model": "MG14",
+  "status": "ok"
+ },
+ {
+  "code": "MG15",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "Straight connector for magnetic track",
+  "name_ar": "وصلة مستقيمة للمسار المغناطيسي",
+  "desc_en": "Straight connector: two connector blocks joined end to end, used to join two magnetic tracks in a straight line.",
+  "desc_ar": "وصلة مستقيمة: قطعتا توصيل متصلتان طرفاً لطرف لربط مسارين مغناطيسيين على خط مستقيم.",
+  "sp": {
+   "type": "STRAIGHT"
+  },
+  "pic": "pics/MG15.png",
+  "model": "MG15",
+  "status": "ok"
+ },
+ {
+  "code": "MG16",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Connectors & corners",
+  "name_en": "Flexible cable connector for magnetic track",
+  "name_ar": "وصلة مرنة بسلك للمسار المغناطيسي",
+  "desc_en": "Two connector blocks joined by a flexible cable, to link two magnetic track runs.",
+  "desc_ar": "قطعتا توصيل يربط بينهما سلك مرن، لوصل مقطعين من المسار المغناطيسي.",
+  "sp": {},
+  "pic": "pics/MG16.png",
+  "model": "MG16",
+  "status": "ok"
+ },
+ {
+  "code": "MG19",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "Connection strip with six clips",
+  "name_ar": "شريحة توصيل بستة مشابك",
+  "desc_en": "Flat connection strip with six square clips (shown as a pair in the list picture).",
+  "desc_ar": "شريحة توصيل مسطحة بستة مشابك مربعة (تظهر قطعتان في صورة القائمة).",
+  "sp": {},
+  "pic": "pics/MG19.png",
+  "model": "MG19",
+  "status": "ok"
+ },
+ {
+  "code": "MG20",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "Flat joining plate with four holes",
+  "name_ar": "صفيحة وصل مسطحة بأربعة ثقوب",
+  "desc_en": "Flat black joining plate with four holes.",
+  "desc_ar": "صفيحة وصل مسطحة سوداء بأربعة ثقوب.",
+  "sp": {},
+  "pic": "pics/MG20.png",
+  "model": "MG20",
+  "status": "ok"
+ },
+ {
+  "code": "MG21",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "Small mounting clip",
+  "name_ar": "مشبك تثبيت صغير",
+  "desc_en": "Small bent metal clip with two holes.",
+  "desc_ar": "مشبك معدني صغير مثني بثقبين.",
+  "sp": {},
+  "pic": "pics/MG21.png",
+  "model": "MG21",
+  "status": "ok"
+ },
+ {
+  "code": "MG17",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "End cap for 35 mm magnetic track",
+  "name_ar": "غطاء نهاية لمسار مغناطيسي 35 مم",
+  "desc_en": "Flat end cap that closes the end of the 35 mm magnetic track.",
+  "desc_ar": "غطاء نهاية مسطح يغلق طرف المسار المغناطيسي 35 مم.",
+  "sp": {
+   "track": "35mm"
+  },
+  "pic": "pics/MG17.png",
+  "model": "MG17",
+  "status": "ok"
+ },
+ {
+  "code": "MG136",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "Stepped end cap for 35 mm magnetic track",
+  "name_ar": "غطاء نهاية مدرّج لمسار مغناطيسي 35 مم",
+  "desc_en": "Stepped-outline end cap for the 35 mm magnetic track.",
+  "desc_ar": "غطاء نهاية بحواف مدرّجة للمسار المغناطيسي 35 مم.",
+  "sp": {
+   "track": "35mm"
+  },
+  "pic": "pics/MG136.png",
+  "model": "MG136",
+  "status": "ok"
+ },
+ {
+  "code": "MG18",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "End cap for 20 mm magnetic track",
+  "name_ar": "غطاء نهاية لمسار مغناطيسي 20 مم",
+  "desc_en": "Flat end cap that closes the end of the 20 mm magnetic track.",
+  "desc_ar": "غطاء نهاية مسطح يغلق طرف المسار المغناطيسي 20 مم.",
+  "sp": {
+   "track": "20mm"
+  },
+  "pic": "pics/MG18.png",
+  "model": "MG18",
+  "status": "ok"
+ },
+ {
+  "code": "MG137",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "Stepped end cap for 20 mm magnetic track",
+  "name_ar": "غطاء نهاية مدرّج لمسار مغناطيسي 20 مم",
+  "desc_en": "Stepped-outline end cap for the 20 mm magnetic track.",
+  "desc_ar": "غطاء نهاية بحواف مدرّجة للمسار المغناطيسي 20 مم.",
+  "sp": {
+   "track": "20mm"
+  },
+  "pic": "pics/MG137.png",
+  "model": "MG137",
+  "status": "ok"
+ },
+ {
+  "code": "MG129",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Accessories",
+  "name_en": "Square end cap for 20 mm magnetic track",
+  "name_ar": "غطاء نهاية مربع لمسار مغناطيسي 20 مم",
+  "desc_en": "Square end cap for the 20 mm magnetic track, with a round cable opening and locating pins.",
+  "desc_ar": "غطاء نهاية مربع للمسار المغناطيسي 20 مم، فيه فتحة دائرية للسلك ومسامير تثبيت.",
+  "sp": {
+   "track": "20mm"
+  },
+  "pic": "pics/MG129.png",
+  "model": "MG129",
+  "status": "ok"
+ },
+ {
+  "code": "MG60",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Power supplies & feeds",
+  "name_en": "In-track power supply 100W for 20 mm magnetic track",
+  "name_ar": "باور سبلاي داخل المسار 100W لمسار مغناطيسي 20 مم",
+  "desc_en": "100W power supply that fits inside the 20 mm magnetic track (IN Track), 48V DC output, with a supply cable.",
+  "desc_ar": "باور سبلاي بقدرة 100W يركب داخل المسار المغناطيسي 20 مم، خرج 48 فولت DC، مع سلك تغذية.",
+  "sp": {
+   "power": "100W",
+   "voltage": "48VDC",
+   "track": "20mm",
+   "dimensions": "L280*W22*H25MM",
+   "installation": "IN Track"
+  },
+  "pic": "pics/MG60.png",
+  "model": "MG60",
+  "status": "ok"
+ },
+ {
+  "code": "MG61",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Power supplies & feeds",
+  "name_en": "In-track power supply 200W for 20 mm magnetic track",
+  "name_ar": "باور سبلاي داخل المسار 200W لمسار مغناطيسي 20 مم",
+  "desc_en": "200W power supply that fits inside the 20 mm magnetic track (IN Track), 48V DC output, with a supply cable.",
+  "desc_ar": "باور سبلاي بقدرة 200W يركب داخل المسار المغناطيسي 20 مم، خرج 48 فولت DC، مع سلك تغذية.",
+  "sp": {
+   "power": "200W",
+   "voltage": "48VDC",
+   "track": "20mm",
+   "dimensions": "280*W22*H25MM",
+   "installation": "IN Track"
+  },
+  "pic": "pics/MG61.png",
+  "model": "MG61",
+  "status": "ok"
+ },
+ {
+  "code": "MG62",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Power supplies & feeds",
+  "name_en": "In-track power supply 100W for 35 mm magnetic track",
+  "name_ar": "باور سبلاي داخل المسار 100W لمسار مغناطيسي 35 مم",
+  "desc_en": "100W power supply that fits inside the 35 mm magnetic track (IN Track), 48V DC output.",
+  "desc_ar": "باور سبلاي بقدرة 100W يركب داخل المسار المغناطيسي 35 مم، خرج 48 فولت DC.",
+  "sp": {
+   "power": "100W",
+   "voltage": "48VDC",
+   "track": "35mm",
+   "dimensions": "L215*34*50MM",
+   "installation": "IN Track"
+  },
+  "pic": "pics/MG62.png",
+  "model": "MG62",
+  "status": "ok"
+ },
+ {
+  "code": "MG63",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Power supplies & feeds",
+  "name_en": "In-track power supply 200W for 35 mm magnetic track",
+  "name_ar": "باور سبلاي داخل المسار 200W لمسار مغناطيسي 35 مم",
+  "desc_en": "200W power supply that fits inside the 35 mm magnetic track (IN Track), 48V DC output.",
+  "desc_ar": "باور سبلاي بقدرة 200W يركب داخل المسار المغناطيسي 35 مم، خرج 48 فولت DC.",
+  "sp": {
+   "power": "200W",
+   "voltage": "48VDC",
+   "track": "35mm",
+   "dimensions": "215*34*50MM",
+   "installation": "IN Track"
+  },
+  "pic": "pics/MG63.png",
+  "model": "MG63",
+  "status": "ok"
+ },
+ {
+  "code": "MG64",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Power supplies & feeds",
+  "name_en": "In-track power supply 300W for 35 mm magnetic track",
+  "name_ar": "باور سبلاي داخل المسار 300W لمسار مغناطيسي 35 مم",
+  "desc_en": "300W power supply that fits inside the 35 mm magnetic track (IN Track), 48V DC output.",
+  "desc_ar": "باور سبلاي بقدرة 300W يركب داخل المسار المغناطيسي 35 مم، خرج 48 فولت DC.",
+  "sp": {
+   "power": "300W",
+   "voltage": "48VDC",
+   "track": "35mm",
+   "dimensions": "215*34*50MM",
+   "installation": "IN Track"
+  },
+  "pic": "pics/MG64.png",
+  "model": "MG64",
+  "status": "ok"
+ }
+]

@@ -1,0 +1,935 @@
+[
+ {
+  "code": "MG26",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille linear light 30W, 405 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية جريل 30 واط، 405 مم، لمسار 35 مم",
+  "desc_en": "Linear grille light with a row of small square cells, for 35 mm magnetic track, 48VDC, 30W. Listed with the same specification as MG109 and MG165; the list does not state how these codes differ.",
+  "desc_ar": "إنارة خطية جريل بصف من الخلايا المربعة الصغيرة، لمسار مغناطيسي 35 مم، 48 فولت DC، 30 واط. مدرج بنفس مواصفات MG109 و MG165؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "30W",
+   "dimensions": "L405*W34*H50.5"
+  },
+  "pic": "pics/MG26.png",
+  "model": "MG26",
+  "status": "ok"
+ },
+ {
+  "code": "MG109",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille linear light 30W, 405 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية جريل 30 واط، 405 مم، لمسار 35 مم",
+  "desc_en": "Linear grille light with a row of small square cells, for 35 mm magnetic track, 48VDC, 30W. Listed with the same specification as MG26 and MG165; the list does not state how these codes differ.",
+  "desc_ar": "إنارة خطية جريل بصف من الخلايا المربعة الصغيرة، لمسار مغناطيسي 35 مم، 48 فولت DC، 30 واط. مدرج بنفس مواصفات MG26 و MG165؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "30W",
+   "dimensions": "L405*W34*H50.5"
+  },
+  "pic": "pics/MG109.png",
+  "model": "MG109",
+  "status": "ok"
+ },
+ {
+  "code": "MG165",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille linear light 30W, 405 mm, for 35 mm track",
+  "name_ar": "إنارة خطية مغناطيسية جريل 30 واط، 405 مم، لمسار 35 مم",
+  "desc_en": "Linear grille light with a row of small square cells, for 35 mm magnetic track, 48VDC, 30W. Listed with the same specification as MG26 and MG109; the list does not state how these codes differ.",
+  "desc_ar": "إنارة خطية جريل بصف من الخلايا المربعة الصغيرة، لمسار مغناطيسي 35 مم، 48 فولت DC، 30 واط. مدرج بنفس مواصفات MG26 و MG109؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "30W",
+   "dimensions": "L405*W34*H50.5"
+  },
+  "pic": "pics/MG165.png",
+  "model": "MG165",
+  "status": "ok"
+ },
+ {
+  "code": "MG134",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic light with 4 round heads, 4x3W, for 35 mm track",
+  "name_ar": "إنارة مغناطيسية بأربع رؤوس دائرية 4×3 واط، لمسار 35 مم",
+  "desc_en": "Rectangular body with four round light heads in a row, for 35 mm magnetic track, 48VDC, 4*3W. Listed with the same specification as MG135; the list does not state how these codes differ.",
+  "desc_ar": "جسم مستطيل بأربع رؤوس إنارة دائرية في صف واحد، لمسار مغناطيسي 35 مم، 48 فولت DC، 4×3 واط. مدرج بنفس مواصفات MG135؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "4*3W",
+   "dimensions": "L173.5*W34*H58.6mm"
+  },
+  "pic": "pics/MG134.png",
+  "model": "MG134",
+  "status": "ok"
+ },
+ {
+  "code": "MG135",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic light with 4 round heads, 4x3W, for 35 mm track",
+  "name_ar": "إنارة مغناطيسية بأربع رؤوس دائرية 4×3 واط، لمسار 35 مم",
+  "desc_en": "Rectangular body with four round light heads in a row, for 35 mm magnetic track, 48VDC, 4*3W. Listed with the same specification as MG134; the list does not state how these codes differ.",
+  "desc_ar": "جسم مستطيل بأربع رؤوس إنارة دائرية في صف واحد، لمسار مغناطيسي 35 مم، 48 فولت DC، 4×3 واط. مدرج بنفس مواصفات MG134؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "4*3W",
+   "dimensions": "L173.5*W34*H58.6mm"
+  },
+  "pic": "pics/MG135.png",
+  "model": "MG135",
+  "status": "ok"
+ },
+ {
+  "code": "MG29",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille box light 10W, 5 cells, for 35 mm track",
+  "name_ar": "إنارة مغناطيسية جريل صندوقية 10 واط، 5 خلايا، لمسار 35 مم",
+  "desc_en": "Flat box light with five square cells on one face, held under the track adapter by a round pivot; for 35 mm magnetic track, 48VDC, 10W. Listed with the same specification as MG167; the list does not state how these codes differ.",
+  "desc_ar": "إنارة صندوقية مسطحة بخمس خلايا مربعة على وجه واحد، معلّقة تحت قطعة المسار بمفصل دائري؛ لمسار مغناطيسي 35 مم، 48 فولت DC، 10 واط. مدرج بنفس مواصفات MG167؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "10W",
+   "dimensions": "L136*W34*H140"
+  },
+  "pic": "pics/MG29.png",
+  "model": "MG29",
+  "status": "ok"
+ },
+ {
+  "code": "MG167",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille box light 10W, 5 cells, for 35 mm track",
+  "name_ar": "إنارة مغناطيسية جريل صندوقية 10 واط، 5 خلايا، لمسار 35 مم",
+  "desc_en": "Flat box light with five square cells on one face, held under the track adapter by a round pivot; for 35 mm magnetic track, 48VDC, 10W. Listed with the same specification as MG29; the list does not state how these codes differ.",
+  "desc_ar": "إنارة صندوقية مسطحة بخمس خلايا مربعة على وجه واحد، معلّقة تحت قطعة المسار بمفصل دائري؛ لمسار مغناطيسي 35 مم، 48 فولت DC، 10 واط. مدرج بنفس مواصفات MG29؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "10W",
+   "dimensions": "L136*W34*H140"
+  },
+  "pic": "pics/MG167.png",
+  "model": "MG167",
+  "status": "ok"
+ },
+ {
+  "code": "MG31",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 5W, Ø36 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 5 واط، قطر 36 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 5W. Listed with the same specification as MG112; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 5 واط. مدرج بنفس مواصفات MG112؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "5W",
+   "dimensions": "D36*L90*H150mm"
+  },
+  "pic": "pics/MG31.png",
+  "model": "MG31",
+  "status": "ok"
+ },
+ {
+  "code": "MG112",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 5W, Ø36 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 5 واط، قطر 36 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 5W. Listed with the same specification as MG31; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 5 واط. مدرج بنفس مواصفات MG31؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "5W",
+   "dimensions": "D36*L90*H150mm"
+  },
+  "pic": "pics/MG112.png",
+  "model": "MG112",
+  "status": "ok"
+ },
+ {
+  "code": "MG32",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 7W, Ø36 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 7 واط، قطر 36 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 7W. Listed with the same specification as MG113; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 7 واط. مدرج بنفس مواصفات MG113؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "7W",
+   "dimensions": "D36*L90*H150mm"
+  },
+  "pic": "pics/MG32.png",
+  "model": "MG32",
+  "status": "ok"
+ },
+ {
+  "code": "MG113",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 7W, Ø36 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 7 واط، قطر 36 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 7W. Listed with the same specification as MG32; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 7 واط. مدرج بنفس مواصفات MG32؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "7W",
+   "dimensions": "D36*L90*H150mm"
+  },
+  "pic": "pics/MG113.png",
+  "model": "MG113",
+  "status": "ok"
+ },
+ {
+  "code": "MG33",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 9W, Ø48 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 9 واط، قطر 48 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG114; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG114؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D48*L150*H205mm"
+  },
+  "pic": "pics/MG33.png",
+  "model": "MG33",
+  "status": "ok"
+ },
+ {
+  "code": "MG114",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 9W, Ø48 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 9 واط، قطر 48 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG33; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG33؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D48*L150*H205mm"
+  },
+  "pic": "pics/MG114.png",
+  "model": "MG114",
+  "status": "ok"
+ },
+ {
+  "code": "MG34",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 12W, Ø48 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 12 واط، قطر 48 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 12W. Listed with the same specification as MG115 and MG169; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 12 واط. مدرج بنفس مواصفات MG115 و MG169؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "12W",
+   "dimensions": "D48*L150*H205mm"
+  },
+  "pic": "pics/MG34.png",
+  "model": "MG34",
+  "status": "ok"
+ },
+ {
+  "code": "MG115",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 12W, Ø48 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 12 واط، قطر 48 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 12W. Listed with the same specification as MG34 and MG169; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 12 واط. مدرج بنفس مواصفات MG34 و MG169؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "12W",
+   "dimensions": "D48*L150*H205mm"
+  },
+  "pic": "pics/MG115.png",
+  "model": "MG115",
+  "status": "ok"
+ },
+ {
+  "code": "MG169",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic track spot 12W, Ø48 mm, for 35 mm track",
+  "name_ar": "سبوت مغناطيسي 12 واط، قطر 48 مم، لمسار 35 مم",
+  "desc_en": "Tube spot on a stem under a magnetic adapter, for 35 mm magnetic track, 48VDC, 12W. Listed with the same specification as MG34 and MG115; the list does not state how these codes differ.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة تثبيت مغناطيسية، لمسار مغناطيسي 35 مم، 48 فولت DC، 12 واط. مدرج بنفس مواصفات MG34 و MG115؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "35mm",
+   "voltage": "48VDC",
+   "power": "12W",
+   "dimensions": "D48*L150*H205mm"
+  },
+  "pic": "pics/MG169.png",
+  "model": "MG169",
+  "status": "ok"
+ },
+ {
+  "code": "MG50",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant, tube Ø39 x 290 mm, 9W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية أنبوبية قطر 39 × 290 مم، 9 واط، لمسار 20/35 مم",
+  "desc_en": "Tube pendant on a cable, for 20/35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG116 and MG170; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة أنبوبية على كيبل، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG116 و MG170؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D39*H290mm"
+  },
+  "pic": "pics/MG50.png",
+  "model": "MG50",
+  "status": "ok"
+ },
+ {
+  "code": "MG116",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant, tube Ø39 x 290 mm, 9W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية أنبوبية قطر 39 × 290 مم، 9 واط، لمسار 20/35 مم",
+  "desc_en": "Tube pendant on a cable, for 20/35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG50 and MG170; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة أنبوبية على كيبل، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG50 و MG170؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D39*H290mm"
+  },
+  "pic": "pics/MG116.png",
+  "model": "MG116",
+  "status": "ok"
+ },
+ {
+  "code": "MG170",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant, tube Ø39 x 290 mm, 9W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية أنبوبية قطر 39 × 290 مم، 9 واط، لمسار 20/35 مم",
+  "desc_en": "Tube pendant on a cable, for 20/35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG50 and MG116; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة أنبوبية على كيبل، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG50 و MG116؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D39*H290mm"
+  },
+  "pic": "pics/MG170.png",
+  "model": "MG170",
+  "status": "ok"
+ },
+ {
+  "code": "MG51",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant, cone Ø54 x 290 mm, 7W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية مخروطية قطر 54 × 290 مم، 7 واط، لمسار 20/35 مم",
+  "desc_en": "Cone pendant on a cable, narrow at the top and open at the bottom, for 20/35 mm magnetic track, 48VDC, 7W. Listed with the same specification as MG117 and MG171; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة مخروطية على كيبل، ضيقة من الأعلى ومفتوحة من الأسفل، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 7 واط. مدرج بنفس مواصفات MG117 و MG171؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "7W",
+   "dimensions": "D54*H290mm"
+  },
+  "pic": "pics/MG51.png",
+  "model": "MG51",
+  "status": "ok"
+ },
+ {
+  "code": "MG117",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant, cone Ø54 x 290 mm, 7W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية مخروطية قطر 54 × 290 مم، 7 واط، لمسار 20/35 مم",
+  "desc_en": "Cone pendant on a cable, narrow at the top and open at the bottom, for 20/35 mm magnetic track, 48VDC, 7W. Listed with the same specification as MG51 and MG171; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة مخروطية على كيبل، ضيقة من الأعلى ومفتوحة من الأسفل، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 7 واط. مدرج بنفس مواصفات MG51 و MG171؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "7W",
+   "dimensions": "D54*H290mm"
+  },
+  "pic": "pics/MG117.png",
+  "model": "MG117",
+  "status": "ok"
+ },
+ {
+  "code": "MG171",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant, cone Ø54 x 290 mm, 7W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية مخروطية قطر 54 × 290 مم، 7 واط، لمسار 20/35 مم",
+  "desc_en": "Cone pendant on a cable, narrow at the top and open at the bottom, for 20/35 mm magnetic track, 48VDC, 7W. Listed with the same specification as MG51 and MG117; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة مخروطية على كيبل، ضيقة من الأعلى ومفتوحة من الأسفل، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 7 واط. مدرج بنفس مواصفات MG51 و MG117؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "7W",
+   "dimensions": "D54*H290mm"
+  },
+  "pic": "pics/MG171.png",
+  "model": "MG171",
+  "status": "ok"
+ },
+ {
+  "code": "MG49",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant with collar ring, Ø39 x 290 mm, 9W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية بحلقة، قطر 39 × 290 مم، 9 واط، لمسار 20/35 مم",
+  "desc_en": "Tube pendant on a cable with a wider collar ring on the tube, for 20/35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG118 and MG172; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة أنبوبية على كيبل مع حلقة أعرض على الأنبوب، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG118 و MG172؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D39*H290mm"
+  },
+  "pic": "pics/MG49.png",
+  "model": "MG49",
+  "status": "ok"
+ },
+ {
+  "code": "MG118",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant with collar ring, Ø39 x 290 mm, 9W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية بحلقة، قطر 39 × 290 مم، 9 واط، لمسار 20/35 مم",
+  "desc_en": "Tube pendant on a cable with a wider collar ring on the tube, for 20/35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG49 and MG172; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة أنبوبية على كيبل مع حلقة أعرض على الأنبوب، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG49 و MG172؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D39*H290mm"
+  },
+  "pic": "pics/MG118.png",
+  "model": "MG118",
+  "status": "ok"
+ },
+ {
+  "code": "MG172",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Pendants & suspended",
+  "name_en": "Magnetic pendant with collar ring, Ø39 x 290 mm, 9W, for 20/35 mm track",
+  "name_ar": "معلّقة مغناطيسية بحلقة، قطر 39 × 290 مم، 9 واط، لمسار 20/35 مم",
+  "desc_en": "Tube pendant on a cable with a wider collar ring on the tube, for 20/35 mm magnetic track, 48VDC, 9W. Listed with the same specification as MG49 and MG118; the list does not state how these codes differ.",
+  "desc_ar": "معلّقة أنبوبية على كيبل مع حلقة أعرض على الأنبوب، لمسار مغناطيسي 20/35 مم، 48 فولت DC، 9 واط. مدرج بنفس مواصفات MG49 و MG118؛ القائمة لا تذكر الفرق بين هذه الأكواد.",
+  "sp": {
+   "track": "20/35mm",
+   "voltage": "48VDC",
+   "power": "9W",
+   "dimensions": "D39*H290mm"
+  },
+  "pic": "pics/MG172.png",
+  "model": "MG172",
+  "status": "ok"
+ },
+ {
+  "code": "MS01",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Tracks",
+  "name_en": "MS magnetic track, surface / suspended, 3 m",
+  "name_ar": "مسار مغناطيسي MS سطحي / معلّق، 3 متر",
+  "desc_en": "Magnetic track for surface or suspended installation, DC48V. Includes 1 aluminium track, 1 iron bar, 2 conductors (0.85 mm flat purple copper) and 2 end caps.",
+  "desc_ar": "مسار مغناطيسي للتركيب السطحي أو المعلّق، 48 فولت DC. يشمل مسار ألمنيوم واحد، قضيب حديد واحد، موصلين (نحاس أحمر مسطح 0.85 مم) وغطاءين للنهايات.",
+  "sp": {
+   "voltage": "DC48V",
+   "installation": "Surface / Suspendant",
+   "material": "Copper&Aluminum&Iron",
+   "weight": "322g / m",
+   "finish": "Black",
+   "dimensions": "L3000*W13*H24 mm"
+  },
+  "pic": "pics/MS01.png",
+  "model": "MS01",
+  "status": "ok"
+ },
+ {
+  "code": "MS02",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Tracks",
+  "name_en": "MS magnetic track, recessed, 3 m",
+  "name_ar": "مسار مغناطيسي MS غاطس، 3 متر",
+  "desc_en": "Recessed magnetic track, DC48V, for a 12 mm sealing plate. Includes 1 aluminium track, 1 iron bar, 2 conductors (0.85 mm flat purple copper) and 2 end caps.",
+  "desc_ar": "مسار مغناطيسي غاطس، 48 فولت DC، للوح سقف بسماكة 12 مم. يشمل مسار ألمنيوم واحد، قضيب حديد واحد، موصلين (نحاس أحمر مسطح 0.85 مم) وغطاءين للنهايات.",
+  "sp": {
+   "voltage": "DC48V",
+   "installation": "Recessed",
+   "material": "Copper&Aluminum&Iron",
+   "sealing_plate": "12mm",
+   "weight": "355g / m",
+   "finish": "Black",
+   "dimensions": "L3000*W42*H24 mm"
+  },
+  "pic": "pics/MS02.png",
+  "model": "MS02",
+  "status": "ok"
+ },
+ {
+  "code": "MS05",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS horizontal corner, surface track",
+  "name_ar": "زاوية أفقية MS للمسار السطحي",
+  "desc_en": "Corner piece for MS magnetic track; the corner includes the splicing.",
+  "desc_ar": "قطعة زاوية للمسار المغناطيسي MS؛ الزاوية تشمل قطعة الوصل.",
+  "sp": {
+   "finish": "Black",
+   "dimensions": "L60*W60*H24mm"
+  },
+  "pic": "pics/MS05.png",
+  "model": "MS05",
+  "status": "ok"
+ },
+ {
+  "code": "MS06",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS horizontal corner, recessed track",
+  "name_ar": "زاوية أفقية MS للمسار الغاطس",
+  "desc_en": "Corner piece for MS magnetic track; the corner includes the splicing.",
+  "desc_ar": "قطعة زاوية للمسار المغناطيسي MS؛ الزاوية تشمل قطعة الوصل.",
+  "sp": {
+   "finish": "Black",
+   "dimensions": "L60*W60*H24mm"
+  },
+  "pic": "pics/MS06.png",
+  "model": "MS06",
+  "status": "ok"
+ },
+ {
+  "code": "MS10",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS vertical corner, surface track",
+  "name_ar": "زاوية عمودية MS للمسار السطحي",
+  "desc_en": "Corner piece for MS magnetic track; the corner includes the splicing.",
+  "desc_ar": "قطعة زاوية للمسار المغناطيسي MS؛ الزاوية تشمل قطعة الوصل.",
+  "sp": {
+   "finish": "Black",
+   "dimensions": "L60*W60*H24mm"
+  },
+  "pic": "pics/MS10.png",
+  "model": "MS10",
+  "status": "ok"
+ },
+ {
+  "code": "MS11",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS vertical corner, recessed track",
+  "name_ar": "زاوية عمودية MS للمسار الغاطس",
+  "desc_en": "Corner piece for MS magnetic track; the corner includes the splicing.",
+  "desc_ar": "قطعة زاوية للمسار المغناطيسي MS؛ الزاوية تشمل قطعة الوصل.",
+  "sp": {
+   "finish": "Black",
+   "dimensions": "L60*W60*H24mm"
+  },
+  "pic": "pics/MS11.png",
+  "model": "MS11",
+  "status": "ok"
+ },
+ {
+  "code": "MS13",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Power supplies & feeds",
+  "name_en": "MS input module with 0.15 m wires",
+  "name_ar": "موديول تغذية MS مع أسلاك 0.15 م",
+  "desc_en": "Input module with 2 pcs 0.15 m wire 0.75 mm²; connects the DC power supply with the track.",
+  "desc_ar": "موديول إدخال مع سلكين 0.15 م بمقطع 0.75 مم²؛ يوصل الباور سبلاي DC بالمسار.",
+  "sp": {
+   "dimensions": "L17*H16*W6mm"
+  },
+  "pic": "pics/MS13.png",
+  "model": "MS13",
+  "status": "ok"
+ },
+ {
+  "code": "MS14",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS connect module, track to track",
+  "name_ar": "موديول وصل MS بين المسارات",
+  "desc_en": "Connect module for all the track: two contact modules joined by a rod.",
+  "desc_ar": "موديول وصل لكل المسارات: قطعتا توصيل يربطهما ذراع.",
+  "sp": {
+   "dimensions": "L207XH16XW6mm"
+  },
+  "pic": "pics/MS14.png",
+  "model": "MS14",
+  "status": "ok"
+ },
+ {
+  "code": "MS15",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Accessories",
+  "name_en": "Stainless steel hanging wire for track, 1500 mm",
+  "name_ar": "سلك ستانلس ستيل لتعليق المسار، 1500 مم",
+  "desc_en": "Stainless steel wire for hanging track.",
+  "desc_ar": "سلك ستانلس ستيل لتعليق المسار.",
+  "sp": {
+   "material": "Stainless steel",
+   "dimensions": "Length: 1500mm"
+  },
+  "pic": "pics/MS15.png",
+  "model": null,
+  "status": "failed: picture is a loose kit (coiled wires, grippers, anchors, screws) with no drawing or part sizes; not modelled"
+ },
+ {
+  "code": "MS16",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS connecting plate for recessed track, 70 mm",
+  "name_ar": "صفيحة وصل MS للمسار الغاطس، 70 مم",
+  "desc_en": "Used for recessed track; fixed on the side of the recessed track to connect track A to B.",
+  "desc_ar": "تستخدم للمسار الغاطس؛ تثبت على جانب المسار لوصل المسار A بالمسار B.",
+  "sp": {
+   "dimensions": "L70xW9.5xH1.0mm"
+  },
+  "pic": "pics/MS16.png",
+  "model": "MS16",
+  "status": "ok"
+ },
+ {
+  "code": "MS17",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Connectors & corners",
+  "name_en": "MS connecting plate for track, 60 mm",
+  "name_ar": "صفيحة وصل MS للمسار، 60 مم",
+  "desc_en": "Used for track; fixed on the side of the track to connect track A to B.",
+  "desc_ar": "تستخدم للمسار؛ تثبت على جانب المسار لوصل المسار A بالمسار B.",
+  "sp": {
+   "dimensions": "L60xW9.5xH1.4mm"
+  },
+  "pic": "pics/MS17.png",
+  "model": "MS17",
+  "status": "ok"
+ },
+ {
+  "code": "MS22",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Power supplies & feeds",
+  "name_en": "MS on-track power supply 100W",
+  "name_ar": "باور سبلاي MS على المسار 100 واط",
+  "desc_en": "Power supply that mounts on the track. 100W, input 180-265Vac, output DC48V, 2.1A.",
+  "desc_ar": "باور سبلاي يركب على المسار. 100 واط، دخل 180-265 فولت AC، خرج 48 فولت DC، 2.1 أمبير.",
+  "sp": {
+   "power": "100W",
+   "voltage": "Input 180-265Vac / Output DC48V",
+   "current": "2.1A",
+   "installation": "On-Track",
+   "finish": "Black",
+   "dimensions": "L150*W48*H25mm"
+  },
+  "pic": "pics/MS22.png",
+  "model": "MS22",
+  "status": "ok"
+ },
+ {
+  "code": "MS24",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Linear lights",
+  "name_en": "MS magnetic linear light 9W, 290 mm, opal",
+  "name_ar": "إنارة خطية مغناطيسية MS 9 واط، 290 مم، أوبال",
+  "desc_en": "Slim linear light with an opal strip, for MS magnetic track. 9W, 105°, 3000K/4000K, CRI>90.",
+  "desc_ar": "إنارة خطية نحيفة بشريط أوبال، لمسار MS المغناطيسي. 9 واط، 105°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "9W",
+   "beam": "105°",
+   "led": "PCS 2835",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "L290*H19*W10mm"
+  },
+  "pic": "pics/MS24.png",
+  "model": "MS24",
+  "status": "ok"
+ },
+ {
+  "code": "MS25",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Linear lights",
+  "name_en": "MS magnetic linear light 18W, 570 mm, opal",
+  "name_ar": "إنارة خطية مغناطيسية MS 18 واط، 570 مم، أوبال",
+  "desc_en": "Slim linear light with an opal strip, for MS magnetic track. 18W, 105°, 3000K/4000K, CRI>90.",
+  "desc_ar": "إنارة خطية نحيفة بشريط أوبال، لمسار MS المغناطيسي. 18 واط، 105°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "18W",
+   "beam": "105°",
+   "led": "PCS 2835",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "L570*H19*W10mm"
+  },
+  "pic": "pics/MS25.png",
+  "model": "MS25",
+  "status": "ok"
+ },
+ {
+  "code": "MS30",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Grille lights",
+  "name_en": "MS magnetic grille linear light 9W, 290 mm",
+  "name_ar": "إنارة خطية مغناطيسية MS جريل 9 واط، 290 مم",
+  "desc_en": "Slim linear light with a row of small square cells, for MS magnetic track. 9W, 60°, 3000K/4000K, CRI>90.",
+  "desc_ar": "إنارة خطية نحيفة بصف من الخلايا المربعة الصغيرة، لمسار MS المغناطيسي. 9 واط، 60°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "9W",
+   "beam": "60°",
+   "led": "PCS 3030",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "L290*H19*W10mm"
+  },
+  "pic": "pics/MS30.png",
+  "model": "MS30",
+  "status": "ok"
+ },
+ {
+  "code": "MS39",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Linear lights",
+  "name_en": "MS folding linear light 9W, 290 mm, opal",
+  "name_ar": "إنارة خطية قابلة للطي MS 9 واط، 290 مم، أوبال",
+  "desc_en": "Linear light with an opal bar hinged to a flat back panel, folded out at an angle, for MS magnetic track. 9W, 105°, 3000K/4000K, CRI>90.",
+  "desc_ar": "إنارة خطية بشريط أوبال مثبت بمفصل على لوح خلفي مسطح ويفتح بزاوية، لمسار MS المغناطيسي. 9 واط، 105°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "9W",
+   "beam": "105°",
+   "led": "PCS 2835",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "L290*H68*W10mm"
+  },
+  "pic": "pics/MS39.png",
+  "model": "MS39",
+  "status": "ok"
+ },
+ {
+  "code": "MS40",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Grille lights",
+  "name_en": "MS folding grille light 4.5W, 150 mm",
+  "name_ar": "إنارة جريل قابلة للطي MS 4.5 واط، 150 مم",
+  "desc_en": "Grille bar with small square cells hinged to a flat back panel, folded out at an angle, for MS magnetic track. 4.5W, 60°, 3000K/4000K, CRI>90.",
+  "desc_ar": "شريط جريل بخلايا مربعة صغيرة مثبت بمفصل على لوح خلفي ويفتح بزاوية، لمسار MS المغناطيسي. 4.5 واط، 60°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "4.5W",
+   "beam": "60°",
+   "led": "PCS 3030",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "L150*H68*W10mm"
+  },
+  "pic": "pics/MS40.png",
+  "model": "MS40",
+  "status": "ok"
+ },
+ {
+  "code": "MS41",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Grille lights",
+  "name_en": "MS folding grille light 9W, 290 mm",
+  "name_ar": "إنارة جريل قابلة للطي MS 9 واط، 290 مم",
+  "desc_en": "Grille bar with small square cells hinged to a flat back panel, folded out at an angle, for MS magnetic track. 9W, 60°, 3000K/4000K, CRI>90.",
+  "desc_ar": "شريط جريل بخلايا مربعة صغيرة مثبت بمفصل على لوح خلفي ويفتح بزاوية، لمسار MS المغناطيسي. 9 واط، 60°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "9W",
+   "beam": "60°",
+   "led": "PCS 3030",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "L290*H68*W10mm"
+  },
+  "pic": "pics/MS41.png",
+  "model": "MS41",
+  "status": "ok"
+ },
+ {
+  "code": "MS45",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Spots",
+  "name_en": "MS magnetic track spot 4W, Φ72 mm, COB 24°",
+  "name_ar": "سبوت مغناطيسي MS 4 واط، قطر 72 مم، COB 24°",
+  "desc_en": "Round can spot with a deep recessed light, on a short stem under the adapter, for MS magnetic track. COB, 4W, 24°, 3000K/4000K, CRI>90.",
+  "desc_ar": "سبوت أسطواني بإضاءة غائرة عميقة، على ذراع قصير تحت قطعة التثبيت، لمسار MS المغناطيسي. COB، 4 واط، 24°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "4W",
+   "beam": "24°",
+   "led": "PCS COB",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "Ф72*78mm"
+  },
+  "pic": "pics/MS45.png",
+  "model": "MS45",
+  "status": "ok"
+ },
+ {
+  "code": "MS55",
+  "series": "MS",
+  "list": "MS Magnetic Light",
+  "group": "Spots",
+  "name_en": "MS magnetic track spot 7W, Φ36 mm, COB 24°",
+  "name_ar": "سبوت مغناطيسي MS 7 واط، قطر 36 مم، COB 24°",
+  "desc_en": "Tube spot on a stem under the adapter, for MS magnetic track. COB, 7W, 24°, 3000K/4000K, CRI>90.",
+  "desc_ar": "سبوت أنبوبي على ذراع تحت قطعة التثبيت، لمسار MS المغناطيسي. COB، 7 واط، 24°، 3000K/4000K، CRI>90.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "led": "PCS COB",
+   "cct": "3000K/4000K",
+   "cri": "CRI>90",
+   "finish": "Black",
+   "dimensions": "Ф36*90mm"
+  },
+  "pic": "pics/MS55.png",
+  "model": "MS55",
+  "status": "ok"
+ },
+ {
+  "code": "MC01",
+  "series": "MC",
+  "list": "MC Magnetic Accessories",
+  "group": "Power supplies & feeds",
+  "name_en": "Magnetic track power supply 100W DC48V",
+  "name_ar": "باور سبلاي للمسار المغناطيسي 100 واط DC48V",
+  "desc_en": "Power supply, 100W, DC48V.",
+  "desc_ar": "باور سبلاي، 100 واط، 48 فولت DC.",
+  "sp": {
+   "power": "100W",
+   "voltage": "DC48V",
+   "dimensions": "L188*W22*H44"
+  },
+  "pic": "pics/MC01.png",
+  "model": "MC01",
+  "status": "ok"
+ },
+ {
+  "code": "MC02",
+  "series": "MC",
+  "list": "MC Magnetic Accessories",
+  "group": "Power supplies & feeds",
+  "name_en": "Connector from driver to track, with lead, 4-wire",
+  "name_ar": "وصلة من الباور سبلاي إلى المسار مع كيبل، 4 أسلاك",
+  "desc_en": "Connects the track and the driver to the track: a contact module with a lead. DC48V, 4-wire.",
+  "desc_ar": "توصل المسار والباور سبلاي بالمسار: قطعة توصيل مع كيبل. 48 فولت DC، 4 أسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "wiring": "4-wire"
+  },
+  "pic": "pics/MC02.png",
+  "model": "MC02",
+  "status": "ok: the list gives no size; model proportions from the picture only"
+ },
+ {
+  "code": "MC03",
+  "series": "MC",
+  "list": "MC Magnetic Accessories",
+  "group": "Connectors & corners",
+  "name_en": "Direct connector module, 4-wire",
+  "name_ar": "موديول وصل مباشر، 4 أسلاك",
+  "desc_en": "Direct connector module. DC48V, 4-wire.",
+  "desc_ar": "موديول وصل مباشر. 48 فولت DC، 4 أسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "wiring": "4-wire"
+  },
+  "pic": "pics/MC03.png",
+  "model": "MC03",
+  "status": "ok: the list gives no size; model proportions from the picture only"
+ },
+ {
+  "code": "MC04",
+  "series": "MC",
+  "list": "MC Magnetic Accessories",
+  "group": "Connectors & corners",
+  "name_en": "Flexible power connector / corner module, 4-wire",
+  "name_ar": "موديول وصل مرن / زاوية للتغذية، 4 أسلاك",
+  "desc_en": "Flexible power connector or corner module: two contact modules joined by a flexible lead. DC48V, 4-wire.",
+  "desc_ar": "موديول وصل مرن أو زاوية: قطعتا توصيل يربطهما كيبل مرن. 48 فولت DC، 4 أسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "wiring": "4-wire"
+  },
+  "pic": "pics/MC04.png",
+  "model": "MC04",
+  "status": "ok: the list gives no size; model proportions from the picture only"
+ }
+]

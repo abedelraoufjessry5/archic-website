@@ -78,6 +78,9 @@ for (const t of three) if (!used.has(t.slug) && !twin.has(t.slug) && !(confirmed
     n: { en: t.t_en, ar: t.t_ar }, d: { en: t.d_en, ar: t.d_ar }, sp: spx, src: T(t.slug), m3d: t.slug, req: true });
 }
 
+// ---- ARCHI magnetic range from the price lists (Dec 2026): products built by mag/integrate.py, no prices. mag.json sits next to the input file.
+{ const mp = path.join(path.dirname(IN), 'mag.json'); if (fs.existsSync(mp)) { const M = JSON.parse(fs.readFileSync(mp, 'utf8')); const ids = new Set(added.map(a => a.id)); M.forEach(m => { if (!ids.has(m.id)) added.push(m); }); console.log('magnetic range', M.length); } }
+
 // ---- every old product photo used elsewhere on the site (banners, tiles, covers) -> a 3D picture
 const REP = { 'archi/spot': 'FR047_08453', 'archi/linear': '01699_black-aluminium-profile-opal-cover', 'archi/facade': 'OM033_01684',
   'archi/outdoor': '01655_black-garden-post-double-horn-arms', 'archi/drivers': 'PS008_01883', 'archi/accessories': '02036_beige-flat-y-splitter-cable-two-5pin-connectors-one-bare-leg',

@@ -1,0 +1,1722 @@
+[
+ {
+  "code": "MGU1B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Tracks",
+  "name_en": "Ultra-thin flat belt track 30*5 mm, 3000 mm, black",
+  "name_ar": "مسار حزام مغناطيسي رفيع 30*5 مم، 3000 مم، أسود",
+  "desc_en": "Flat black belt track of the MGU ultra-thin series, 3000 mm long, fixed to the ceiling with a screw (per the list drawing).",
+  "desc_ar": "مسار حزام مسطح أسود من سلسلة MGU الرفيعة، طول 3000 مم، يثبت على السقف ببرغي حسب الرسم في القائمة.",
+  "sp": {
+   "dimensions": "30*5mm",
+   "length": "3000mm",
+   "finish": "BLACK",
+   "installation": "Ceiling (screw)"
+  },
+  "pic": "pics/MGU1B.png",
+  "model": "MGU1B",
+  "status": "ok; 600 mm piece modelled, real length 3000 mm"
+ },
+ {
+  "code": "MGU2B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Connectors & corners",
+  "name_en": "Straight belt joint 30*30*5 mm, black",
+  "name_ar": "وصلة حزام مستقيمة 30*30*5 مم، أسود",
+  "desc_en": "Flat joint for the MGU belt, made of PVC, Copper, with copper pins at each end.",
+  "desc_ar": "وصلة مسطحة لحزام MGU، من PVC ونحاس، مع دبابيس نحاس عند كل طرف.",
+  "sp": {
+   "dimensions": "30*30*5mm",
+   "material": "PVC&Copper",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU2B.png",
+  "model": "MGU2B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU3B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Connectors & corners",
+  "name_en": "L corner belt joint 45*45*5 mm, black",
+  "name_ar": "زاوية وصل حزام L بحجم 45*45*5 مم، أسود",
+  "desc_en": "Flat joint for the MGU belt, made of PVC, Copper, with copper pins at each end.",
+  "desc_ar": "وصلة مسطحة لحزام MGU، من PVC ونحاس، مع دبابيس نحاس عند كل طرف.",
+  "sp": {
+   "dimensions": "45*45*5mm",
+   "material": "PVC&Copper",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU3B.png",
+  "model": "MGU3B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU4B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Connectors & corners",
+  "name_en": "T belt joint 60*45*5 mm, black",
+  "name_ar": "وصلة حزام T بحجم 60*45*5 مم، أسود",
+  "desc_en": "Flat joint for the MGU belt, made of PVC, Copper, with copper pins at each end.",
+  "desc_ar": "وصلة مسطحة لحزام MGU، من PVC ونحاس، مع دبابيس نحاس عند كل طرف.",
+  "sp": {
+   "dimensions": "60*45*5mm",
+   "material": "PVC&Copper",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU4B.png",
+  "model": "MGU4B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU5B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Connectors & corners",
+  "name_en": "X (cross) belt joint 60*60*5 mm, black",
+  "name_ar": "وصلة حزام X (صليب) 60*60*5 مم، أسود",
+  "desc_en": "Flat joint for the MGU belt, made of PVC, PC, Copper, with copper pins at each end.",
+  "desc_ar": "وصلة مسطحة لحزام MGU، من PVC و PC ونحاس، مع دبابيس نحاس عند كل طرف.",
+  "sp": {
+   "dimensions": "60*60*5mm",
+   "material": "PVC&PC&Copper",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU5B.png",
+  "model": "MGU5B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU6B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Connectors & corners",
+  "name_en": "Vertical L belt joint 25*25*30 mm, black",
+  "name_ar": "زاوية وصل حزام عمودية L بحجم 25*25*30 مم، أسود",
+  "desc_en": "Vertical L joint for the MGU belt, to turn the belt from one plane to another, with pins on both legs.",
+  "desc_ar": "زاوية وصل عمودية L لحزام MGU، لتحويل الحزام من مستوى إلى آخر، مع دبابيس على الطرفين.",
+  "sp": {
+   "dimensions": "25*25*30mm",
+   "finish": "BLACK",
+   "type": "Vertical L Joint"
+  },
+  "pic": "pics/MGU6B.png",
+  "model": "MGU6B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU7B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Square body unit 32*31 mm, L282 mm, single colour, black",
+  "name_ar": "وحدة مربعة 32*31 مم، طول 282 مم، لون واحد، أسود",
+  "desc_en": "Square aluminium, PC and copper body of the MGU ultra-thin series, listed as single colour.",
+  "desc_ar": "جسم مربع من الألمنيوم و PC والنحاس من سلسلة MGU الرفيعة، مذكور في القائمة كلون واحد.",
+  "sp": {
+   "dimensions": "32*31*282mm",
+   "material": "Aluminum&PC&Copper",
+   "finish": "BLACK",
+   "colour_type": "Single colour"
+  },
+  "pic": "pics/MGU7B.png",
+  "model": "MGU7B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU8B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Square body unit 32*31 mm, L352 mm, single colour, black",
+  "name_ar": "وحدة مربعة 32*31 مم، طول 352 مم، لون واحد، أسود",
+  "desc_en": "Square aluminium, PC and copper body of the MGU ultra-thin series, listed as single colour.",
+  "desc_ar": "جسم مربع من الألمنيوم و PC والنحاس من سلسلة MGU الرفيعة، مذكور في القائمة كلون واحد.",
+  "sp": {
+   "dimensions": "32*31*352mm",
+   "material": "Aluminum&PC&Copper",
+   "finish": "BLACK",
+   "colour_type": "Single colour"
+  },
+  "pic": "pics/MGU8B.png",
+  "model": "MGU8B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU9B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 300 mm, 12W, 3000K&4000K, black",
+  "name_ar": "إنارة خطية مسطحة 300 مم، 12W، 3000K&4000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 12W، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "3000K&4000K",
+   "cri": ">80",
+   "dimensions": "300*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU9B.png",
+  "model": "MGU9B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU9B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 300 mm, 12W, 3000K, black",
+  "name_ar": "إنارة خطية مسطحة 300 مم، 12W، 3000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 12W، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "3000K",
+   "cri": ">80",
+   "dimensions": "300*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU9B3.png",
+  "model": "MGU9B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU9B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 300 mm, 12W, 4000K, black",
+  "name_ar": "إنارة خطية مسطحة 300 مم، 12W، 4000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 12W، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "4000K",
+   "cri": ">80",
+   "dimensions": "300*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU9B4.png",
+  "model": "MGU9B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU9B6",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 300 mm, 12W, 6000K, black",
+  "name_ar": "إنارة خطية مسطحة 300 مم، 12W، 6000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 12W، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "6000K",
+   "cri": ">80",
+   "dimensions": "300*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU9B6.png",
+  "model": "MGU9B6",
+  "status": "ok"
+ },
+ {
+  "code": "MGU9W3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 300 mm, 12W, 3000K, white",
+  "name_ar": "إنارة خطية مسطحة 300 مم، 12W، 3000K، أبيض",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 12W، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "3000K",
+   "cri": ">80",
+   "dimensions": "300*32*11mm",
+   "finish": "White"
+  },
+  "pic": "pics/MGU9W3.png",
+  "model": "MGU9W3",
+  "status": "ok; white finish from the Colour column (picture shows the black version)"
+ },
+ {
+  "code": "MGU10B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 240 mm, 24 cells, 10W, 3000K&4000K, black",
+  "name_ar": "إنارة خطية شبكية 240 مم، 24 خلية، 10 واط، 3000K&4000K، أسود",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 10W, beam 30°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "3000K&4000K",
+   "cri": ">90",
+   "dimensions": "240*32*20mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU10B.png",
+  "model": "MGU10B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU10B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 240 mm, 24 cells, 10W, 3000K, black",
+  "name_ar": "إنارة خطية شبكية 240 مم، 24 خلية، 10 واط، 3000K، أسود",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 10W, beam 30°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "240*32*20mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU10B3.png",
+  "model": "MGU10B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU10B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 240 mm, 24 cells, 10W, 4000K, black",
+  "name_ar": "إنارة خطية شبكية 240 مم، 24 خلية، 10 واط، 4000K، أسود",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 10W, beam 30°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "4000K",
+   "cri": ">90",
+   "dimensions": "240*32*20mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU10B4.png",
+  "model": "MGU10B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU10W3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 240 mm, 24 cells, 10W, 6000K, white",
+  "name_ar": "إنارة خطية شبكية 240 مم، 24 خلية، 10 واط، 6000K، أبيض",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 10W, beam 30°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "6000K",
+   "cri": ">90",
+   "dimensions": "240*32*20mm",
+   "finish": "White"
+  },
+  "pic": "pics/MGU10W3.png",
+  "model": "MGU10W3",
+  "status": "ok; white finish from the Colour column (picture shows the black version); CCT 6000K as written in the list"
+ },
+ {
+  "code": "MGU11B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Tilting grille light 140 mm, 5 cells, 10W, 3000K&4000K, black",
+  "name_ar": "إنارة شبكية قابلة للإمالة 140 مم، 5 خلايا، 10 واط، 3000K&4000K، أسود",
+  "desc_en": "Grille head with five square cells on a base, the head turns on the base (as in the picture), 10W, beam 30°.",
+  "desc_ar": "رأس شبكي بخمس خلايا مربعة على قاعدة، الرأس يدور على القاعدة كما في الصورة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "3000K&4000K",
+   "cri": ">90",
+   "dimensions": "140*35*105mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU11B.png",
+  "model": "MGU11B",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU11B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Tilting grille light 140 mm, 5 cells, 10W, 3000K, black",
+  "name_ar": "إنارة شبكية قابلة للإمالة 140 مم، 5 خلايا، 10 واط، 3000K، أسود",
+  "desc_en": "Grille head with five square cells on a base, the head turns on the base (as in the picture), 10W, beam 30°.",
+  "desc_ar": "رأس شبكي بخمس خلايا مربعة على قاعدة، الرأس يدور على القاعدة كما في الصورة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "140*35*105mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU11B3.png",
+  "model": "MGU11B3",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU11B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Tilting grille light 140 mm, 5 cells, 10W, 4000K, black",
+  "name_ar": "إنارة شبكية قابلة للإمالة 140 مم، 5 خلايا، 10 واط، 4000K، أسود",
+  "desc_en": "Grille head with five square cells on a base, the head turns on the base (as in the picture), 10W, beam 30°.",
+  "desc_ar": "رأس شبكي بخمس خلايا مربعة على قاعدة، الرأس يدور على القاعدة كما في الصورة، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "4000K",
+   "cri": ">90",
+   "dimensions": "140*35*105mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU11B4.png",
+  "model": "MGU11B4",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU12B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Tube spot D36 on stem, 7W, 3000K&4000K, black",
+  "name_ar": "سبوت أنبوبي D36 على ذراع، 7 واط، 3000K&4000K، أسود",
+  "desc_en": "Round tube spot head on a stem with a block adapter, 7W, beam 24°.",
+  "desc_ar": "سبوت برأس أنبوبي دائري على ذراع مع أدابتر، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "ø36*90*145mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU12B.png",
+  "model": "MGU12B",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU12B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Tube spot D36 on stem, 7W, 3000K, black",
+  "name_ar": "سبوت أنبوبي D36 على ذراع، 7 واط، 3000K، أسود",
+  "desc_en": "Round tube spot head on a stem with a block adapter, 7W, beam 24°.",
+  "desc_ar": "سبوت برأس أنبوبي دائري على ذراع مع أدابتر، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "ø36*90*145mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU12B3.png",
+  "model": "MGU12B3",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU12B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Tube spot D36 on stem, 7W, 4000K, black",
+  "name_ar": "سبوت أنبوبي D36 على ذراع، 7 واط، 4000K، أسود",
+  "desc_en": "Round tube spot head on a stem with a block adapter, 7W, beam 24°.",
+  "desc_ar": "سبوت برأس أنبوبي دائري على ذراع مع أدابتر، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "ø36*90*145mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU12B4.png",
+  "model": "MGU12B4",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU13B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Round surface cylinder light 54*75 mm, 8W, 3000K&4000K",
+  "name_ar": "سبوت أسطواني دائري 54*75 مم، 8 واط، 3000K&4000K",
+  "desc_en": "Round cylinder light with a deep black inner cone and lens, 8W, beam 24°.",
+  "desc_ar": "سبوت أسطواني دائري مع مخروط داخلي أسود وعدسة، 8 واط، زاوية 24°.",
+  "sp": {
+   "power": "8W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "54*75mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU13B.png",
+  "model": "MGU13B",
+  "status": "ok; modelled as the picture shows (white body, black inner cone); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU13B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Round surface cylinder light 54*75 mm, 8W, 3000K",
+  "name_ar": "سبوت أسطواني دائري 54*75 مم، 8 واط، 3000K",
+  "desc_en": "Round cylinder light with a deep black inner cone and lens, 8W, beam 24°.",
+  "desc_ar": "سبوت أسطواني دائري مع مخروط داخلي أسود وعدسة، 8 واط، زاوية 24°.",
+  "sp": {
+   "power": "8W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "54*75mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU13B3.png",
+  "model": "MGU13B3",
+  "status": "ok; modelled as the picture shows (white body, black inner cone); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU13B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Round surface cylinder light 54*75 mm, 8W, 4000K",
+  "name_ar": "سبوت أسطواني دائري 54*75 مم، 8 واط، 4000K",
+  "desc_en": "Round cylinder light with a deep black inner cone and lens, 8W, beam 24°.",
+  "desc_ar": "سبوت أسطواني دائري مع مخروط داخلي أسود وعدسة، 8 واط، زاوية 24°.",
+  "sp": {
+   "power": "8W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "54*75mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU13B4.png",
+  "model": "MGU13B4",
+  "status": "ok; modelled as the picture shows (white body, black inner cone); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU14B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Square surface light 55*55*75 mm, 12W, 3000K&4000K",
+  "name_ar": "سبوت مربع 55*55*75 مم، 12 واط، 3000K&4000K",
+  "desc_en": "Square body light with a round black inner cone and lens, 12W, beam 24°.",
+  "desc_ar": "سبوت بجسم مربع مع مخروط داخلي دائري أسود وعدسة، 12 واط، زاوية 24°.",
+  "sp": {
+   "power": "12W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "55*55*75mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU14B.png",
+  "model": "MGU14B",
+  "status": "ok; modelled as the picture shows (white body, black inner cone); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU14B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Square surface light 55*55*75 mm, 12W, 3000K",
+  "name_ar": "سبوت مربع 55*55*75 مم، 12 واط، 3000K",
+  "desc_en": "Square body light with a round black inner cone and lens, 12W, beam 24°.",
+  "desc_ar": "سبوت بجسم مربع مع مخروط داخلي دائري أسود وعدسة، 12 واط، زاوية 24°.",
+  "sp": {
+   "power": "12W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "55*55*75mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU14B3.png",
+  "model": "MGU14B3",
+  "status": "ok; modelled as the picture shows (white body, black inner cone); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU14B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Square surface light 55*55*75 mm, 12W, 4000K",
+  "name_ar": "سبوت مربع 55*55*75 مم، 12 واط، 4000K",
+  "desc_en": "Square body light with a round black inner cone and lens, 12W, beam 24°.",
+  "desc_ar": "سبوت بجسم مربع مع مخروط داخلي دائري أسود وعدسة، 12 واط، زاوية 24°.",
+  "sp": {
+   "power": "12W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "55*55*75mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU14B4.png",
+  "model": "MGU14B4",
+  "status": "ok; modelled as the picture shows (white body, black inner cone); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU15B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Tilting round spot D54, 7W, 3000K&4000K, black",
+  "name_ar": "سبوت دائري قابل للإمالة D54، 7 واط، 3000K&4000K، أسود",
+  "desc_en": "Round spot head on a round base, the head tilts (as in the picture), 7W, beam 24°.",
+  "desc_ar": "سبوت برأس دائري على قاعدة دائرية، الرأس يميل كما في الصورة، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "ø54*63*98mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU15B.png",
+  "model": "MGU15B",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU15B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Tilting round spot D54, 7W, 3000K, black",
+  "name_ar": "سبوت دائري قابل للإمالة D54، 7 واط، 3000K، أسود",
+  "desc_en": "Round spot head on a round base, the head tilts (as in the picture), 7W, beam 24°.",
+  "desc_ar": "سبوت برأس دائري على قاعدة دائرية، الرأس يميل كما في الصورة، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "ø54*63*98mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU15B3.png",
+  "model": "MGU15B3",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU15B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Tilting round spot D54, 7W, 4000K, black",
+  "name_ar": "سبوت دائري قابل للإمالة D54، 7 واط، 4000K، أسود",
+  "desc_en": "Round spot head on a round base, the head tilts (as in the picture), 7W, beam 24°.",
+  "desc_ar": "سبوت برأس دائري على قاعدة دائرية، الرأس يميل كما في الصورة، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "ø54*63*98mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU15B4.png",
+  "model": "MGU15B4",
+  "status": "ok; head modelled straight (the picture shows it tilted)"
+ },
+ {
+  "code": "MGU16B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Box spot with ring 48*35*60 mm, 6W, 3000K&4000K",
+  "name_ar": "سبوت صندوقي مع حلقة 48*35*60 مم، 6 واط، 3000K&4000K",
+  "desc_en": "Small box light with a round ring on top, 6W, beam 30°.",
+  "desc_ar": "سبوت صندوقي صغير مع حلقة دائرية في الأعلى، 6 واط، زاوية 30°.",
+  "sp": {
+   "power": "6W",
+   "beam": "30°",
+   "cri": ">90",
+   "dimensions": "48*35*60mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU16B.png",
+  "model": "MGU16B",
+  "status": "ok; modelled as the picture shows (white box, black ring); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU16B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Box spot with ring 48*35*60 mm, 6W, 3000K",
+  "name_ar": "سبوت صندوقي مع حلقة 48*35*60 مم، 6 واط، 3000K",
+  "desc_en": "Small box light with a round ring on top, 6W, beam 30°.",
+  "desc_ar": "سبوت صندوقي صغير مع حلقة دائرية في الأعلى، 6 واط، زاوية 30°.",
+  "sp": {
+   "power": "6W",
+   "beam": "30°",
+   "cri": ">90",
+   "dimensions": "48*35*60mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU16B3.png",
+  "model": "MGU16B3",
+  "status": "ok; modelled as the picture shows (white box, black ring); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU16B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Box spot with ring 48*35*60 mm, 6W, 4000K",
+  "name_ar": "سبوت صندوقي مع حلقة 48*35*60 مم، 6 واط، 4000K",
+  "desc_en": "Small box light with a round ring on top, 6W, beam 30°.",
+  "desc_ar": "سبوت صندوقي صغير مع حلقة دائرية في الأعلى، 6 واط، زاوية 30°.",
+  "sp": {
+   "power": "6W",
+   "beam": "30°",
+   "cri": ">90",
+   "dimensions": "48*35*60mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU16B4.png",
+  "model": "MGU16B4",
+  "status": "ok; modelled as the picture shows (white box, black ring); the Colour column says BLACK"
+ },
+ {
+  "code": "MGU17B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Box light with frosted round diffuser 48*35*60 mm, 6W, 3000K&4000K, black",
+  "name_ar": "سبوت صندوقي مع ناشر دائري مثلج 48*35*60 مم، 6 واط، 3000K&4000K، أسود",
+  "desc_en": "Small black box light with a frosted round diffuser on top, 6W, beam 160°.",
+  "desc_ar": "سبوت صندوقي أسود صغير مع ناشر دائري مثلج في الأعلى، 6 واط، زاوية 160°.",
+  "sp": {
+   "power": "6W",
+   "beam": "160°",
+   "cri": ">90",
+   "dimensions": "48*35*60mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU17B.png",
+  "model": "MGU17B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU17B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Box light with frosted round diffuser 48*35*60 mm, 6W, 3000K, black",
+  "name_ar": "سبوت صندوقي مع ناشر دائري مثلج 48*35*60 مم، 6 واط، 3000K، أسود",
+  "desc_en": "Small black box light with a frosted round diffuser on top, 6W, beam 160°.",
+  "desc_ar": "سبوت صندوقي أسود صغير مع ناشر دائري مثلج في الأعلى، 6 واط، زاوية 160°.",
+  "sp": {
+   "power": "6W",
+   "beam": "160°",
+   "cri": ">90",
+   "dimensions": "48*35*60mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU17B3.png",
+  "model": "MGU17B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU17B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Box light with frosted round diffuser 48*35*60 mm, 6W, 4000K, black",
+  "name_ar": "سبوت صندوقي مع ناشر دائري مثلج 48*35*60 مم، 6 واط، 4000K، أسود",
+  "desc_en": "Small black box light with a frosted round diffuser on top, 6W, beam 160°.",
+  "desc_ar": "سبوت صندوقي أسود صغير مع ناشر دائري مثلج في الأعلى، 6 واط، زاوية 160°.",
+  "sp": {
+   "power": "6W",
+   "beam": "160°",
+   "cri": ">90",
+   "dimensions": "48*35*60mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU17B4.png",
+  "model": "MGU17B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU18GR",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Tube pendant D69, 7W, 3000K&4000K, grey and gold",
+  "name_ar": "معلق أنبوبي D69، 7 واط، 3000K&4000K، رمادي وذهبي",
+  "desc_en": "Round tube pendant on a cable, grey body with a gold band and gold inner ring, 7W, beam 30°.",
+  "desc_ar": "معلق أنبوبي دائري على سلك، جسم رمادي مع حزام ذهبي وحلقة داخلية ذهبية، 7 واط، زاوية 30°.",
+  "sp": {
+   "power": "7W",
+   "beam": "30°",
+   "cri": ">90",
+   "dimensions": "D69*160mm",
+   "finish": "Grey+Gold",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU18GR.png",
+  "model": "MGU18GR",
+  "status": "ok; cable length is not given (short piece shown)"
+ },
+ {
+  "code": "MGU18GR3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Tube pendant D69, 7W, 3000K, grey and gold",
+  "name_ar": "معلق أنبوبي D69، 7 واط، 3000K، رمادي وذهبي",
+  "desc_en": "Round tube pendant on a cable, grey body with a gold band and gold inner ring, 7W, beam 30°.",
+  "desc_ar": "معلق أنبوبي دائري على سلك، جسم رمادي مع حزام ذهبي وحلقة داخلية ذهبية، 7 واط، زاوية 30°.",
+  "sp": {
+   "power": "7W",
+   "beam": "30°",
+   "cri": ">90",
+   "dimensions": "D69*160mm",
+   "finish": "Grey+Gold",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU18GR3.png",
+  "model": "MGU18GR3",
+  "status": "ok; cable length is not given (short piece shown)"
+ },
+ {
+  "code": "MGU18GR4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Tube pendant D69, 7W, 4000K, grey and gold",
+  "name_ar": "معلق أنبوبي D69، 7 واط، 4000K، رمادي وذهبي",
+  "desc_en": "Round tube pendant on a cable, grey body with a gold band and gold inner ring, 7W, beam 30°.",
+  "desc_ar": "معلق أنبوبي دائري على سلك، جسم رمادي مع حزام ذهبي وحلقة داخلية ذهبية، 7 واط، زاوية 30°.",
+  "sp": {
+   "power": "7W",
+   "beam": "30°",
+   "cri": ">90",
+   "dimensions": "D69*160mm",
+   "finish": "Grey+Gold",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU18GR4.png",
+  "model": "MGU18GR4",
+  "status": "ok; cable length is not given (short piece shown)"
+ },
+ {
+  "code": "MGU19B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Linear light 140 mm with opal face, 12W, 3000K&4000K, black",
+  "name_ar": "إنارة خطية 140 مم بواجهة أوبال، 12 واط، 3000K&4000K، أسود",
+  "desc_en": "Short linear light with an opal face on a base, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية قصيرة بواجهة أوبال على قاعدة، 12 واط، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "3000K&4000K",
+   "cri": ">90",
+   "dimensions": "140*35*105mm",
+   "finish": "Black"
+  },
+  "pic": "pics/MGU19B.png",
+  "model": "MGU19B",
+  "status": "ok; height follows the picture proportion (about 60 mm); the SIZE column says 140*35*105mm, which the picture does not show"
+ },
+ {
+  "code": "MGU19B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Linear light 140 mm with opal face, 12W, 3000K, black",
+  "name_ar": "إنارة خطية 140 مم بواجهة أوبال، 12 واط، 3000K، أسود",
+  "desc_en": "Short linear light with an opal face on a base, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية قصيرة بواجهة أوبال على قاعدة، 12 واط، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "140*35*105mm",
+   "finish": "Black"
+  },
+  "pic": "pics/MGU19B3.png",
+  "model": "MGU19B3",
+  "status": "ok; height follows the picture proportion (about 60 mm); the SIZE column says 140*35*105mm, which the picture does not show"
+ },
+ {
+  "code": "MGU19B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Linear light 140 mm with opal face, 12W, 4000K, black",
+  "name_ar": "إنارة خطية 140 مم بواجهة أوبال، 12 واط، 4000K، أسود",
+  "desc_en": "Short linear light with an opal face on a base, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية قصيرة بواجهة أوبال على قاعدة، 12 واط، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "4000K",
+   "cri": ">90",
+   "dimensions": "140*35*105mm",
+   "finish": "Black"
+  },
+  "pic": "pics/MGU19B4.png",
+  "model": "MGU19B4",
+  "status": "ok; height follows the picture proportion (about 60 mm); the SIZE column says 140*35*105mm, which the picture does not show"
+ },
+ {
+  "code": "MGU20B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 600 mm, 24W, 3000K&4000K, black",
+  "name_ar": "إنارة خطية مسطحة 600 مم، 24W، 3000K&4000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 24W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 24W، زاوية 105°.",
+  "sp": {
+   "power": "24W",
+   "beam": "105°",
+   "cct": "3000K&4000K",
+   "cri": ">90",
+   "dimensions": "600*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU20B.png",
+  "model": "MGU20B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU20B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 600 mm, 24W, 3000, black",
+  "name_ar": "إنارة خطية مسطحة 600 مم، 24W، 3000، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 24W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 24W، زاوية 105°.",
+  "sp": {
+   "power": "24W",
+   "beam": "105°",
+   "cct": "3000",
+   "cri": ">80",
+   "dimensions": "600*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU20B3.png",
+  "model": "MGU20B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU20B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 600 mm, 24W, 4000, black",
+  "name_ar": "إنارة خطية مسطحة 600 مم، 24W، 4000، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 24W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 24W، زاوية 105°.",
+  "sp": {
+   "power": "24W",
+   "beam": "105°",
+   "cct": "4000",
+   "cri": ">80",
+   "dimensions": "600*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU20B4.png",
+  "model": "MGU20B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU21B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 468 mm, 20W, 3000K&4000K, black",
+  "name_ar": "إنارة خطية شبكية 468 مم، 20 واط، 3000K&4000K، أسود",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 20W, beam 105°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 20 واط، زاوية 105°.",
+  "sp": {
+   "power": "20W",
+   "beam": "105°",
+   "cct": "3000K&4000K",
+   "cri": ">90",
+   "dimensions": "468*32*20mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU21B.png",
+  "model": "MGU21B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU21B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 468 mm, 20W, 3000, black",
+  "name_ar": "إنارة خطية شبكية 468 مم، 20 واط، 3000، أسود",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 20W, beam 105°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 20 واط، زاوية 105°.",
+  "sp": {
+   "power": "20W",
+   "beam": "105°",
+   "cct": "3000",
+   "cri": ">80",
+   "dimensions": "468*32*20mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU21B3.png",
+  "model": "MGU21B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU21B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 468 mm, 20W, 4000, black",
+  "name_ar": "إنارة خطية شبكية 468 مم، 20 واط، 4000، أسود",
+  "desc_en": "Grille light of the MGU ultra-thin series with two rows of small round cells, 20W, beam 105°.",
+  "desc_ar": "إنارة شبكية من سلسلة MGU الرفيعة مع صفين من الخلايا الدائرية الصغيرة، 20 واط، زاوية 105°.",
+  "sp": {
+   "power": "20W",
+   "beam": "105°",
+   "cct": "4000",
+   "cri": ">80",
+   "dimensions": "468*32*20mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU21B4.png",
+  "model": "MGU21B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU22B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Round puck spot D85 on arm, 7W, 3000K&4000K, black",
+  "name_ar": "سبوت دائري مسطح D85 على ذراع، 7 واط، 3000K&4000K، أسود",
+  "desc_en": "Round flat spot head on an arm with a block adapter, 7W, beam 24°.",
+  "desc_ar": "سبوت برأس دائري مسطح على ذراع مع أدابتر، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "D85*35*105mm",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU22B.png",
+  "model": "MGU22B",
+  "status": "ok; arm modelled straight (the picture shows it angled)"
+ },
+ {
+  "code": "MGU22B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Round puck spot D85 on arm, 7W, 3000K, black",
+  "name_ar": "سبوت دائري مسطح D85 على ذراع، 7 واط، 3000K، أسود",
+  "desc_en": "Round flat spot head on an arm with a block adapter, 7W, beam 24°.",
+  "desc_ar": "سبوت برأس دائري مسطح على ذراع مع أدابتر، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "D85*35*105mm",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU22B3.png",
+  "model": "MGU22B3",
+  "status": "ok; arm modelled straight (the picture shows it angled)"
+ },
+ {
+  "code": "MGU22B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Spots",
+  "name_en": "Round puck spot D85 on arm, 7W, 4000K, black",
+  "name_ar": "سبوت دائري مسطح D85 على ذراع، 7 واط، 4000K، أسود",
+  "desc_en": "Round flat spot head on an arm with a block adapter, 7W, beam 24°.",
+  "desc_ar": "سبوت برأس دائري مسطح على ذراع مع أدابتر، 7 واط، زاوية 24°.",
+  "sp": {
+   "power": "7W",
+   "beam": "24°",
+   "cri": ">90",
+   "dimensions": "D85*35*105mm",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU22B4.png",
+  "model": "MGU22B4",
+  "status": "ok; arm modelled straight (the picture shows it angled)"
+ },
+ {
+  "code": "MGU24B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Power supplies & feeds",
+  "name_en": "Square unit 300W, L422 mm, single colour, black",
+  "name_ar": "وحدة مربعة 300 واط، طول 422 مم، لون واحد، أسود",
+  "desc_en": "Square body of the MGU ultra-thin series, 300W, listed as single colour.",
+  "desc_ar": "جسم مربع من سلسلة MGU الرفيعة، 300 واط، مذكور كلون واحد.",
+  "sp": {
+   "power": "300W",
+   "dimensions": "32*31*422mm",
+   "finish": "BLACK",
+   "colour_type": "Single colour"
+  },
+  "pic": "pics/MGU24B.png",
+  "model": "MGU24B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU25B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Power supplies & feeds",
+  "name_en": "Driver connector box with 30 cm wire, black",
+  "name_ar": "علبة توصيل الدرايفر مع سلك 30 سم، أسود",
+  "desc_en": "Small black box with a 30 cm wire to connect the driver.",
+  "desc_ar": "علبة سوداء صغيرة مع سلك 30 سم لتوصيل الدرايفر.",
+  "sp": {
+   "dimensions": "55*32*17mm",
+   "cable": "30cm Wire",
+   "finish": "BLACK",
+   "use": "Connector the Driver"
+  },
+  "pic": "pics/MGU25B.png",
+  "model": "MGU25B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU26B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 900 mm, 24W, 3000K&4000K, black",
+  "name_ar": "إنارة خطية مسطحة 900 مم، 24W، 3000K&4000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 24W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 24W، زاوية 105°.",
+  "sp": {
+   "power": "24W",
+   "beam": "105°",
+   "cct": "3000K&4000K",
+   "cri": ">90",
+   "dimensions": "900*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU26B.png",
+  "model": "MGU26B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU26B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 900 mm, 24W, 3000K, black",
+  "name_ar": "إنارة خطية مسطحة 900 مم، 24W، 3000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 24W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 24W، زاوية 105°.",
+  "sp": {
+   "power": "24W",
+   "beam": "105°",
+   "cct": "3000K",
+   "cri": ">80",
+   "dimensions": "900*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU26B3.png",
+  "model": "MGU26B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU26B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Flat linear light 900 mm, 24W, 4000K, black",
+  "name_ar": "إنارة خطية مسطحة 900 مم، 24W، 4000K، أسود",
+  "desc_en": "Slim flat linear light of the MGU ultra-thin series with an opal face, 24W, beam 105°.",
+  "desc_ar": "إنارة خطية مسطحة رفيعة من سلسلة MGU مع واجهة أوبال، 24W، زاوية 105°.",
+  "sp": {
+   "power": "24W",
+   "beam": "105°",
+   "cct": "4000K",
+   "cri": ">81",
+   "dimensions": "900*32*11mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU26B4.png",
+  "model": "MGU26B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU27B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Opal globe light D120 with adapter, 7W, 3000K&4000K, black",
+  "name_ar": "كرة أوبال D120 مع أدابتر، 7 واط، 3000K&4000K، أسود",
+  "desc_en": "Opal globe with a black top cap, short stem and adapter, 7W, beam 240°.",
+  "desc_ar": "كرة أوبال مع غطاء علوي أسود وذراع قصير وأدابتر، 7 واط، زاوية 240°.",
+  "sp": {
+   "power": "7W",
+   "beam": "240°",
+   "cri": ">90",
+   "dimensions": "ø 120MM",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU27B.png",
+  "model": "MGU27B",
+  "status": "ok; stem and adapter sizes from the picture proportion"
+ },
+ {
+  "code": "MGU27B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Opal globe light D120 with adapter, 7W, 3000K, black",
+  "name_ar": "كرة أوبال D120 مع أدابتر، 7 واط، 3000K، أسود",
+  "desc_en": "Opal globe with a black top cap, short stem and adapter, 7W, beam 240°.",
+  "desc_ar": "كرة أوبال مع غطاء علوي أسود وذراع قصير وأدابتر، 7 واط، زاوية 240°.",
+  "sp": {
+   "power": "7W",
+   "beam": "240°",
+   "cri": ">90",
+   "dimensions": "ø 120MM",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU27B3.png",
+  "model": "MGU27B3",
+  "status": "ok; stem and adapter sizes from the picture proportion"
+ },
+ {
+  "code": "MGU27B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Opal globe light D120 with adapter, 7W, 4000K, black",
+  "name_ar": "كرة أوبال D120 مع أدابتر، 7 واط، 4000K، أسود",
+  "desc_en": "Opal globe with a black top cap, short stem and adapter, 7W, beam 240°.",
+  "desc_ar": "كرة أوبال مع غطاء علوي أسود وذراع قصير وأدابتر، 7 واط، زاوية 240°.",
+  "sp": {
+   "power": "7W",
+   "beam": "240°",
+   "cri": ">90",
+   "dimensions": "ø 120MM",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU27B4.png",
+  "model": "MGU27B4",
+  "status": "ok; stem and adapter sizes from the picture proportion"
+ },
+ {
+  "code": "MGU28B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Tube light D26*L345 mm, 270°, 10W, 3000K&4000K",
+  "name_ar": "إنارة أنبوبية D26*L345 مم، 270°، 10 واط، 3000K&4000K",
+  "desc_en": "Round opal tube light giving light over 270°, 10W.",
+  "desc_ar": "إنارة أنبوبية دائرية أوبال تعطي إضاءة على 270°، 10 واط.",
+  "sp": {
+   "power": "10W",
+   "beam": "270°",
+   "cri": ">90",
+   "dimensions": "D26*L345MM",
+   "finish": "BLACK",
+   "cct": "3000K&4000K"
+  },
+  "pic": "pics/MGU28B.png",
+  "model": "MGU28B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU28B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Tube light D26*L345 mm, 270°, 10W, 3000K",
+  "name_ar": "إنارة أنبوبية D26*L345 مم، 270°، 10 واط، 3000K",
+  "desc_en": "Round opal tube light giving light over 270°, 10W.",
+  "desc_ar": "إنارة أنبوبية دائرية أوبال تعطي إضاءة على 270°، 10 واط.",
+  "sp": {
+   "power": "10W",
+   "beam": "270°",
+   "cri": ">90",
+   "dimensions": "D26*L345MM",
+   "finish": "BLACK",
+   "cct": "3000K"
+  },
+  "pic": "pics/MGU28B3.png",
+  "model": "MGU28B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU28B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Tube light D26*L345 mm, 270°, 10W, 4000K",
+  "name_ar": "إنارة أنبوبية D26*L345 مم، 270°، 10 واط، 4000K",
+  "desc_en": "Round opal tube light giving light over 270°, 10W.",
+  "desc_ar": "إنارة أنبوبية دائرية أوبال تعطي إضاءة على 270°، 10 واط.",
+  "sp": {
+   "power": "10W",
+   "beam": "270°",
+   "cri": ">90",
+   "dimensions": "D26*L345MM",
+   "finish": "BLACK",
+   "cct": "4000K"
+  },
+  "pic": "pics/MGU28B4.png",
+  "model": "MGU28B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU30B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Tracks",
+  "name_en": "Flexible belt 28.5*3 mm, 20 m roll, DC48V, black",
+  "name_ar": "حزام مرن 28.5*3 مم، لفة 20 متر، DC48V، أسود",
+  "desc_en": "Flexible black belt with three copper conductors, can be cut to length, sold in 20 m rolls, DC48V.",
+  "desc_ar": "حزام أسود مرن مع ثلاثة نواقل نحاس، قابل للقص، يباع بلفة 20 متر، DC48V.",
+  "sp": {
+   "voltage": "DC48V",
+   "conductors": "1.36mm²*3 copper",
+   "size": "28.5*3mm",
+   "dimensions": "20meters /ROLL",
+   "finish": "BLACK",
+   "cutting": "Flexible cutting"
+  },
+  "pic": "pics/MGU30B.png",
+  "model": "MGU30B",
+  "status": "ok; roll diameter worked out from 20 m x 3 mm (not given in the list)"
+ },
+ {
+  "code": "MGU31B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Connectors & corners",
+  "name_en": "Ultra-thin track to belt connector, black",
+  "name_ar": "وصلة بين المسار الرفيع والحزام، أسود",
+  "desc_en": "Connector for the ultra-thin track and the belt, to carry the power between them.",
+  "desc_ar": "وصلة بين المسار الرفيع والحزام لنقل الكهرباء بينهما.",
+  "sp": {
+   "dimensions": "38.5*36*10.5mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU31B.png",
+  "model": "MGU31B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU32B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Belt adapter for ultra-thin lights (with pins), black",
+  "name_ar": "أدابتر حزام لإنارات السلسلة الرفيعة (مع دبابيس)، أسود",
+  "desc_en": "Adapter with a hinged lid and spring pins, to fit the ultra-thin series lights on the belt.",
+  "desc_ar": "أدابتر بغطاء مفصلي ودبابيس نابضية لتركيب إنارات السلسلة الرفيعة على الحزام.",
+  "sp": {
+   "dimensions": "38.5*36*10.5mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU32B.png",
+  "model": "MGU32B",
+  "status": "ok; shown open, as in the picture"
+ },
+ {
+  "code": "MGU33B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "BT-AD1 belt adapter without pin board, black",
+  "name_ar": "أدابتر حزام BT-AD1 بدون لوحة دبابيس، أسود",
+  "desc_en": "BT-AD1 adapter for the belt, without the pin board.",
+  "desc_ar": "أدابتر BT-AD1 للحزام بدون لوحة الدبابيس.",
+  "sp": {
+   "dimensions": "38.5*36*10.5mm",
+   "finish": "BLACK",
+   "type": "BT-AD1 without pin board"
+  },
+  "pic": "pics/MGU33B.png",
+  "model": "MGU33B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU34B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "End cap for single belt 32*10*8 mm, black",
+  "name_ar": "غطاء نهاية للحزام المفرد 32*10*8 مم، أسود",
+  "desc_en": "Black end cap for the end of a single belt.",
+  "desc_ar": "غطاء أسود لنهاية الحزام المفرد.",
+  "sp": {
+   "dimensions": "32*10*8mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU34B.png",
+  "model": "MGU34B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU35B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Two-part end cap for single belt 34*18*14 mm, black",
+  "name_ar": "غطاء نهاية من قطعتين للحزام المفرد 34*18*14 مم، أسود",
+  "desc_en": "Black end cap in two parts (base and cover) for the end of a single belt.",
+  "desc_ar": "غطاء نهاية أسود من قطعتين (قاعدة وغطاء) لنهاية الحزام المفرد.",
+  "sp": {
+   "dimensions": "34*18*14mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU35B.png",
+  "model": "MGU35B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU36B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Ceiling bracket for the belt 50*36.5*7 mm, black",
+  "name_ar": "كلبس سقفي لتثبيت الحزام 50*36.5*7 مم، أسود",
+  "desc_en": "Frame bracket fixed on the ceiling to hold the belt.",
+  "desc_ar": "كلبس على شكل إطار يثبت على السقف لحمل الحزام.",
+  "sp": {
+   "dimensions": "50*36.5*7mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU36B.png",
+  "model": "MGU36B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU37B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Cylinder ceiling holder / feeder D65*45 mm, black",
+  "name_ar": "حامل أسطواني للسقف / تغذية D65*45 مم، أسود",
+  "desc_en": "Cylinder bracket fixed on the ceiling to hold the belt, or used as a feeder.",
+  "desc_ar": "حامل أسطواني يثبت على السقف لحمل الحزام أو يستخدم كنقطة تغذية.",
+  "sp": {
+   "dimensions": "φ65*45mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU37B.png",
+  "model": "MGU37B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU38B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Weighted floor cylinder for the belt D65*45 mm (250 g), black",
+  "name_ar": "أسطوانة أرضية بوزن إضافي للحزام D65*45 مم (250 غرام)، أسود",
+  "desc_en": "Cylinder with an extra 250 g weight to hold the belt on the floor.",
+  "desc_ar": "أسطوانة مع وزن إضافي 250 غرام لتثبيت الحزام على الأرض.",
+  "sp": {
+   "dimensions": "Φ65*45mm",
+   "weight": "250g additional",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU38B.png",
+  "model": "MGU38B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU39B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Accessories",
+  "name_en": "Recessed ceiling ring for the belt / feeder D86*40 mm, cut-out D75, black",
+  "name_ar": "حلقة سقفية غاطسة للحزام / تغذية D86*40 مم، فتحة D75، أسود",
+  "desc_en": "Ring fixed in the ceiling to hold the belt or used as a feeder; cut-out size Φ75mm.",
+  "desc_ar": "حلقة تثبت داخل السقف لحمل الحزام أو كنقطة تغذية؛ قياس الفتحة Φ75 مم.",
+  "sp": {
+   "dimensions": "Φ86*40mm",
+   "cut_out": "Φ75mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU39B.png",
+  "model": "MGU39B",
+  "status": "ok; belt passing through it in the picture not modelled (separate item)"
+ },
+ {
+  "code": "MGU40B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Power supplies & feeds",
+  "name_en": "BT-AD1 adapter with cable for external power supply, black",
+  "name_ar": "أدابتر BT-AD1 مع كيبل لباور سبلاي خارجي، أسود",
+  "desc_en": "BT-AD1 adapter with a cable to connect the belt to an external power supply.",
+  "desc_ar": "أدابتر BT-AD1 مع كيبل لتوصيل الحزام بباور سبلاي خارجي.",
+  "sp": {
+   "dimensions": "38.5*36*10.5mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU40B.png",
+  "model": "MGU40B",
+  "status": "ok; cable length is not given (taken from the picture proportion)"
+ },
+ {
+  "code": "MGU41B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Power supplies & feeds",
+  "name_en": "Power supply 100W, 220Vac to DC48V, black",
+  "name_ar": "باور سبلاي 100W، من 220 فولت متناوب إلى DC48V، أسود",
+  "desc_en": "Power supply 100W: AC input 220Vac, DC output DC48V, 2.1A.",
+  "desc_ar": "باور سبلاي 100W: دخل 220 فولت متناوب، خرج DC48V، 2.1A.",
+  "sp": {
+   "power": "100W",
+   "voltage": "DC48V",
+   "input": "220Vac",
+   "output_current": "2.1A",
+   "dimensions": "154*80*25mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU41B.png",
+  "model": "MGU41B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU42B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Power supplies & feeds",
+  "name_en": "Power supply 200W, 220Vac to DC48V, black",
+  "name_ar": "باور سبلاي 200W، من 220 فولت متناوب إلى DC48V، أسود",
+  "desc_en": "Power supply 200W: AC input 220Vac, DC output DC48V, 4.15A.",
+  "desc_ar": "باور سبلاي 200W: دخل 220 فولت متناوب، خرج DC48V، 4.15A.",
+  "sp": {
+   "power": "200W",
+   "voltage": "DC48V",
+   "input": "220Vac",
+   "output_current": "4.15A",
+   "dimensions": "154*80*25mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU42B.png",
+  "model": "MGU42B",
+  "status": "ok"
+ },
+ {
+  "code": "MGU43B",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Power supplies & feeds",
+  "name_en": "Surface ceiling casing for the power supply 250*90*45 mm, black",
+  "name_ar": "علبة سقفية ظاهرة للباور سبلاي 250*90*45 مم، أسود",
+  "desc_en": "Casing that holds the power supply inside, installed surface on the ceiling.",
+  "desc_ar": "علبة يوضع الباور سبلاي بداخلها، تركب ظاهرة على السقف.",
+  "sp": {
+   "dimensions": "250*90*45mm",
+   "finish": "BLACK",
+   "installation": "Surface on the ceiling"
+  },
+  "pic": "pics/MGU43B.png",
+  "model": "MGU43B",
+  "status": "ok; belt passing through it in the picture not modelled (separate item)"
+ },
+ {
+  "code": "MGU44B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 265 mm, 10W, 3000K, black",
+  "name_ar": "إنارة خطية شبكية 265 مم، 10 واط، 3000K، أسود",
+  "desc_en": "Linear grille light with a row of round cells and small adapters at both ends, 10W, beam 30°.",
+  "desc_ar": "إنارة خطية شبكية مع صف من الخلايا الدائرية وأدابتر صغير عند الطرفين، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "L265*W34*H60mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU44B3.png",
+  "model": "MGU44B3",
+  "status": "ok; 9 cells counted from a small picture"
+ },
+ {
+  "code": "MGU44B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Grille lights",
+  "name_en": "Grille linear light 265 mm, 10W, 4000K, black",
+  "name_ar": "إنارة خطية شبكية 265 مم، 10 واط، 4000K، أسود",
+  "desc_en": "Linear grille light with a row of round cells and small adapters at both ends, 10W, beam 30°.",
+  "desc_ar": "إنارة خطية شبكية مع صف من الخلايا الدائرية وأدابتر صغير عند الطرفين، 10 واط، زاوية 30°.",
+  "sp": {
+   "power": "10W",
+   "beam": "30°",
+   "cct": "4000K",
+   "cri": ">90",
+   "dimensions": "L265*W34*H60mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU44B4.png",
+  "model": "MGU44B4",
+  "status": "ok; 9 cells counted from a small picture"
+ },
+ {
+  "code": "MGU45B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Linear light 265 mm with opal face, 12W, 3000K, black",
+  "name_ar": "إنارة خطية 265 مم بواجهة أوبال، 12 واط، 3000K، أسود",
+  "desc_en": "Linear light with an opal face and small adapters at both ends, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية بواجهة أوبال وأدابتر صغير عند الطرفين، 12 واط، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "L265*W34*H60mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU45B3.png",
+  "model": "MGU45B3",
+  "status": "ok"
+ },
+ {
+  "code": "MGU45B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Linear lights",
+  "name_en": "Linear light 265 mm with opal face, 12W, 4000K, black",
+  "name_ar": "إنارة خطية 265 مم بواجهة أوبال، 12 واط، 4000K، أسود",
+  "desc_en": "Linear light with an opal face and small adapters at both ends, 12W, beam 105°.",
+  "desc_ar": "إنارة خطية بواجهة أوبال وأدابتر صغير عند الطرفين، 12 واط، زاوية 105°.",
+  "sp": {
+   "power": "12W",
+   "beam": "105°",
+   "cct": "4000K",
+   "cri": ">90",
+   "dimensions": "L265*W34*H60mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU45B4.png",
+  "model": "MGU45B4",
+  "status": "ok"
+ },
+ {
+  "code": "MGU46B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Dome pendant D200, 12W, 3000K, black",
+  "name_ar": "معلق قبة D200، 12 واط، 3000K، أسود",
+  "desc_en": "Black dome pendant with white inside, hanging from two belt straps, 12W, beam 120°.",
+  "desc_ar": "معلق على شكل قبة سوداء من الخارج وبيضاء من الداخل، يتعلق بشريطين من الحزام، 12 واط، زاوية 120°.",
+  "sp": {
+   "power": "12W",
+   "beam": "120°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "Φ200*120mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU46B3.png",
+  "model": "MGU46B3",
+  "status": "ok; strap length is not given (short piece shown)"
+ },
+ {
+  "code": "MGU48B3",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Globe pendant D150, 7W, 3000K",
+  "name_ar": "معلق كروي D150، 7 واط، 3000K",
+  "desc_en": "Globe pendant with a small black top cap, hanging from two belt straps, 7W, beam 120°.",
+  "desc_ar": "معلق كروي مع غطاء علوي أسود صغير، يتعلق بشريطين من الحزام، 7 واط، زاوية 120°.",
+  "sp": {
+   "power": "7W",
+   "beam": "120°",
+   "cct": "3000K",
+   "cri": ">90",
+   "dimensions": "Φ150mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU48B3.png",
+  "model": "MGU48B3",
+  "status": "ok; globe colour as the picture shows (light tan); strap length is not given (short piece shown)"
+ },
+ {
+  "code": "MGU48B4",
+  "series": "MGU",
+  "list": "MGU Magnetic Light Ultra",
+  "group": "Pendants & suspended",
+  "name_en": "Globe pendant D150, 7W, 4000K",
+  "name_ar": "معلق كروي D150، 7 واط، 4000K",
+  "desc_en": "Globe pendant with a small black top cap, hanging from two belt straps, 7W, beam 120°.",
+  "desc_ar": "معلق كروي مع غطاء علوي أسود صغير، يتعلق بشريطين من الحزام، 7 واط، زاوية 120°.",
+  "sp": {
+   "power": "7W",
+   "beam": "120°",
+   "cct": "4000K",
+   "cri": ">90",
+   "dimensions": "Φ150mm",
+   "finish": "BLACK"
+  },
+  "pic": "pics/MGU48B4.png",
+  "model": "MGU48B4",
+  "status": "ok; globe colour as the picture shows (light tan); strap length is not given (short piece shown)"
+ }
+]

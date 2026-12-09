@@ -1,0 +1,1364 @@
+[
+ {
+  "code": "LF01B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Tracks",
+  "name_en": "Magnetic loft track 13x19 mm, 3000 mm, suspended, black",
+  "name_ar": "مسار مغناطيسي معلق 13×19 مم، طول 3000 مم، أسود",
+  "desc_en": "Suspended 48V magnetic track with four copper conductors, open on both sides. Comes with an iron bar, conductors and two end caps.",
+  "desc_ar": "مسار مغناطيسي معلق 48 فولت بأربعة موصلات نحاسية، مفتوح من الجهتين. يأتي مع قضيب حديد وموصلات وغطاءين للنهايات.",
+  "sp": {
+   "voltage": "DC48V",
+   "installation": "Suspendant",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "3000*13*19mm",
+   "finish": "Black brushed",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper), End cap 2 pcs"
+  },
+  "pic": "pics/LF01B.png",
+  "model": "LF01B",
+  "status": "ok"
+ },
+ {
+  "code": "LF01GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Tracks",
+  "name_en": "Magnetic loft track 13x19 mm, 1000 mm, suspended, gold",
+  "name_ar": "مسار مغناطيسي معلق 13×19 مم، طول 1000 مم، ذهبي",
+  "desc_en": "Suspended 48V magnetic track with four copper conductors, open on both sides. Comes with an iron bar, conductors and two end caps.",
+  "desc_ar": "مسار مغناطيسي معلق 48 فولت بأربعة موصلات نحاسية، مفتوح من الجهتين. يأتي مع قضيب حديد وموصلات وغطاءين للنهايات.",
+  "sp": {
+   "voltage": "DC48V",
+   "installation": "Suspendant",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "1000*13*19mm",
+   "finish": "Gold",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper), end caps 2pcs"
+  },
+  "pic": "pics/LF01GD.png",
+  "model": "LF01GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF02B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Tracks",
+  "name_en": "Round magnetic track D600 mm, suspended, black",
+  "name_ar": "مسار مغناطيسي دائري قطر 600 مم، معلق، أسود",
+  "desc_en": "Ring-shaped 48V magnetic track hung from the ceiling by wires.",
+  "desc_ar": "مسار مغناطيسي دائري 48 فولت يعلق من السقف بأسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "D600mm",
+   "finish": "Black brushed",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper)"
+  },
+  "pic": "pics/LF02B.png",
+  "model": "LF02B",
+  "status": "ok"
+ },
+ {
+  "code": "LF03B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Tracks",
+  "name_en": "Round magnetic track D800 mm, suspended, black",
+  "name_ar": "مسار مغناطيسي دائري قطر 800 مم، معلق، أسود",
+  "desc_en": "Ring-shaped 48V magnetic track hung from the ceiling by wires.",
+  "desc_ar": "مسار مغناطيسي دائري 48 فولت يعلق من السقف بأسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "D800mm",
+   "finish": "Black brushed",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper)"
+  },
+  "pic": "pics/LF03B.png",
+  "model": "LF03B",
+  "status": "ok"
+ },
+ {
+  "code": "LF40B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Tracks",
+  "name_en": "Round magnetic track D1000 mm, suspended, black",
+  "name_ar": "مسار مغناطيسي دائري قطر 1000 مم، معلق، أسود",
+  "desc_en": "Ring-shaped 48V magnetic track hung from the ceiling by wires.",
+  "desc_ar": "مسار مغناطيسي دائري 48 فولت يعلق من السقف بأسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "D1000mm",
+   "finish": "Black",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper)"
+  },
+  "pic": "pics/LF40B.png",
+  "model": "LF40B",
+  "status": "ok"
+ },
+ {
+  "code": "LF02GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Tracks",
+  "name_en": "Round magnetic track D600 mm, suspended, gold",
+  "name_ar": "مسار مغناطيسي دائري قطر 600 مم، معلق، ذهبي",
+  "desc_en": "Ring-shaped 48V magnetic track hung from the ceiling by wires.",
+  "desc_ar": "مسار مغناطيسي دائري 48 فولت يعلق من السقف بأسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "installation": "Suspendant",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "D600mm",
+   "finish": "Gold",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper)"
+  },
+  "pic": "pics/LF02GD.png",
+  "model": "LF02GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF03GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Tracks",
+  "name_en": "Round magnetic track D800 mm, suspended, gold",
+  "name_ar": "مسار مغناطيسي دائري قطر 800 مم، معلق، ذهبي",
+  "desc_en": "Ring-shaped 48V magnetic track hung from the ceiling by wires.",
+  "desc_ar": "مسار مغناطيسي دائري 48 فولت يعلق من السقف بأسلاك.",
+  "sp": {
+   "voltage": "DC48V",
+   "installation": "Suspendant",
+   "material": "Copper & Aluminum&Iron",
+   "weight": "350g / m",
+   "dimensions": "D800mm",
+   "finish": "Gold",
+   "includes": "aluminium track 1pcs, iron bar 2pcs, conductors 4pcs (2.45*0.6mm purple copper)"
+  },
+  "pic": "pics/LF03GD.png",
+  "model": "LF03GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF04B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "Cylinder driver box Ф55x200 mm for round tracks, black",
+  "name_ar": "علبة درايفر أسطوانية 55×200 مم للمسارات الدائرية، أسود",
+  "desc_en": "Cylinder box for the power supply of the round tracks. Box only, driver not included.",
+  "desc_ar": "علبة أسطوانية لباور سبلاي المسارات الدائرية. العلبة فقط بدون الدرايفر.",
+  "sp": {
+   "dimensions": "Ф55*200mm",
+   "finish": "Black"
+  },
+  "pic": "pics/LF04B.png",
+  "model": "LF04B",
+  "status": "ok"
+ },
+ {
+  "code": "LF04GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "Cylinder driver box Ф55x200 mm for round tracks, gold",
+  "name_ar": "علبة درايفر أسطوانية 55×200 مم للمسارات الدائرية، ذهبي",
+  "desc_en": "Cylinder box for the power supply of the round tracks. Box only, driver not included.",
+  "desc_ar": "علبة أسطوانية لباور سبلاي المسارات الدائرية. العلبة فقط بدون الدرايفر.",
+  "sp": {
+   "dimensions": "Ф55*200mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF04GD.png",
+  "model": "LF04GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF34B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "On-track power supply 100W 48V, black",
+  "name_ar": "باور سبلاي على المسار 100W 48 فولت، أسود",
+  "desc_en": "Power supply that sits on the magnetic track.",
+  "desc_ar": "باور سبلاي يركب على المسار المغناطيسي.",
+  "sp": {
+   "power": "100 W",
+   "input_voltage": "180~255Vac",
+   "voltage": "DC 48 V",
+   "current": "2.1 A",
+   "dimensions": "34*60*245mm",
+   "installation": "On the track"
+  },
+  "pic": "pics/LF34B.png",
+  "model": "LF34B",
+  "status": "ok"
+ },
+ {
+  "code": "LF34GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "On-track power supply 100W 48V, gold",
+  "name_ar": "باور سبلاي على المسار 100W 48 فولت، ذهبي",
+  "desc_en": "Power supply that sits on the magnetic track.",
+  "desc_ar": "باور سبلاي يركب على المسار المغناطيسي.",
+  "sp": {
+   "power": "100W",
+   "input_voltage": "220Vac",
+   "voltage": "DC48V",
+   "current": "2.1A",
+   "dimensions": "34*60*245mm",
+   "finish": "Gold",
+   "installation": "On the track"
+  },
+  "pic": "pics/LF34GD.png",
+  "model": "LF34GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF35B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "On-track power supply 200W 48V, black",
+  "name_ar": "باور سبلاي على المسار 200W 48 فولت، أسود",
+  "desc_en": "Power supply that sits on the magnetic track.",
+  "desc_ar": "باور سبلاي يركب على المسار المغناطيسي.",
+  "sp": {
+   "power": "200 W",
+   "input_voltage": "180~255Vac",
+   "voltage": "DC 48 V",
+   "current": "4.2 A",
+   "dimensions": "34*60*295mm",
+   "installation": "On the track"
+  },
+  "pic": "pics/LF35B.png",
+  "model": "LF35B",
+  "status": "ok"
+ },
+ {
+  "code": "LF35GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "On-track power supply 200W 48V, gold",
+  "name_ar": "باور سبلاي على المسار 200W 48 فولت، ذهبي",
+  "desc_en": "Power supply that sits on the magnetic track.",
+  "desc_ar": "باور سبلاي يركب على المسار المغناطيسي.",
+  "sp": {
+   "power": "200W",
+   "input_voltage": "220Vac",
+   "voltage": "DC48V",
+   "current": "4.2A",
+   "dimensions": "34*60*295mm",
+   "finish": "Gold",
+   "installation": "On the track"
+  },
+  "pic": "pics/LF35GD.png",
+  "model": "LF35GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF05B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "Surface power supply 100W 48V, ceiling mounted, black",
+  "name_ar": "باور سبلاي سطحي 100W 48 فولت، تركيب على السقف، أسود",
+  "desc_en": "Power supply box for surface mounting on the ceiling.",
+  "desc_ar": "علبة باور سبلاي للتركيب السطحي على السقف.",
+  "sp": {
+   "power": "100 W",
+   "input_voltage": "180~255Vac",
+   "voltage": "DC 48 V",
+   "current": "2.1 A",
+   "dimensions": "90*35*255mm",
+   "installation": "Surface mounting - Ceiling"
+  },
+  "pic": "pics/LF05B.png",
+  "model": "LF05B",
+  "status": "ok"
+ },
+ {
+  "code": "LF05GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "Surface power supply 100W 48V, ceiling mounted, gold",
+  "name_ar": "باور سبلاي سطحي 100W 48 فولت، تركيب على السقف، ذهبي",
+  "desc_en": "Power supply box for surface mounting on the ceiling.",
+  "desc_ar": "علبة باور سبلاي للتركيب السطحي على السقف.",
+  "sp": {
+   "power": "100W",
+   "input_voltage": "220Vac",
+   "voltage": "DC48V",
+   "current": "2.1A",
+   "dimensions": "90*35*255mm",
+   "finish": "Gold",
+   "installation": "Surface mounting - Ceiling"
+  },
+  "pic": "pics/LF05GD.png",
+  "model": "LF05GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF06B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "Surface power supply 200W 48V, ceiling mounted, black",
+  "name_ar": "باور سبلاي سطحي 200W 48 فولت، تركيب على السقف، أسود",
+  "desc_en": "Power supply box for surface mounting on the ceiling.",
+  "desc_ar": "علبة باور سبلاي للتركيب السطحي على السقف.",
+  "sp": {
+   "power": "200 W",
+   "input_voltage": "180~255Vac",
+   "voltage": "DC 48 V",
+   "current": "4.2 A",
+   "dimensions": "90*35*255mm",
+   "installation": "Surface mounting - Ceiling"
+  },
+  "pic": "pics/LF06B.png",
+  "model": "LF06B",
+  "status": "ok"
+ },
+ {
+  "code": "LF06GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "Surface power supply 200W 48V, ceiling mounted, gold",
+  "name_ar": "باور سبلاي سطحي 200W 48 فولت، تركيب على السقف، ذهبي",
+  "desc_en": "Power supply box for surface mounting on the ceiling.",
+  "desc_ar": "علبة باور سبلاي للتركيب السطحي على السقف.",
+  "sp": {
+   "power": "200W",
+   "input_voltage": "220Vac",
+   "voltage": "DC48V",
+   "current": "4.2A",
+   "dimensions": "90*35*255mm",
+   "finish": "Gold",
+   "installation": "Surface mounting - Ceiling"
+  },
+  "pic": "pics/LF06GD.png",
+  "model": "LF06GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF07B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "Feeder with cable Ф30, black",
+  "name_ar": "فيدر مع كابل قطر 30، أسود",
+  "desc_en": "Feeder with electricity cable; feeds power into the track.",
+  "desc_ar": "فيدر مع كابل كهرباء لتغذية المسار.",
+  "sp": {
+   "dimensions": "Ф30*75mm",
+   "material": "Aluminim&Copper&PC",
+   "finish": "Black"
+  },
+  "pic": "pics/LF07B.png",
+  "model": "LF07B",
+  "status": "ok"
+ },
+ {
+  "code": "LF07GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "Feeder with cable Ф30, gold",
+  "name_ar": "فيدر مع كابل قطر 30، ذهبي",
+  "desc_en": "Feeder with electricity cable 1.5m; feeds power into the track.",
+  "desc_ar": "فيدر مع كابل كهرباء 1.5 م لتغذية المسار.",
+  "sp": {
+   "dimensions": "Ф30*75mm",
+   "material": "Aluminim&Copper&PC",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF07GD.png",
+  "model": "LF07GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF08B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Connector (holder with conductor) Ф30, black",
+  "name_ar": "كونكتر (حامل مع موصل) قطر 30، أسود",
+  "desc_en": "Holder with conductor.",
+  "desc_ar": "حامل مع موصل كهربائي.",
+  "sp": {
+   "dimensions": "Ф30*75mm",
+   "material": "Aluminim&Copper&PC",
+   "finish": "Black"
+  },
+  "pic": "pics/LF08B.png",
+  "model": "LF08B",
+  "status": "ok"
+ },
+ {
+  "code": "LF08GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Connector (holder with conductor) Ф30, gold",
+  "name_ar": "كونكتر (حامل مع موصل) قطر 30، ذهبي",
+  "desc_en": "Holder with conductor.",
+  "desc_ar": "حامل مع موصل كهربائي.",
+  "sp": {
+   "dimensions": "Ф30*75mm",
+   "material": "Aluminim&Copper&PC",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF08GD.png",
+  "model": "LF08GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF09B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Holder Ф30, black",
+  "name_ar": "حامل قطر 30، أسود",
+  "desc_en": "Holder (no conductor).",
+  "desc_ar": "حامل بدون موصل.",
+  "sp": {
+   "dimensions": "Ф30*75mm",
+   "material": "Aluminim&Copper",
+   "finish": "Black"
+  },
+  "pic": "pics/LF09B.png",
+  "model": "LF09B",
+  "status": "ok"
+ },
+ {
+  "code": "LF09GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Holder Ф30, gold",
+  "name_ar": "حامل قطر 30، ذهبي",
+  "desc_en": "Holder (no conductor).",
+  "desc_ar": "حامل بدون موصل.",
+  "sp": {
+   "dimensions": "Ф30*75mm",
+   "material": "Aluminim&Copper",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF09GD.png",
+  "model": "LF09GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF10B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Track-to-track connector, double layer Ф30, black",
+  "name_ar": "كونكتر مسار لمسار، طبقتين قطر 30، أسود",
+  "desc_en": "Connector for double layer track, from track to track, with conductor.",
+  "desc_ar": "كونكتر للمسار ذو الطبقتين، يربط مسار بمسار مع موصل.",
+  "sp": {
+   "dimensions": "Ф30*112mm",
+   "material": "Aluminim&Copper&PC&Iron",
+   "finish": "Black"
+  },
+  "pic": "pics/LF10B.png",
+  "model": "LF10B",
+  "status": "ok"
+ },
+ {
+  "code": "LF10GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Track-to-track connector, double layer Ф30, gold",
+  "name_ar": "كونكتر مسار لمسار، طبقتين قطر 30، ذهبي",
+  "desc_en": "Connector for double layer track, from track to track, with conductor.",
+  "desc_ar": "كونكتر للمسار ذو الطبقتين، يربط مسار بمسار مع موصل.",
+  "sp": {
+   "dimensions": "Ф30*112mm",
+   "material": "Aluminim&Copper&PC&IRON",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF10GD.png",
+  "model": "LF10GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF11B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Track-to-track holder, double layer Ф30, black",
+  "name_ar": "حامل مسار لمسار، طبقتين قطر 30، أسود",
+  "desc_en": "Holder for double layer track, from track to track, without conductor.",
+  "desc_ar": "حامل للمسار ذو الطبقتين، يربط مسار بمسار بدون موصل.",
+  "sp": {
+   "dimensions": "Ф30*112mm",
+   "material": "Aluminim",
+   "finish": "Black"
+  },
+  "pic": "pics/LF11B.png",
+  "model": "LF11B",
+  "status": "ok"
+ },
+ {
+  "code": "LF11GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Track-to-track holder, double layer Ф30, gold",
+  "name_ar": "حامل مسار لمسار، طبقتين قطر 30، ذهبي",
+  "desc_en": "Holder for double layer track, from track to track, without conductor.",
+  "desc_ar": "حامل للمسار ذو الطبقتين، يربط مسار بمسار بدون موصل.",
+  "sp": {
+   "dimensions": "Ф30*112mm",
+   "material": "Aluminim",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF11GD.png",
+  "model": "LF11GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF36B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Power supplies & feeds",
+  "name_en": "Feeder with cable, double layer Ф30, black",
+  "name_ar": "فيدر مع كابل، طبقتين قطر 30، أسود",
+  "desc_en": "Feeder with 1.5 m electricity cable for double layer track.",
+  "desc_ar": "فيدر مع كابل كهرباء 1.5 م للمسار ذو الطبقتين.",
+  "sp": {
+   "dimensions": "Ф30*140mm",
+   "material": "aluminim&Copper&PC&IRON",
+   "finish": "Black"
+  },
+  "pic": "pics/LF36B.png",
+  "model": "LF36B",
+  "status": "ok"
+ },
+ {
+  "code": "LF36GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Power supplies & feeds",
+  "name_en": "Feeder with cable, double layer Ф30, gold",
+  "name_ar": "فيدر مع كابل، طبقتين قطر 30، ذهبي",
+  "desc_en": "Feeder with 1.5 m electricity cable for double layer track.",
+  "desc_ar": "فيدر مع كابل كهرباء 1.5 م للمسار ذو الطبقتين.",
+  "sp": {
+   "dimensions": "Ф30*140mm",
+   "material": "Aluminim&Copper&PC&IRON",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF36GD.png",
+  "model": "LF36GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF37B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Connector without cable, double layer Ф30, black",
+  "name_ar": "كونكتر بدون كابل، طبقتين قطر 30، أسود",
+  "desc_en": "Feeder without electricity cable (connector) for double layer track.",
+  "desc_ar": "كونكتر بدون كابل كهرباء للمسار ذو الطبقتين.",
+  "sp": {
+   "dimensions": "Ф30*140mm",
+   "material": "aluminim&Copper&PC&IRON",
+   "finish": "Black"
+  },
+  "pic": "pics/LF37B.png",
+  "model": "LF37B",
+  "status": "ok"
+ },
+ {
+  "code": "LF37GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Connector without cable, double layer Ф30, gold",
+  "name_ar": "كونكتر بدون كابل، طبقتين قطر 30، ذهبي",
+  "desc_en": "Feeder without electricity cable (connector) for double layer track.",
+  "desc_ar": "كونكتر بدون كابل كهرباء للمسار ذو الطبقتين.",
+  "sp": {
+   "dimensions": "Ф30*140mm",
+   "material": "Aluminim&Copper&PC&IRON",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF37GD.png",
+  "model": "LF37GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF38B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Holder, double layer Ф30, black",
+  "name_ar": "حامل، طبقتين قطر 30، أسود",
+  "desc_en": "Holder for double layer track.",
+  "desc_ar": "حامل للمسار ذو الطبقتين.",
+  "sp": {
+   "dimensions": "Ф30*140mm",
+   "material": "aluminim",
+   "finish": "Black"
+  },
+  "pic": "pics/LF38B.png",
+  "model": "LF38B",
+  "status": "ok"
+ },
+ {
+  "code": "LF38GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Holder, double layer Ф30, gold",
+  "name_ar": "حامل، طبقتين قطر 30، ذهبي",
+  "desc_en": "Holder for double layer track.",
+  "desc_ar": "حامل للمسار ذو الطبقتين.",
+  "sp": {
+   "dimensions": "Ф30*140mm",
+   "material": "Aluminim",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF38GD.png",
+  "model": "LF38GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF12B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Adjustable suspender 250 mm, black",
+  "name_ar": "معلاق قابل للتعديل 250 مم، أسود",
+  "desc_en": "Suspender for hanging the track from the ceiling.",
+  "desc_ar": "معلاق لتعليق المسار من السقف.",
+  "sp": {
+   "dimensions": "250+250MM",
+   "material": "Iron",
+   "finish": "Black"
+  },
+  "pic": "pics/LF12B.png",
+  "model": "LF12B",
+  "status": "ok"
+ },
+ {
+  "code": "LF13B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Adjustable suspender 500 mm, black",
+  "name_ar": "معلاق قابل للتعديل 500 مم، أسود",
+  "desc_en": "Suspender for hanging the track from the ceiling.",
+  "desc_ar": "معلاق لتعليق المسار من السقف.",
+  "sp": {
+   "dimensions": "500+500mm",
+   "material": "Iron",
+   "finish": "Black"
+  },
+  "pic": "pics/LF13B.png",
+  "model": "LF13B",
+  "status": "ok"
+ },
+ {
+  "code": "LF12GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Suspender rod 250 mm, gold",
+  "name_ar": "قضيب تعليق 250 مم، ذهبي",
+  "desc_en": "Suspender for hanging the track from the ceiling.",
+  "desc_ar": "معلاق لتعليق المسار من السقف.",
+  "sp": {
+   "dimensions": "250mm",
+   "material": "Aluminim",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF12GD.png",
+  "model": "LF12GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF13GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Suspender rod 500 mm, gold",
+  "name_ar": "قضيب تعليق 500 مم، ذهبي",
+  "desc_en": "Suspender for hanging the track from the ceiling.",
+  "desc_ar": "معلاق لتعليق المسار من السقف.",
+  "sp": {
+   "dimensions": "500mm",
+   "material": "Aluminim",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF13GD.png",
+  "model": "LF13GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF39B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Ceiling plate Ф60 (aluminium), black",
+  "name_ar": "قاعدة سقف قطر 60 (ألمنيوم)، أسود",
+  "desc_en": "Ceiling plate for fixing the suspension to the ceiling.",
+  "desc_ar": "قاعدة سقفية لتثبيت التعليق في السقف.",
+  "sp": {
+   "dimensions": "Ф60*30mm",
+   "material": "Aluminim",
+   "finish": "Black"
+  },
+  "pic": "pics/LF39B.png",
+  "model": "LF39B",
+  "status": "ok"
+ },
+ {
+  "code": "LF39GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Ceiling plate Ф60 (aluminium), gold",
+  "name_ar": "قاعدة سقف قطر 60 (ألمنيوم)، ذهبي",
+  "desc_en": "Ceiling plate for fixing the suspension to the ceiling.",
+  "desc_ar": "قاعدة سقفية لتثبيت التعليق في السقف.",
+  "sp": {
+   "dimensions": "Ф60*30mm",
+   "material": "Aluminim",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF39GD.png",
+  "model": "LF39GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF14B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Ceiling plate Ф60 (iron), black",
+  "name_ar": "قاعدة سقف قطر 60 (حديد)، أسود",
+  "desc_en": "Ceiling plate for fixing the suspension to the ceiling.",
+  "desc_ar": "قاعدة سقفية لتثبيت التعليق في السقف.",
+  "sp": {
+   "dimensions": "Ф60*30mm",
+   "material": "Iron",
+   "finish": "Black"
+  },
+  "pic": "pics/LF14B.png",
+  "model": "LF14B",
+  "status": "ok"
+ },
+ {
+  "code": "LF14GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "Ceiling plate Ф60 (iron), gold",
+  "name_ar": "قاعدة سقف قطر 60 (حديد)، ذهبي",
+  "desc_en": "Ceiling plate for fixing the suspension to the ceiling.",
+  "desc_ar": "قاعدة سقفية لتثبيت التعليق في السقف.",
+  "sp": {
+   "dimensions": "Ф60*30mm",
+   "material": "Iron",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF14GD.png",
+  "model": "LF14GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF15B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "Hanging wire bag 1.5 m",
+  "name_ar": "كيس أسلاك تعليق 1.5 م",
+  "desc_en": "Bag of hanging wires (stainless steel and iron), screws included.",
+  "desc_ar": "كيس أسلاك تعليق (ستانلس ستيل وحديد) مع البراغي.",
+  "sp": {
+   "dimensions": "1.5m",
+   "material": "Stainless Steels",
+   "finish": "stainless steel +Iron including the Screws"
+  },
+  "pic": "pics/LF15B.png",
+  "model": null,
+  "status": "failed: picture is a photo of the bag contents (wires, anchors, screws), no single product shape to model"
+ },
+ {
+  "code": "LF16B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Connectors & corners",
+  "name_en": "Straight connector between two tracks, black",
+  "name_ar": "وصلة مستقيمة بين مسارين، أسود",
+  "desc_en": "Connector between two straight tracks.",
+  "desc_ar": "وصلة لربط مسارين مستقيمين.",
+  "sp": {
+   "dimensions": "50*36.5*7mm",
+   "material": "Copper&PC",
+   "finish": "Black"
+  },
+  "pic": "pics/LF16B.png",
+  "model": null,
+  "status": "failed: small picture, the connector layout cannot be matched to 50*36.5*7 without guessing"
+ },
+ {
+  "code": "LF16GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Connectors & corners",
+  "name_en": "Straight connector between two tracks, gold",
+  "name_ar": "وصلة مستقيمة بين مسارين، ذهبي",
+  "desc_en": "Connector between two straight tracks.",
+  "desc_ar": "وصلة لربط مسارين مستقيمين.",
+  "sp": {
+   "dimensions": "50*36.5*7mm",
+   "material": "PC&Copper",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF16GD.png",
+  "model": null,
+  "status": "failed: small picture, the connector layout cannot be matched to 50*36.5*7 without guessing"
+ },
+ {
+  "code": "LF17B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Accessories",
+  "name_en": "End cap for single track (pair), black",
+  "name_ar": "غطاء نهاية للمسار المفرد (زوج)، أسود",
+  "desc_en": "End cap for the single track, sold as one pair.",
+  "desc_ar": "غطاء نهاية للمسار المفرد، يباع زوج.",
+  "sp": {
+   "dimensions": "32*10*7.5mm",
+   "material": "PC",
+   "finish": "Black"
+  },
+  "pic": "pics/LF17B.png",
+  "model": "LF17B",
+  "status": "ok"
+ },
+ {
+  "code": "LF17GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Accessories",
+  "name_en": "End cap for single track (pair), gold",
+  "name_ar": "غطاء نهاية للمسار المفرد (زوج)، ذهبي",
+  "desc_en": "End cap for the single track, sold as one pair.",
+  "desc_ar": "غطاء نهاية للمسار المفرد، يباع زوج.",
+  "sp": {
+   "dimensions": "32*10*7.5mm",
+   "material": "PC",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF17GD.png",
+  "model": "LF17GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF18B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Spots",
+  "name_en": "Cylinder spot module Ф30, 7W 30°, black",
+  "name_ar": "سبوت أسطواني قطر 30، 7W 30°، أسود",
+  "desc_en": "Straight cylinder spot module for the magnetic track.",
+  "desc_ar": "وحدة سبوت أسطوانية للمسار المغناطيسي.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "CRI>90",
+   "dimensions": "Ф30*125mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF18B.png",
+  "model": "LF18B",
+  "status": "ok"
+ },
+ {
+  "code": "LF18GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Spots",
+  "name_en": "Cylinder spot module Ф30, 7W 30°, gold",
+  "name_ar": "سبوت أسطواني قطر 30، 7W 30°، ذهبي",
+  "desc_en": "Straight cylinder spot module for the magnetic track.",
+  "desc_ar": "وحدة سبوت أسطوانية للمسار المغناطيسي.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "Ra>90",
+   "dimensions": "Ф30*125mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF18GD.png",
+  "model": "LF18GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF19B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Spots",
+  "name_en": "Cylinder spot module Ф40, 12W 30°, black",
+  "name_ar": "سبوت أسطواني قطر 40، 12W 30°، أسود",
+  "desc_en": "Straight cylinder spot module for the magnetic track.",
+  "desc_ar": "وحدة سبوت أسطوانية للمسار المغناطيسي.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "CRI>90",
+   "dimensions": "Ф40*125mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF19B.png",
+  "model": "LF19B",
+  "status": "ok"
+ },
+ {
+  "code": "LF19GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Spots",
+  "name_en": "Cylinder spot module Ф40, 12W 30°, gold",
+  "name_ar": "سبوت أسطواني قطر 40، 12W 30°، ذهبي",
+  "desc_en": "Straight cylinder spot module for the magnetic track.",
+  "desc_ar": "وحدة سبوت أسطوانية للمسار المغناطيسي.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "Ra>90",
+   "dimensions": "Ф40*125mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF19GD.png",
+  "model": "LF19GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF22B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Spots",
+  "name_en": "Cylinder module with opal end Ф40, 7W 105°, black",
+  "name_ar": "وحدة أسطوانية بنهاية أوبال قطر 40، 7W 105°، أسود",
+  "desc_en": "Cylinder module with a frosted opal end for wide light.",
+  "desc_ar": "وحدة أسطوانية بنهاية أوبال لإضاءة واسعة.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "105°",
+   "cri": "CRI>90",
+   "dimensions": "Ф40*125mm",
+   "finish": "Aluminium/ Black"
+  },
+  "pic": "pics/LF22B.png",
+  "model": "LF22B",
+  "status": "ok"
+ },
+ {
+  "code": "LF22GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Spots",
+  "name_en": "Cylinder module with opal end Ф40, 7W 105°, gold",
+  "name_ar": "وحدة أسطوانية بنهاية أوبال قطر 40، 7W 105°، ذهبي",
+  "desc_en": "Cylinder module with a frosted opal end for wide light.",
+  "desc_ar": "وحدة أسطوانية بنهاية أوبال لإضاءة واسعة.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "105°",
+   "cri": "Ra>90",
+   "dimensions": "Ф40*125mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF22GD.png",
+  "model": "LF22GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF24B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Spots",
+  "name_en": "Adjustable spot on stem Ф36, 7W 24°, black",
+  "name_ar": "سبوت متحرك على ساق قطر 36، 7W 24°، أسود",
+  "desc_en": "Spot head on a short stem, angle adjustable.",
+  "desc_ar": "رأس سبوت على ساق قصيرة، قابل لتعديل الزاوية.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "24°",
+   "cri": "CRI>90",
+   "dimensions": "Ф36*90*160mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF24B.png",
+  "model": "LF24B",
+  "status": "ok"
+ },
+ {
+  "code": "LF24GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Spots",
+  "name_en": "Adjustable spot on stem Ф36, 7W 24°, gold",
+  "name_ar": "سبوت متحرك على ساق قطر 36، 7W 24°، ذهبي",
+  "desc_en": "Spot head on a short stem, angle adjustable.",
+  "desc_ar": "رأس سبوت على ساق قصيرة، قابل لتعديل الزاوية.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "24°",
+   "cri": "Ra>90",
+   "dimensions": "Ф36*90*160mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF24GD.png",
+  "model": "LF24GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF25B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Spots",
+  "name_en": "Adjustable spot on stem Ф48, 12W 24°, black",
+  "name_ar": "سبوت متحرك على ساق قطر 48، 12W 24°، أسود",
+  "desc_en": "Spot head on a short stem, angle adjustable.",
+  "desc_ar": "رأس سبوت على ساق قصيرة، قابل لتعديل الزاوية.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "24°",
+   "cri": "CRI>90",
+   "dimensions": "Ф48*150*220mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF25B.png",
+  "model": "LF25B",
+  "status": "ok"
+ },
+ {
+  "code": "LF25GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Spots",
+  "name_en": "Adjustable spot on stem Ф48, 12W 24°, gold",
+  "name_ar": "سبوت متحرك على ساق قطر 48، 12W 24°، ذهبي",
+  "desc_en": "Spot head on a short stem, angle adjustable.",
+  "desc_ar": "رأس سبوت على ساق قصيرة، قابل لتعديل الزاوية.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "24°",
+   "cri": "Ra>90",
+   "dimensions": "Ф48*150*220mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF25GD.png",
+  "model": "LF25GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF26B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Spots",
+  "name_en": "Cylinder spot module Ф60 with neck, 12W 30°, black",
+  "name_ar": "سبوت أسطواني قطر 60 مع رقبة، 12W 30°، أسود",
+  "desc_en": "Wide cylinder spot module with a narrow neck to the track.",
+  "desc_ar": "وحدة سبوت أسطوانية عريضة مع رقبة ضيقة نحو المسار.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "CRI>90",
+   "dimensions": "Ф60*125mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF26B.png",
+  "model": "LF26B",
+  "status": "ok"
+ },
+ {
+  "code": "LF26GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Spots",
+  "name_en": "Cylinder spot module Ф60 with neck, 12W 30°, gold",
+  "name_ar": "سبوت أسطواني قطر 60 مع رقبة، 12W 30°، ذهبي",
+  "desc_en": "Wide cylinder spot module with a narrow neck to the track.",
+  "desc_ar": "وحدة سبوت أسطوانية عريضة مع رقبة ضيقة نحو المسار.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "Ra>90",
+   "dimensions": "Ф60*125mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF26GD.png",
+  "model": "LF26GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF28B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Grille lights",
+  "name_en": "Linear grille module 135 mm, 5 cells, 10W 30°, black",
+  "name_ar": "إنارة خطية شبكية 135 مم، 5 خلايا، 10W 30°، أسود",
+  "desc_en": "Linear module with a row of LED cells.",
+  "desc_ar": "وحدة إنارة خطية بصف من خلايا الليد.",
+  "sp": {
+   "power": "10W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "CRI>90",
+   "dimensions": "34*65*135mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF28B.png",
+  "model": "LF28B",
+  "status": "ok"
+ },
+ {
+  "code": "LF28GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Grille lights",
+  "name_en": "Linear grille module 135 mm, 5 cells, 10W 30°, gold",
+  "name_ar": "إنارة خطية شبكية 135 مم، 5 خلايا، 10W 30°، ذهبي",
+  "desc_en": "Linear module with a row of LED cells.",
+  "desc_ar": "وحدة إنارة خطية بصف من خلايا الليد.",
+  "sp": {
+   "power": "10W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "Ra>90",
+   "dimensions": "34*65*135mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF28GD.png",
+  "model": "LF28GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF29B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Grille lights",
+  "name_en": "Linear grille module 268 mm, 10 cells, 20W 30°, black",
+  "name_ar": "إنارة خطية شبكية 268 مم، 10 خلايا، 20W 30°، أسود",
+  "desc_en": "Linear module with a row of LED cells.",
+  "desc_ar": "وحدة إنارة خطية بصف من خلايا الليد.",
+  "sp": {
+   "power": "20W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "CRI>90",
+   "dimensions": "34*65*268mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF29B.png",
+  "model": "LF29B",
+  "status": "ok"
+ },
+ {
+  "code": "LF29GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Grille lights",
+  "name_en": "Linear grille module 268 mm, 10 cells, 20W 30°, gold",
+  "name_ar": "إنارة خطية شبكية 268 مم، 10 خلايا، 20W 30°، ذهبي",
+  "desc_en": "Linear module with a row of LED cells.",
+  "desc_ar": "وحدة إنارة خطية بصف من خلايا الليد.",
+  "sp": {
+   "power": "20W",
+   "cct": "3000K - 4000K",
+   "beam": "30°",
+   "cri": "Ra>90",
+   "dimensions": "34*65*268mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF29GD.png",
+  "model": "LF29GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF30B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Linear lights",
+  "name_en": "Linear opal module 268 mm, 12W 105°, black",
+  "name_ar": "إنارة خطية أوبال 268 مم، 12W 105°، أسود",
+  "desc_en": "Linear module with an opal diffuser.",
+  "desc_ar": "وحدة إنارة خطية مع ناشر أوبال.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "105°",
+   "cri": "CRI>90",
+   "dimensions": "34*65*268mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF30B.png",
+  "model": "LF30B",
+  "status": "ok"
+ },
+ {
+  "code": "LF30GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Linear lights",
+  "name_en": "Linear opal module 268 mm, 12W 105°, gold",
+  "name_ar": "إنارة خطية أوبال 268 مم، 12W 105°، ذهبي",
+  "desc_en": "Linear module with an opal diffuser.",
+  "desc_ar": "وحدة إنارة خطية مع ناشر أوبال.",
+  "sp": {
+   "power": "12W",
+   "cct": "3000K - 4000K",
+   "beam": "105°",
+   "cri": "Ra>90",
+   "dimensions": "34*65*268mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF30GD.png",
+  "model": "LF30GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF31B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Pendants & suspended",
+  "name_en": "Glass globe module Ф100, 4W 110°, black",
+  "name_ar": "وحدة كرة زجاجية قطر 100، 4W 110°، أسود",
+  "desc_en": "Clear glass globe module for the magnetic track.",
+  "desc_ar": "وحدة كرة زجاج شفاف للمسار المغناطيسي.",
+  "sp": {
+   "power": "4W",
+   "cct": "3000K - 4000K",
+   "beam": "110°",
+   "cri": "CRI>90",
+   "dimensions": "Ф100*150mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF31B.png",
+  "model": "LF31B",
+  "status": "ok"
+ },
+ {
+  "code": "LF31GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Pendants & suspended",
+  "name_en": "Glass globe module Ф100, 4W 110°, gold",
+  "name_ar": "وحدة كرة زجاجية قطر 100، 4W 110°، ذهبي",
+  "desc_en": "Clear glass globe module for the magnetic track.",
+  "desc_ar": "وحدة كرة زجاج شفاف للمسار المغناطيسي.",
+  "sp": {
+   "power": "4W",
+   "cct": "3000K - 4000K",
+   "beam": "110°",
+   "cri": "Ra>90",
+   "dimensions": "Ф100*150mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF31GD.png",
+  "model": "LF31GD",
+  "status": "ok"
+ },
+ {
+  "code": "LF32B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Pendants & suspended",
+  "name_en": "Cone shade module Ф90, 7W 24°, black",
+  "name_ar": "وحدة بغطاء مخروطي قطر 90، 7W 24°، أسود",
+  "desc_en": "Cone shaped COB module for the magnetic track.",
+  "desc_ar": "وحدة مخروطية COB للمسار المغناطيسي.",
+  "sp": {
+   "power": "7W",
+   "cct": "3000K - 4000K",
+   "beam": "24°",
+   "cri": "Ra>90 Cob",
+   "dimensions": "Ф90*102mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF32B.png",
+  "model": "LF32B",
+  "status": "ok"
+ },
+ {
+  "code": "LF33B",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Black)",
+  "group": "Pendants & suspended",
+  "name_en": "Round disc module Ф205 on stem, 15W 110°, black",
+  "name_ar": "وحدة قرص دائري قطر 205 على ساق، 15W 110°، أسود",
+  "desc_en": "Thin round panel with opal face, hanging on a stem from the magnetic track.",
+  "desc_ar": "قرص دائري رفيع بوجه أوبال معلق على ساق من المسار المغناطيسي.",
+  "sp": {
+   "power": "15W",
+   "cct": "3000K - 4000K",
+   "beam": "110°",
+   "cri": "CRI>90",
+   "dimensions": "Ф205*283mm",
+   "finish": "Aluminium / Black"
+  },
+  "pic": "pics/LF33B.png",
+  "model": "LF33B",
+  "status": "ok"
+ },
+ {
+  "code": "LF32GD",
+  "series": "LF",
+  "list": "LF Loft magnetic track (Gold)",
+  "group": "Pendants & suspended",
+  "name_en": "Round disc module Ф205 on stem, 15W 110°, gold",
+  "name_ar": "وحدة قرص دائري قطر 205 على ساق، 15W 110°، ذهبي",
+  "desc_en": "Thin round panel with opal face, hanging on a stem from the magnetic track.",
+  "desc_ar": "قرص دائري رفيع بوجه أوبال معلق على ساق من المسار المغناطيسي.",
+  "sp": {
+   "power": "15W",
+   "cct": "3000K - 4000K",
+   "beam": "110°",
+   "cri": "Ra>90",
+   "dimensions": "Ф205*283mm",
+   "finish": "Gold"
+  },
+  "pic": "pics/LF32GD.png",
+  "model": "LF32GD",
+  "status": "ok"
+ }
+]

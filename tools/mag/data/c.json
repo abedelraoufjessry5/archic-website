@@ -1,0 +1,781 @@
+[
+ {
+  "code": "MG69",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 6W, L200 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 6 واط، طول 200 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG69 and MG70 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG69 وMG70 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L200*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG69.png",
+  "model": "MG69",
+  "status": "ok"
+ },
+ {
+  "code": "MG70",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 6W, L200 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 6 واط، طول 200 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG70 and MG69 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG70 وMG69 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L200*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG70.png",
+  "model": "MG70",
+  "status": "ok"
+ },
+ {
+  "code": "MG140",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 6W, L200 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 6 واط، طول 200 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG69 and MG70; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG69 وMG70؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L200*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG140.png",
+  "model": "MG140",
+  "status": "ok"
+ },
+ {
+  "code": "MG71",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 12W, L340 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 12 واط، طول 340 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG71 and MG72 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG71 وMG72 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L340*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG71.png",
+  "model": "MG71",
+  "status": "ok"
+ },
+ {
+  "code": "MG72",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 12W, L340 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 12 واط، طول 340 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG72 and MG71 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG72 وMG71 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L340*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG72.png",
+  "model": "MG72",
+  "status": "ok"
+ },
+ {
+  "code": "MG141",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 12W, L340 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 12 واط، طول 340 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG71 and MG72; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG71 وMG72؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L340*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG141.png",
+  "model": "MG141",
+  "status": "ok"
+ },
+ {
+  "code": "MG73",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 24W, L678 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 24 واط، طول 678 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG73 and MG74 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG73 وMG74 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "24W",
+   "voltage": "48VDC",
+   "dimensions": "L678*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG73.png",
+  "model": "MG73",
+  "status": "ok"
+ },
+ {
+  "code": "MG74",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 24W, L678 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 24 واط، طول 678 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG74 and MG73 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG74 وMG73 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "24W",
+   "voltage": "48VDC",
+   "dimensions": "L678*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG74.png",
+  "model": "MG74",
+  "status": "ok"
+ },
+ {
+  "code": "MG142",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Slim magnetic linear light, 20 mm track, 24W, L678 mm",
+  "name_ar": "إنارة خطية مغناطيسية نحيفة، لمسار 20 مم، 24 واط، طول 678 مم",
+  "desc_en": "Slim straight linear light with a diffuser along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG73 and MG74; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية مستقيمة نحيفة مع ناشر ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG73 وMG74؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "24W",
+   "voltage": "48VDC",
+   "dimensions": "L678*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG142.png",
+  "model": "MG142",
+  "status": "ok"
+ },
+ {
+  "code": "MG82",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light, rounded ends, 20 mm track, 10W, L360 mm",
+  "name_ar": "إنارة خطية مغناطيسية بنهايات مدوّرة، لمسار 20 مم، 10 واط، طول 360 مم",
+  "desc_en": "Straight linear light with rounded end caps and a light strip along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG82 and MG83 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة بأغطية جانبية مدوّرة وشريط ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG82 وMG83 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L360*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG82.png",
+  "model": "MG82",
+  "status": "ok"
+ },
+ {
+  "code": "MG83",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light, rounded ends, 20 mm track, 10W, L360 mm",
+  "name_ar": "إنارة خطية مغناطيسية بنهايات مدوّرة، لمسار 20 مم، 10 واط، طول 360 مم",
+  "desc_en": "Straight linear light with rounded end caps and a light strip along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG83 and MG82 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة بأغطية جانبية مدوّرة وشريط ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG83 وMG82 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L360*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG83.png",
+  "model": "MG83",
+  "status": "ok"
+ },
+ {
+  "code": "MG143",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light, rounded ends, 20 mm track, 10W, L360 mm",
+  "name_ar": "إنارة خطية مغناطيسية بنهايات مدوّرة، لمسار 20 مم، 10 واط، طول 360 مم",
+  "desc_en": "Straight linear light with rounded end caps and a light strip along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG82 and MG83; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية مستقيمة بأغطية جانبية مدوّرة وشريط ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG82 وMG83؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L360*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG143.png",
+  "model": "MG143",
+  "status": "ok"
+ },
+ {
+  "code": "MG84",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light, rounded ends, 20 mm track, 20W, L702 mm",
+  "name_ar": "إنارة خطية مغناطيسية بنهايات مدوّرة، لمسار 20 مم، 20 واط، طول 702 مم",
+  "desc_en": "Straight linear light with rounded end caps and a light strip along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG84 and MG85 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة بأغطية جانبية مدوّرة وشريط ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG84 وMG85 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L702*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG84.png",
+  "model": "MG84",
+  "status": "ok"
+ },
+ {
+  "code": "MG85",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light, rounded ends, 20 mm track, 20W, L702 mm",
+  "name_ar": "إنارة خطية مغناطيسية بنهايات مدوّرة، لمسار 20 مم، 20 واط، طول 702 مم",
+  "desc_en": "Straight linear light with rounded end caps and a light strip along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG85 and MG84 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية مستقيمة بأغطية جانبية مدوّرة وشريط ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG85 وMG84 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L702*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG85.png",
+  "model": "MG85",
+  "status": "ok"
+ },
+ {
+  "code": "MG144",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light, rounded ends, 20 mm track, 20W, L702 mm",
+  "name_ar": "إنارة خطية مغناطيسية بنهايات مدوّرة، لمسار 20 مم، 20 واط، طول 702 مم",
+  "desc_en": "Straight linear light with rounded end caps and a light strip along its light side. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG84 and MG85; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية مستقيمة بأغطية جانبية مدوّرة وشريط ضوء على جهة الإضاءة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG84 وMG85؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L702*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG144.png",
+  "model": "MG144",
+  "status": "ok"
+ },
+ {
+  "code": "MG92",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with tilting light bar, 20 mm track, 12W, L334 mm",
+  "name_ar": "إنارة خطية مغناطيسية بذراع ضوء مائل، لمسار 20 مم، 12 واط، طول 334 مم",
+  "desc_en": "Linear light with a fixed housing and a light bar below it that is shown turned at an angle, with an end plate at one end. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG92 and MG93 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية بجسم ثابت وتحته ذراع ضوء ظاهر بالصورة مائل بزاوية، مع صفيحة طرفية بجهة واحدة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG92 وMG93 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L334*W22*H84mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG92.png",
+  "model": "MG92",
+  "status": "ok"
+ },
+ {
+  "code": "MG93",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with tilting light bar, 20 mm track, 12W, L334 mm",
+  "name_ar": "إنارة خطية مغناطيسية بذراع ضوء مائل، لمسار 20 مم، 12 واط، طول 334 مم",
+  "desc_en": "Linear light with a fixed housing and a light bar below it that is shown turned at an angle, with an end plate at one end. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG93 and MG92 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية بجسم ثابت وتحته ذراع ضوء ظاهر بالصورة مائل بزاوية، مع صفيحة طرفية بجهة واحدة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG93 وMG92 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L334*W22*H84mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG93.png",
+  "model": "MG93",
+  "status": "ok"
+ },
+ {
+  "code": "MG145",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with tilting light bar, 20 mm track, 12W, L334 mm",
+  "name_ar": "إنارة خطية مغناطيسية بذراع ضوء مائل، لمسار 20 مم، 12 واط، طول 334 مم",
+  "desc_en": "Linear light with a fixed housing and a light bar below it that is shown turned at an angle, with an end plate at one end. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG92 and MG93; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية بجسم ثابت وتحته ذراع ضوء ظاهر بالصورة مائل بزاوية، مع صفيحة طرفية بجهة واحدة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG92 وMG93؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L334*W22*H84mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG145.png",
+  "model": "MG145",
+  "status": "ok"
+ },
+ {
+  "code": "MG94",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with tilting light bar, 20 mm track, 18W, L685 mm",
+  "name_ar": "إنارة خطية مغناطيسية بذراع ضوء مائل، لمسار 20 مم، 18 واط، طول 685 مم",
+  "desc_en": "Linear light with a fixed housing and a light bar below it that is shown turned at an angle, with an end plate at one end. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG94 and MG95 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية بجسم ثابت وتحته ذراع ضوء ظاهر بالصورة مائل بزاوية، مع صفيحة طرفية بجهة واحدة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG94 وMG95 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "L685*W22*H84mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG94.png",
+  "model": "MG94",
+  "status": "ok"
+ },
+ {
+  "code": "MG95",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with tilting light bar, 20 mm track, 18W, L685 mm",
+  "name_ar": "إنارة خطية مغناطيسية بذراع ضوء مائل، لمسار 20 مم، 18 واط، طول 685 مم",
+  "desc_en": "Linear light with a fixed housing and a light bar below it that is shown turned at an angle, with an end plate at one end. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG95 and MG94 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة خطية بجسم ثابت وتحته ذراع ضوء ظاهر بالصورة مائل بزاوية، مع صفيحة طرفية بجهة واحدة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG95 وMG94 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "L685*W22*H84mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG95.png",
+  "model": "MG95",
+  "status": "ok"
+ },
+ {
+  "code": "MG146",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic linear light with tilting light bar, 20 mm track, 18W, L685 mm",
+  "name_ar": "إنارة خطية مغناطيسية بذراع ضوء مائل، لمسار 20 مم، 18 واط، طول 685 مم",
+  "desc_en": "Linear light with a fixed housing and a light bar below it that is shown turned at an angle, with an end plate at one end. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG94 and MG95; the list gives no separate details for it.",
+  "desc_ar": "إنارة خطية بجسم ثابت وتحته ذراع ضوء ظاهر بالصورة مائل بزاوية، مع صفيحة طرفية بجهة واحدة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG94 وMG95؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "18W",
+   "voltage": "48VDC",
+   "dimensions": "L685*W22*H84mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG146.png",
+  "model": "MG146",
+  "status": "ok"
+ },
+ {
+  "code": "MG41",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic box light on short neck, 20 mm track, 6W, L110 mm",
+  "name_ar": "إنارة مغناطيسية صندوقية بعنق قصير، لمسار 20 مم، 6 واط، طول 110 مم",
+  "desc_en": "Rectangular box light hanging from the adapter on a short round neck, light on its lower face. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG41 and MG98 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة صندوقية مستطيلة معلّقة بالقاعدة عبر عنق دائري قصير، والضوء من الوجه السفلي. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG41 وMG98 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L110*W22*H89mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG41.png",
+  "model": "MG41",
+  "status": "ok"
+ },
+ {
+  "code": "MG98",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic box light on short neck, 20 mm track, 6W, L110 mm",
+  "name_ar": "إنارة مغناطيسية صندوقية بعنق قصير، لمسار 20 مم، 6 واط، طول 110 مم",
+  "desc_en": "Rectangular box light hanging from the adapter on a short round neck, light on its lower face. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG98 and MG41 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة صندوقية مستطيلة معلّقة بالقاعدة عبر عنق دائري قصير، والضوء من الوجه السفلي. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG98 وMG41 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L110*W22*H89mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG98.png",
+  "model": "MG98",
+  "status": "ok"
+ },
+ {
+  "code": "MG147",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic box light on short neck, 20 mm track, 6W, L110 mm",
+  "name_ar": "إنارة مغناطيسية صندوقية بعنق قصير، لمسار 20 مم، 6 واط، طول 110 مم",
+  "desc_en": "Rectangular box light hanging from the adapter on a short round neck, light on its lower face. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG41 and MG98; the list gives no separate details for it.",
+  "desc_ar": "إنارة صندوقية مستطيلة معلّقة بالقاعدة عبر عنق دائري قصير، والضوء من الوجه السفلي. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG41 وMG98؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "6W",
+   "voltage": "48VDC",
+   "dimensions": "L110*W22*H89mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG147.png",
+  "model": "MG147",
+  "status": "ok"
+ },
+ {
+  "code": "MG42",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic box light on short neck, 20 mm track, 12W, L220 mm",
+  "name_ar": "إنارة مغناطيسية صندوقية بعنق قصير، لمسار 20 مم، 12 واط، طول 220 مم",
+  "desc_en": "Rectangular box light hanging from the adapter on a short round neck, light on its lower face. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG42 and MG99 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة صندوقية مستطيلة معلّقة بالقاعدة عبر عنق دائري قصير، والضوء من الوجه السفلي. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG42 وMG99 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L220*W22*H89mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG42.png",
+  "model": "MG42",
+  "status": "ok"
+ },
+ {
+  "code": "MG99",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic box light on short neck, 20 mm track, 12W, L220 mm",
+  "name_ar": "إنارة مغناطيسية صندوقية بعنق قصير، لمسار 20 مم، 12 واط، طول 220 مم",
+  "desc_en": "Rectangular box light hanging from the adapter on a short round neck, light on its lower face. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG99 and MG42 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة صندوقية مستطيلة معلّقة بالقاعدة عبر عنق دائري قصير، والضوء من الوجه السفلي. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG99 وMG42 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L220*W22*H89mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG99.png",
+  "model": "MG99",
+  "status": "ok"
+ },
+ {
+  "code": "MG148",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Linear lights",
+  "name_en": "Magnetic box light on short neck, 20 mm track, 12W, L220 mm",
+  "name_ar": "إنارة مغناطيسية صندوقية بعنق قصير، لمسار 20 مم، 12 واط، طول 220 مم",
+  "desc_en": "Rectangular box light hanging from the adapter on a short round neck, light on its lower face. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG42 and MG99; the list gives no separate details for it.",
+  "desc_ar": "إنارة صندوقية مستطيلة معلّقة بالقاعدة عبر عنق دائري قصير، والضوء من الوجه السفلي. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG42 وMG99؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "12W",
+   "voltage": "48VDC",
+   "dimensions": "L220*W22*H89mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG148.png",
+  "model": "MG148",
+  "status": "ok"
+ },
+ {
+  "code": "MG124",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 4 heads, 20 mm track, 8W, L110 mm",
+  "name_ar": "سبوت مغناطيسي خطي 4 رؤوس، لمسار 20 مم، 8 واط، طول 110 مم",
+  "desc_en": "Bar with a row of 4 round spot tubes. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG124 and MG126 with the same details and does not say how they differ.",
+  "desc_ar": "جسم خطي عليه صف من 4 سبوتات أسطوانية. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG124 وMG126 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "8W",
+   "voltage": "48VDC",
+   "dimensions": "L110*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG124.png",
+  "model": "MG124",
+  "status": "ok"
+ },
+ {
+  "code": "MG126",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 4 heads, 20 mm track, 8W, L110 mm",
+  "name_ar": "سبوت مغناطيسي خطي 4 رؤوس، لمسار 20 مم، 8 واط، طول 110 مم",
+  "desc_en": "Bar with a row of 4 round spot tubes. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG126 and MG124 with the same details and does not say how they differ.",
+  "desc_ar": "جسم خطي عليه صف من 4 سبوتات أسطوانية. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG126 وMG124 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "8W",
+   "voltage": "48VDC",
+   "dimensions": "L110*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG126.png",
+  "model": "MG126",
+  "status": "ok"
+ },
+ {
+  "code": "MG149",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 4 heads, 20 mm track, 8W, L110 mm",
+  "name_ar": "سبوت مغناطيسي خطي 4 رؤوس، لمسار 20 مم، 8 واط، طول 110 مم",
+  "desc_en": "Bar with a row of 4 round spot tubes. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG124 and MG126; the list gives no separate details for it.",
+  "desc_ar": "جسم خطي عليه صف من 4 سبوتات أسطوانية. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG124 وMG126؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "8W",
+   "voltage": "48VDC",
+   "dimensions": "L110*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG149.png",
+  "model": "MG149",
+  "status": "ok"
+ },
+ {
+  "code": "MG125",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 8 heads, 20 mm track, 16W, L218 mm",
+  "name_ar": "سبوت مغناطيسي خطي 8 رؤوس، لمسار 20 مم، 16 واط، طول 218 مم",
+  "desc_en": "Bar with a row of 8 round spot tubes. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG125 and MG127 with the same details and does not say how they differ.",
+  "desc_ar": "جسم خطي عليه صف من 8 سبوتات أسطوانية. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG125 وMG127 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "16W",
+   "voltage": "48VDC",
+   "dimensions": "L218*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG125.png",
+  "model": "MG125",
+  "status": "ok"
+ },
+ {
+  "code": "MG127",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 8 heads, 20 mm track, 16W, L218 mm",
+  "name_ar": "سبوت مغناطيسي خطي 8 رؤوس، لمسار 20 مم، 16 واط، طول 218 مم",
+  "desc_en": "Bar with a row of 8 round spot tubes. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG127 and MG125 with the same details and does not say how they differ.",
+  "desc_ar": "جسم خطي عليه صف من 8 سبوتات أسطوانية. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG127 وMG125 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "16W",
+   "voltage": "48VDC",
+   "dimensions": "L218*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG127.png",
+  "model": "MG127",
+  "status": "ok"
+ },
+ {
+  "code": "MG150",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 8 heads, 20 mm track, 16W, L218 mm",
+  "name_ar": "سبوت مغناطيسي خطي 8 رؤوس، لمسار 20 مم، 16 واط، طول 218 مم",
+  "desc_en": "Bar with a row of 8 round spot tubes. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG125 and MG127; the list gives no separate details for it.",
+  "desc_ar": "جسم خطي عليه صف من 8 سبوتات أسطوانية. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG125 وMG127؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "16W",
+   "voltage": "48VDC",
+   "dimensions": "L218*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG150.png",
+  "model": "MG150",
+  "status": "ok"
+ },
+ {
+  "code": "MG37",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light, 10 cells, 20 mm track, 10W, L172 mm",
+  "name_ar": "إنارة جريل مغناطيسية 10 خلايا، لمسار 20 مم، 10 واط، طول 172 مم",
+  "desc_en": "Grille light with a row of 10 square LED cells. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG37 and MG96 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة جريل بصف من 10 خلايا ليد مربعة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG37 وMG96 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L172*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG37.png",
+  "model": "MG37",
+  "status": "ok"
+ },
+ {
+  "code": "MG96",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light, 10 cells, 20 mm track, 10W, L172 mm",
+  "name_ar": "إنارة جريل مغناطيسية 10 خلايا، لمسار 20 مم، 10 واط، طول 172 مم",
+  "desc_en": "Grille light with a row of 10 square LED cells. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG96 and MG37 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة جريل بصف من 10 خلايا ليد مربعة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG96 وMG37 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L172*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG96.png",
+  "model": "MG96",
+  "status": "ok"
+ },
+ {
+  "code": "MG151",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light, 10 cells, 20 mm track, 10W, L172 mm",
+  "name_ar": "إنارة جريل مغناطيسية 10 خلايا، لمسار 20 مم، 10 واط، طول 172 مم",
+  "desc_en": "Grille light with a row of 10 square LED cells. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG37 and MG96; the list gives no separate details for it.",
+  "desc_ar": "إنارة جريل بصف من 10 خلايا ليد مربعة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG37 وMG96؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "10W",
+   "voltage": "48VDC",
+   "dimensions": "L172*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG151.png",
+  "model": "MG151",
+  "status": "ok"
+ },
+ {
+  "code": "MG38",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light, 20 cells, 20 mm track, 20W, L341 mm",
+  "name_ar": "إنارة جريل مغناطيسية 20 خلية، لمسار 20 مم، 20 واط، طول 341 مم",
+  "desc_en": "Grille light with a row of 20 square LED cells. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG38 and MG97 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة جريل بصف من 20 خلية ليد مربعة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG38 وMG97 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L341*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG38.png",
+  "model": "MG38",
+  "status": "ok"
+ },
+ {
+  "code": "MG97",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light, 20 cells, 20 mm track, 20W, L341 mm",
+  "name_ar": "إنارة جريل مغناطيسية 20 خلية، لمسار 20 مم، 20 واط، طول 341 مم",
+  "desc_en": "Grille light with a row of 20 square LED cells. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG97 and MG38 with the same details and does not say how they differ.",
+  "desc_ar": "إنارة جريل بصف من 20 خلية ليد مربعة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG97 وMG38 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L341*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG97.png",
+  "model": "MG97",
+  "status": "ok"
+ },
+ {
+  "code": "MG152",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Grille lights",
+  "name_en": "Magnetic grille light, 20 cells, 20 mm track, 20W, L341 mm",
+  "name_ar": "إنارة جريل مغناطيسية 20 خلية، لمسار 20 مم، 20 واط، طول 341 مم",
+  "desc_en": "Grille light with a row of 20 square LED cells. Fits the 20 mm magnetic track (48VDC) by the adapter on top. Listed in the second code column beside MG38 and MG97; the list gives no separate details for it.",
+  "desc_ar": "إنارة جريل بصف من 20 خلية ليد مربعة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. مذكور بعمود الكود الثاني بجانب MG38 وMG97؛ القائمة لا تعطي تفاصيل منفصلة له.",
+  "sp": {
+   "power": "20W",
+   "voltage": "48VDC",
+   "dimensions": "L341*W22*H25mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG152.png",
+  "model": "MG152",
+  "status": "ok"
+ },
+ {
+  "code": "MG76",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 6 lenses, 20 mm track, 5W, L132 mm",
+  "name_ar": "سبوت مغناطيسي خطي 6 عدسات، لمسار 20 مم، 5 واط، طول 132 مم",
+  "desc_en": "Short bar with a row of 6 round lenses and rounded end caps. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG76 and MG77 with the same details and does not say how they differ.",
+  "desc_ar": "جسم خطي قصير بصف من 6 عدسات دائرية وأغطية جانبية مدوّرة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG76 وMG77 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "5W",
+   "voltage": "48VDC",
+   "dimensions": "L132*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG76.png",
+  "model": "MG76",
+  "status": "ok"
+ },
+ {
+  "code": "MG77",
+  "series": "MG",
+  "list": "MG Magnet Light",
+  "group": "Spots",
+  "name_en": "Magnetic spot bar, 6 lenses, 20 mm track, 5W, L132 mm",
+  "name_ar": "سبوت مغناطيسي خطي 6 عدسات، لمسار 20 مم، 5 واط، طول 132 مم",
+  "desc_en": "Short bar with a row of 6 round lenses and rounded end caps. Fits the 20 mm magnetic track (48VDC) by the adapter on top. The list gives MG77 and MG76 with the same details and does not say how they differ.",
+  "desc_ar": "جسم خطي قصير بصف من 6 عدسات دائرية وأغطية جانبية مدوّرة. تُركّب على المسار المغناطيسي 20 مم (48VDC) عبر القاعدة العلوية. القائمة تعطي MG77 وMG76 بنفس التفاصيل ولا توضح الفرق بينهما.",
+  "sp": {
+   "power": "5W",
+   "voltage": "48VDC",
+   "dimensions": "L132*W22*H42mm",
+   "track_width": "20mm"
+  },
+  "pic": "pics/MG77.png",
+  "model": "MG77",
+  "status": "ok"
+ }
+]

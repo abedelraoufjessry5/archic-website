@@ -181,7 +181,63 @@
     main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=37708550' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
     window.scrollTo(0, 0);
   }
-  function tick() { swap(); hero(); navItem(); navPlanner(); navTrim(); storePage(); plannerPage(); storeRow(); eager(); wayGrey(); }
+  // ARCHI magnetic: the whole range from the price lists, by system and by kind, each piece with its 3D page (no prices)
+  var MAGS = [["MG", "Magnetic track 20 / 35 mm", "مسار مغناطيسي 20 / 35 مم"], ["MGU", "Ultra belt system", "نظام ألترا (حزام)"], ["MS", "Slim magnetic", "مسار مغناطيسي نحيف"], ["LF", "Loft suspended track", "مسار لوفت معلّق"], ["MC", "Accessories & power", "إكسسوارات وتغذية"], ["SM", "Simon Classic system", "نظام Simon كلاسيك"], ["SMU", "Simon Ultra system", "نظام Simon ألترا"]];
+  var MGRP = [["Tracks", "المسارات"], ["Connectors & corners", "الوصلات والزوايا"], ["Linear lights", "الإنارة الخطية"], ["Grille lights", "الإنارة الشبكية"], ["Spots", "السبوتات"], ["Pendants & suspended", "المعلّقات"], ["Power supplies & feeds", "التغذية والباور سبلاي"], ["Accessories", "الإكسسوارات"]];
+  var magSel = null;
+  function magFams() { var D = window.ARCHIC_DATA; if (!D || !D.fams) return; MAGS.forEach(function (m) { if (!D.fams[m[0]]) D.fams[m[0]] = { b: "archi", s: "magnetic", n: { en: m[1], ar: m[2] } }; }); }
+  function magPage() {
+    if (!/^#\/archi\/magnetic/.test(location.hash)) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-magrange]")) return;
+    var sec = main.querySelector(".magsec"); if (!sec) return;
+    var all = prods().filter(function (p) { return p.s === "magnetic" && p.g; }); if (!all.length) return;
+    css();
+    var cta = sec.querySelector(".ctaband.dark p"); if (cta) cta.textContent = T("Every magnetic reference is listed below with its 3D page. Ask for prices on WhatsApp.", "كل مراجع الماجنتيك تحت، وكل قطعة إلها صفحة 3D. اطلب الأسعار عالواتساب.");
+    var d = document.createElement("div"); d.innerHTML = '<section class="pad" data-magrange="1"><div class="wrap"><div class="shead"><div><span class="eyebrow label">ARCHI</span><h2>' +
+      esc(T("The magnetic range, with order codes", "مجموعة الماجنتيك بأكوادها")) + '</h2><p class="muted">' + esc(T("Pick the system, then the piece: every one opens its own 3D page. Tracks and modules of one system work together.", "اختار النظام وبعدين القطعة، وكل وحدة بتفتح صفحتها بالـ 3D. المسارات والقطع من نفس النظام بيشتغلوا مع بعض.")) +
+      '</p></div></div><div class="st-bar" data-magtabs></div><div data-maglist></div></div></section>';
+    sec.parentNode.insertBefore(d.firstChild, sec.nextSibling); drawMag();
+    if (magJump) { magJump = false; setTimeout(function () { var r = document.querySelector("[data-magrange]"); if (r) r.scrollIntoView({ behavior: "smooth", block: "start" }); }, 120); }
+  }
+  function drawMag() {
+    var root = document.querySelector("[data-magrange]"); if (!root) return;
+    var all = prods().filter(function (p) { return p.s === "magnetic" && p.g; });
+    var have = MAGS.filter(function (m) { return all.some(function (p) { return p.f === m[0]; }); }); if (!have.length) return;
+    if (!magSel || !have.some(function (m) { return m[0] === magSel; })) magSel = have[0][0];
+    root.querySelector("[data-magtabs]").innerHTML = have.map(function (m) { var n = all.filter(function (p) { return p.f === m[0]; }).length;
+      return '<button type="button" data-mag="' + m[0] + '" class="' + (m[0] === magSel ? "on" : "") + '">' + esc(T(m[1], m[2])) + ' <span style="opacity:.6">' + m[0] + " · " + n + "</span></button>"; }).join("");
+    var list = all.filter(function (p) { return p.f === magSel; });
+    root.querySelector("[data-maglist]").innerHTML = MGRP.map(function (g) { var it = list.filter(function (p) { return p.g === g[0]; }); if (!it.length) return "";
+      return '<h3 class="maggrp" style="margin:28px 0 12px">' + esc(T(g[0], g[1])) + ' <span style="opacity:.55;font-weight:500">' + it.length + '</span></h3><div class="pgrid st-grid">' + it.map(function (p) { return card(p); }).join("") + "</div>"; }).join("");
+  }
+  document.addEventListener("click", function (e) { var b = e.target.closest && e.target.closest("[data-mag]"); if (!b) return; magSel = b.getAttribute("data-mag"); drawMag(); });
+  // home page: a band for the Simon magnetic systems ARCHIC carries, right after the three brands
+  function homeSimon() {
+    if (!/^(#\/?)?$/.test(location.hash)) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-simon]")) return;
+    var b3 = main.querySelector(".brands3"); var sec = b3 && b3.closest("section"); if (!sec) return;
+    var all = prods().filter(function (p) { return p.s === "magnetic" && (p.f === "SM" || p.f === "SMU"); }); if (!all.length) return;
+    var pickOf = function (f) { var l = all.filter(function (p) { return p.f === f && p.src; }); return l.filter(function (p) { return p.g === "Linear lights" || p.g === "Spots"; })[0] || l[0]; };
+    var sys = [["SM", "Simon Classic", "Simon كلاسيك", "20 mm track · linear, grille and spot modules · power supplies", "مسار 20 مم · قطع خطّية وشبكية وسبوتات · باور سبلاي"],
+               ["SMU", "Simon Ultra", "Simon ألترا", "Ultra-slim track · diffuser and grille lights · smart power", "مسار ألترا نحيف · إنارة ناشرة وشبكية · تغذية ذكية"]];
+    if (!document.getElementById("simon-css")) { var c = document.createElement("style"); c.id = "simon-css";
+      c.textContent = ".simon{background:linear-gradient(135deg,#f6f3ee 0%,#ece7df 100%);border-top:1px solid rgba(31,30,81,.08);border-bottom:1px solid rgba(31,30,81,.08)}" +
+        ".simon .wrap{display:grid;grid-template-columns:1.05fr 1.35fr;gap:clamp(24px,4vw,56px);align-items:center}.simon .wm{font:600 clamp(54px,8vw,104px)/.9 Outfit,system-ui,sans-serif;letter-spacing:-.035em;color:#1f1e51;margin:6px 0 14px}" +
+        ".simon .wm i{font-style:normal;color:#f7941d}.simon p{max-width:460px;opacity:.8;margin:0 0 20px}.simon .sys{display:grid;grid-template-columns:1fr 1fr;gap:16px}" +
+        ".simon .sy{display:flex;flex-direction:column;background:#1f1e51;color:#fff;border-radius:18px;overflow:hidden;text-decoration:none;transition:transform .25s,box-shadow .25s}.simon .sy:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(31,30,81,.25)}" +
+        ".simon .sy .im{aspect-ratio:1/1;background:radial-gradient(70% 60% at 50% 45%,#34337a,#1f1e51)}.simon .sy img{width:100%;height:100%;object-fit:cover;display:block}" +
+        ".simon .sy .tx{padding:14px 16px 16px}.simon .sy b{display:block;font-size:18px}.simon .sy small{display:block;opacity:.72;margin-top:4px;line-height:1.45}.simon .sy .n{display:inline-block;margin-top:10px;color:#f7941d;font-weight:600;font-size:13px}" +
+        "@media (max-width:820px){.simon .wrap{grid-template-columns:1fr}}"; document.head.appendChild(c); }
+    var cards = sys.map(function (s) { var p = pickOf(s[0]), n = all.filter(function (x) { return x.f === s[0]; }).length; if (!n) return "";
+      return '<a class="sy" href="#/archi/magnetic" data-simon-sys="' + s[0] + '"><div class="im">' + (p ? '<img loading="lazy" src="' + esc(p.src) + '" alt="' + esc(T(s[1], s[2])) + '">' : "") + '</div><div class="tx"><b>' + esc(T(s[1], s[2])) +
+        "</b><small>" + esc(T(s[3], s[4])) + '</small><span class="n">' + n + " " + esc(T("pieces, each in 3D →", "قطعة، كل وحدة بالـ 3D ←")) + "</span></div></a>"; }).join("");
+    var d = document.createElement("div"); d.innerHTML = '<section class="pad simon" data-simon="1"><div class="wrap"><div><span class="eyebrow label">' + esc(T("Now at ARCHIC", "جديد عند ARCHIC")) +
+      '</span><div class="wm" dir="ltr">Simon<i>.</i></div><h2 style="margin:0 0 10px">' + esc(T("Magnetic systems by Simon", "أنظمة Simon المغناطيسية")) + "</h2><p>" +
+      esc(T("Two complete magnetic track systems from Simon, Classic and Ultra: tracks, linear, grille and spot modules, and their power supplies. Every piece has its own 3D page.", "نظامين مسار مغناطيسي كاملين من Simon، كلاسيك وألترا: مسارات، قطع خطّية وشبكية وسبوتات، والباور سبلاي تبعهن. كل قطعة إلها صفحتها بالـ 3D.")) +
+      '</p><a class="btn" href="#/archi/magnetic" data-simon-sys="SM">' + esc(T("See the Simon range", "شوف مجموعة Simon")) + '</a></div><div class="sys">' + cards + "</div></div></section>";
+    sec.parentNode.insertBefore(d.firstChild, sec.nextSibling);
+  }
+  var magJump = false;
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-simon-sys]"); if (a) { magSel = a.getAttribute("data-simon-sys"); magJump = true; } });
+  function tick() { swap(); hero(); navItem(); navPlanner(); navTrim(); storePage(); plannerPage(); storeRow(); eager(); wayGrey(); magFams(); magPage(); homeSimon(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
     .observe(document.documentElement, { childList: true, subtree: true });
