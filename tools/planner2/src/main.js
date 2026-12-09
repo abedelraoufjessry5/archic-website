@@ -59,8 +59,8 @@ const ENV = { day: null, night: null, nightBg: null };
 new RGBELoader().load('assets/hdr/moonless_golf_1k.hdr', t => { t.mapping = THREE.EquirectangularReflectionMapping; ENV.nightBg = t; ENV.night = pmrem.fromEquirectangular(t).texture; applyTime(); });
 
 // ---------------------------------------------------------------- light pool: a fixed set of lights given to the installed pieces nearest to you
-const NSPOT = MOBILE ? 6 : 10, NPOINT = MOBILE ? 6 : 10, SPOTS = [], POINTS = [];
-for (let i = 0; i < NSPOT; i++) { const l = new THREE.SpotLight(0xffd3a1, 0, 12, 0.5, 0.6, 2); l.castShadow = i < (MOBILE ? 1 : 3); if (l.castShadow) { l.shadow.mapSize.set(512, 512); l.shadow.bias = -0.0008; l.shadow.normalBias = 0.02; l.shadow.camera.near = 0.05; }
+const NSPOT = MOBILE ? 4 : 6, NPOINT = MOBILE ? 4 : 6, SPOTS = [], POINTS = [];
+for (let i = 0; i < NSPOT; i++) { const l = new THREE.SpotLight(0xffd3a1, 0, 12, 0.5, 0.6, 2); l.castShadow = i < (MOBILE ? 1 : 2); if (l.castShadow) { l.shadow.mapSize.set(512, 512); l.shadow.bias = -0.0008; l.shadow.normalBias = 0.02; l.shadow.camera.near = 0.05; }
   S.add(l, l.target); SPOTS.push(l); }
 for (let i = 0; i < NPOINT; i++) { const l = new THREE.PointLight(0xffd3a1, 0, 8, 2); S.add(l); POINTS.push(l); }
 let CCT = 3000, NIGHT = Q.get('t') === 'night';

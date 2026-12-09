@@ -142,10 +142,10 @@ export function buildMaterials(base = 'assets/tex/') {
   L.wood.userData.tile = 2.0;   // metres per texture repeat
   L.marbleFloor = P({ map: K('marbleFloor', () => tiles(marble({ base: 0xf3f0ea, vein: 0xbcb5ab, veins: 2.4, warp: 3.2 }), { nx: 1, ny: 1, grout: 0xcfc9bf, gw: 2 })), normalMap: K('grout11', () => heightToNormal(groutHeight(1024, 1, 1, 2), 4), 'n'), roughness: 0.16, clearcoat: 0.35, clearcoatRoughness: 0.12 });
   L.marbleFloor.userData.tile = 1.2;
-  L.marbleWall = P({ map: K('marbleWall', () => tiles(marble({ base: 0xf4f1ec, vein: 0xb0a89c, veins: 2.2, seedN: 13 }), { nx: 1, ny: 2, grout: 0xd8d2c8, gw: 2 })), normalMap: K('grout12', () => heightToNormal(groutHeight(1024, 1, 2, 2), 3), 'n'), roughness: 0.2, clearcoat: 0.3 });
+  L.marbleWall = M({ map: K('marbleWall', () => tiles(marble({ base: 0xf4f1ec, vein: 0xb0a89c, veins: 2.2, seedN: 13 }), { nx: 1, ny: 2, grout: 0xd8d2c8, gw: 2 })), normalMap: K('grout12', () => heightToNormal(groutHeight(1024, 1, 2, 2), 3), 'n'), roughness: 0.18 });
   L.marbleWall.userData.tile = 1.2;
-  L.darkStone = P({ map: K('darkStone', () => marble({ base: 0x3b3a3a, vein: 0x8c8a86, veins: 1.6, seedN: 17 })), roughness: 0.25, clearcoat: 0.5, clearcoatRoughness: 0.15 }); L.darkStone.userData.tile = 1.5;
-  L.counter = P({ map: K('counter', () => marble({ base: 0xf6f4f0, vein: 0xb3aca2, veins: 1.6, warp: 3.0, seedN: 19 })), roughness: 0.14, clearcoat: 0.6, clearcoatRoughness: 0.08 }); L.counter.userData.tile = 2.2;
+  L.darkStone = M({ map: K('darkStone', () => marble({ base: 0x3b3a3a, vein: 0x8c8a86, veins: 1.6, seedN: 17 })), roughness: 0.2 }); L.darkStone.userData.tile = 1.5;
+  L.counter = M({ map: K('counter', () => marble({ base: 0xf6f4f0, vein: 0xb3aca2, veins: 1.6, warp: 3.0, seedN: 19 })), roughness: 0.12 }); L.counter.userData.tile = 2.2;
   L.porcelain = M({ map: K('porcelain', () => tiles(plaster(0xcfc8bd, { size: 512, amp: 0.06, seedN: 23 }), { nx: 2, ny: 2, grout: 0x8f877d, gw: 3 })), normalMap: K('grout22', () => heightToNormal(groutHeight(1024, 2, 2, 3), 4), 'n'), roughness: 0.35 });
   L.porcelain.userData.tile = 1.2;
   // walls and ceilings
@@ -160,25 +160,25 @@ export function buildMaterials(base = 'assets/tex/') {
   L.pavers = M({ map: K('pavers', () => pavers()), normalMap: K('grout24b', () => heightToNormal(groutHeight(1024, 2, 4, 6), 5), 'n'), roughness: 0.9 }); L.pavers.userData.tile = 2.4;
   L.soil = M({ map: K('soil', () => plaster(0x4a3b2c, { size: 256, amp: 0.25, seedN: 31 })), roughness: 1 }); L.soil.userData.tile = 1.0;
   L.gravel = M({ map: K('gravel', () => noiseGrey(256, { lo: 0.55, hi: 0.85, N: 32, oct: 2, seedN: 35 })), color: 0xd9d2c4, roughness: 1 }); L.gravel.userData.tile = 1.0;
-  L.water = P({ color: 0x4fb8d2, emissive: 0x0d4f63, roughness: 0.04, metalness: 0, transparent: true, opacity: 0.88, depthWrite: false, normalMap: img(base + 'waternormals.jpg', false, [1, 1]), normalScale: new THREE.Vector2(0.25, 0.25), envMapIntensity: 1.2 }); L.water.userData.tile = 4;
+  L.water = M({ color: 0x4fb8d2, emissive: 0x0d4f63, roughness: 0.04, metalness: 0, transparent: true, opacity: 0.88, depthWrite: false, normalMap: img(base + 'waternormals.jpg', false, [1, 1]), normalScale: new THREE.Vector2(0.25, 0.25), envMapIntensity: 1.2 }); L.water.userData.tile = 4;
   L.poolTile = M({ map: K('poolTile', () => tiles(plaster(0x6fc0d4, { size: 256, amp: 0.05, seedN: 37 }), { size: 512, nx: 8, ny: 8, grout: 0xe6f2f4, gw: 2 })), roughness: 0.3 }); L.poolTile.userData.tile = 1.6;
   // joinery and furniture
   L.oak = M({ map: K('oak', () => woodGrain(0xb88a5c, 0x7a5432)), roughness: 0.55 }); L.oak.userData.tile = 1.2;
   L.walnut = M({ map: K('walnut', () => woodGrain(0x6b4a33, 0x3a2618, { seedN: 13 })), roughness: 0.45 }); L.walnut.userData.tile = 1.2;
-  L.lacquerWhite = P({ color: 0xf1efea, roughness: 0.35, clearcoat: 0.4 }); L.lacquerGrey = P({ color: 0x8a8781, roughness: 0.4, clearcoat: 0.3 }); L.lacquerNavy = P({ color: 0x252a45, roughness: 0.4, clearcoat: 0.35 });
+  L.lacquerWhite = M({ color: 0xf1efea, roughness: 0.3 }); L.lacquerGrey = M({ color: 0x8a8781, roughness: 0.35 }); L.lacquerNavy = M({ color: 0x252a45, roughness: 0.35 });
   const fab = K('weave', () => heightToNormal(weave(), 1.2), 'n');
   const fabric = (c, sheen = 0x9a9a9a) => { const m = P({ color: c, roughness: 0.92, normalMap: fab, normalScale: new THREE.Vector2(0.6, 0.6), sheen: 1, sheenColor: new THREE.Color(sheen), sheenRoughness: 0.6 }); m.userData.tile = 0.3; return m; };
   L.fabricBeige = fabric(0xcbbfae); L.fabricGrey = fabric(0x8f8d8a); L.fabricNavy = fabric(0x2c3557, 0x6070a0); L.fabricOlive = fabric(0x6f7354); L.fabricRust = fabric(0x9a5a3c, 0xc09070);
   L.velvetGreen = fabric(0x2e4a3e, 0x6f9a86); L.linen = fabric(0xf1ede5, 0xffffff); L.linenGrey = fabric(0xb8b4ad);
-  L.leather = P({ color: 0x5a3a26, roughness: 0.55, clearcoat: 0.25 });
+  L.leather = M({ color: 0x5a3a26, roughness: 0.5 });
   L.brass = M({ color: 0xc9a25e, metalness: 1, roughness: 0.28 }); L.steel = M({ color: 0xd2d4d6, metalness: 1, roughness: 0.22 }); L.blackMetal = M({ color: 0x1b1b1d, metalness: 0.6, roughness: 0.45 });
   L.chrome = M({ color: 0xffffff, metalness: 1, roughness: 0.06 });
-  L.ceramic = P({ color: 0xffffff, roughness: 0.12, clearcoat: 0.8 });
-  L.glass = P({ color: 0xffffff, roughness: 0.02, metalness: 0, transmission: 1, thickness: 0.01, ior: 1.5, transparent: true, opacity: 0.22, depthWrite: false });
-  L.window = P({ color: 0xbfd6dd, roughness: 0.03, metalness: 0.1, transparent: true, opacity: 0.18, depthWrite: false, envMapIntensity: 1.5 });
+  L.ceramic = M({ color: 0xffffff, roughness: 0.1 });
+  L.glass = M({ color: 0xe8f2f4, roughness: 0.03, metalness: 0.1, transparent: true, opacity: 0.2, depthWrite: false });
+  L.window = M({ color: 0xbfd6dd, roughness: 0.03, metalness: 0.1, transparent: true, opacity: 0.18, depthWrite: false, envMapIntensity: 1.5 });
   L.mirror = M({ color: 0xffffff, metalness: 1, roughness: 0.02 });
   L.frame = M({ color: 0x2b2b2d, metalness: 0.7, roughness: 0.38 });   // window frames, dark aluminium
-  L.tv = P({ color: 0x050506, roughness: 0.08, clearcoat: 1 });
+  L.tv = M({ color: 0x050506, roughness: 0.06, metalness: 0.2 });
   L.rug = M({ map: K('rug', () => rug()), roughness: 1 }); L.rugNavy = M({ map: K('rugNavy', () => rug(1024, { field: 0x2a3150, border: 0xb08a4a, accent: 0xe0c48a, cream: 0xe9dfcb, seedN: 43 })), roughness: 1 });
   L.rugPlain = M({ map: K('rugPlain', () => plaster(0xb9b0a2, { size: 256, amp: 0.12, seedN: 45 })), normalMap: fab, roughness: 1 }); L.rugPlain.userData.tile = 0.8;
   L.art1 = M({ map: K('art1', () => painting()), roughness: 0.8 }); L.art2 = M({ map: K('art2', () => painting(512, 384, ['#20283b', '#d9c7a7', '#9b4a2f', '#f1ebe0', '#5d7a8a'], 53)), roughness: 0.8 });
