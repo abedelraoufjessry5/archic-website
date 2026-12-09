@@ -1,0 +1,1210 @@
+[
+ {
+  "id": "AW101DG",
+  "name_en": "1-gang switch",
+  "name_ar": "مفتاح مفرد",
+  "desc_en": "One rocker covering the whole plate.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW101DG.jpg",
+  "zoho_code": "A1GR1",
+  "zoho_name": "A1GR1 PIANO one gang one way GREY KS60-001"
+ },
+ {
+  "id": "AW101WH",
+  "name_en": "1-gang switch",
+  "name_ar": "مفتاح مفرد",
+  "desc_en": "One rocker covering the whole plate.",
+  "finish": "White",
+  "spec": {
+   "finish": "White",
+   "rating": "16AX 250V~ 50/60Hz",
+   "pack": "10 pcs",
+   "ean": "6909850772485"
+  },
+  "photo": "photos/AW101WH.jpg",
+  "zoho_code": "A1WH1",
+  "zoho_name": "A1WH1 PIANO one gang one way WHITE KS60-001"
+ },
+ {
+  "id": "AW101GD",
+  "name_en": "1-gang switch",
+  "name_ar": "مفتاح مفرد",
+  "desc_en": "One rocker covering the whole plate.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW101GD.jpg",
+  "zoho_code": "A1GD1",
+  "zoho_name": "A1GD1 PIANO one gang one way GOLDEN PIANO KS60-001"
+ },
+ {
+  "id": "AW101BK",
+  "name_en": "1-gang switch",
+  "name_ar": "مفتاح مفرد",
+  "desc_en": "One rocker covering the whole plate.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW101BK.jpg",
+  "zoho_code": "A1BK1",
+  "zoho_name": "A1BK1 PIANO one gang one way BLACK KS60-001"
+ },
+ {
+  "id": "AW102DG",
+  "name_en": "2-gang switch",
+  "name_ar": "مفتاح ثنائي",
+  "desc_en": "Two rockers side by side, each the full height of the plate.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW102DG.jpg",
+  "zoho_code": "A2GR1",
+  "zoho_name": "A2GR1 PIANO two gang one way GREY KS60-003"
+ },
+ {
+  "id": "AW102WH",
+  "name_en": "2-gang switch",
+  "name_ar": "مفتاح ثنائي",
+  "desc_en": "Two rockers side by side, each the full height of the plate.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW102WH.jpg",
+  "zoho_code": "A2WH1",
+  "zoho_name": "A2WH1 PIANO two gang ONE way WHITE KS60-003"
+ },
+ {
+  "id": "AW102GD",
+  "name_en": "2-gang switch",
+  "name_ar": "مفتاح ثنائي",
+  "desc_en": "Two rockers side by side, each the full height of the plate.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW102GD.jpg",
+  "zoho_code": "A2GD1",
+  "zoho_name": "A2GD1 PIANO two gang one way GOLDEN KS60-003"
+ },
+ {
+  "id": "AW102BK",
+  "name_en": "2-gang switch",
+  "name_ar": "مفتاح ثنائي",
+  "desc_en": "Two rockers side by side, each the full height of the plate.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW102BK.jpg",
+  "zoho_code": "A2BK1",
+  "zoho_name": "A2BK1 PIANO two gang one way BLACK KS60-003"
+ },
+ {
+  "id": "AW103DG",
+  "name_en": "3-gang switch",
+  "name_ar": "مفتاح ثلاثي",
+  "desc_en": "Three rockers, each the full height of the plate.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW103DG.jpg",
+  "zoho_code": "A3GR1",
+  "zoho_name": "A3GR1 PIANO three gang one way GREY KS60-005"
+ },
+ {
+  "id": "AW103WH",
+  "name_en": "3-gang switch",
+  "name_ar": "مفتاح ثلاثي",
+  "desc_en": "Three rockers, each the full height of the plate.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW103WH.jpg",
+  "zoho_code": "A3WH1",
+  "zoho_name": "A3WH1 PIANO three gang one way WHITE KS60-005"
+ },
+ {
+  "id": "AW103GD",
+  "name_en": "3-gang switch",
+  "name_ar": "مفتاح ثلاثي",
+  "desc_en": "Three rockers, each the full height of the plate.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW103GD.jpg",
+  "zoho_code": "A3GD1",
+  "zoho_name": "A3GD1 PIANO three gang one way GOLDEN KS60-005"
+ },
+ {
+  "id": "AW103BK",
+  "name_en": "3-gang switch",
+  "name_ar": "مفتاح ثلاثي",
+  "desc_en": "Three rockers, each the full height of the plate.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW103BK.jpg",
+  "zoho_code": "A3BK1",
+  "zoho_name": "A3BK1 PIANO three gang one way BLACK KS60-005"
+ },
+ {
+  "id": "AW104DG",
+  "name_en": "4-gang switch",
+  "name_ar": "مفتاح رباعي",
+  "desc_en": "Four rockers, each the full height of the plate.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW104DG.jpg",
+  "zoho_code": "A4GR1",
+  "zoho_name": "A4GR1 PIANO four gang one way GREY KS60-007"
+ },
+ {
+  "id": "AW104WH",
+  "name_en": "4-gang switch",
+  "name_ar": "مفتاح رباعي",
+  "desc_en": "Four rockers, each the full height of the plate.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW104WH.jpg",
+  "zoho_code": "A4WH1",
+  "zoho_name": "A4WH1 PIANO four gang one way WHITE KS60-007"
+ },
+ {
+  "id": "AW104GD",
+  "name_en": "4-gang switch",
+  "name_ar": "مفتاح رباعي",
+  "desc_en": "Four rockers, each the full height of the plate.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW104GD.jpg",
+  "zoho_code": "A4GD1",
+  "zoho_name": "A4GD1 PIANO four gang one way GOLDEN KS60-007"
+ },
+ {
+  "id": "AW104BK",
+  "name_en": "4-gang switch",
+  "name_ar": "مفتاح رباعي",
+  "desc_en": "Four rockers, each the full height of the plate.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW104BK.jpg",
+  "zoho_code": "A4BK1",
+  "zoho_name": "A4BK1 PIANO four gang one way BLACK KS60-007"
+ },
+ {
+  "id": "AW105DG",
+  "name_en": "Switch with indicator, marked 45A",
+  "name_ar": "مفتاح بمؤشّر، بعلامة 45A",
+  "desc_en": "One rocker with a red indicator window near the top and the marking 45A below it.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW105DG.jpg",
+  "zoho_code": "A23GR",
+  "zoho_name": "A23GR 45A GRID SWITCH GREY KS60-034"
+ },
+ {
+  "id": "AW105WH",
+  "name_en": "Switch with indicator, marked 45A",
+  "name_ar": "مفتاح بمؤشّر، بعلامة 45A",
+  "desc_en": "One rocker with a red indicator window near the top and the marking 45A below it.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW105WH.jpg",
+  "zoho_code": "A23WH",
+  "zoho_name": "A23WH 45A WHITE KS60-034"
+ },
+ {
+  "id": "AW105GD",
+  "name_en": "Switch with indicator, marked 45A",
+  "name_ar": "مفتاح بمؤشّر، بعلامة 45A",
+  "desc_en": "One rocker with a red indicator window near the top and the marking 45A below it.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW105GD.jpg",
+  "zoho_code": "A23GD",
+  "zoho_name": "A23GD 45A GRID SWITCH GOLDEN KS60-034"
+ },
+ {
+  "id": "AW105BK",
+  "name_en": "Switch with indicator, marked 45A",
+  "name_ar": "مفتاح بمؤشّر، بعلامة 45A",
+  "desc_en": "One rocker with a red indicator window near the top and the marking 45A below it.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW105BK.jpg",
+  "zoho_code": "A23BK",
+  "zoho_name": "A23BK 45A GRID SWITCH BLACK KS60-034"
+ },
+ {
+  "id": "AW106DG",
+  "name_en": "Bell push",
+  "name_ar": "زر جرس",
+  "desc_en": "A push plate with a bell symbol.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW106DG.jpg",
+  "zoho_code": "A8GR",
+  "zoho_name": "A8GR door bell GREY KS60-009"
+ },
+ {
+  "id": "AW106WH",
+  "name_en": "Bell push",
+  "name_ar": "زر جرس",
+  "desc_en": "A push plate with a bell symbol.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW106WH.jpg",
+  "zoho_code": "A8WH",
+  "zoho_name": "A8WH door bell WHITE KS60-009"
+ },
+ {
+  "id": "AW106GD",
+  "name_en": "Bell push",
+  "name_ar": "زر جرس",
+  "desc_en": "A push plate with a bell symbol.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW106GD.jpg",
+  "zoho_code": "A8GD",
+  "zoho_name": "A8GD door bell GOLDEN KS60-009"
+ },
+ {
+  "id": "AW106BK",
+  "name_en": "Bell push",
+  "name_ar": "زر جرس",
+  "desc_en": "A push plate with a bell symbol.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW106BK.jpg",
+  "zoho_code": "A8BK",
+  "zoho_name": "A8BK door bell BLACK KS60-009"
+ },
+ {
+  "id": "AW107DG",
+  "name_en": "Rotary dimmer",
+  "name_ar": "ديمر دوّار",
+  "desc_en": "A round knob with a lamp symbol and a curved scale.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW107DG.jpg",
+  "zoho_code": "A20GR",
+  "zoho_name": "A20GR light dimmer GREY KS60-035"
+ },
+ {
+  "id": "AW107WH",
+  "name_en": "Rotary dimmer",
+  "name_ar": "ديمر دوّار",
+  "desc_en": "A round knob with a lamp symbol and a curved scale.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW107WH.jpg",
+  "zoho_code": "A20WH",
+  "zoho_name": "A20WH light dimmer WHITE KS60-035"
+ },
+ {
+  "id": "AW107GD",
+  "name_en": "Rotary dimmer",
+  "name_ar": "ديمر دوّار",
+  "desc_en": "A round knob with a lamp symbol and a curved scale.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW107GD.jpg",
+  "zoho_code": "A20GD",
+  "zoho_name": "A20GD light dimmer GOLDEN KS60-035"
+ },
+ {
+  "id": "AW107BK",
+  "name_en": "Rotary dimmer",
+  "name_ar": "ديمر دوّار",
+  "desc_en": "A round knob with a lamp symbol and a curved scale.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW107BK.jpg",
+  "zoho_code": "A20BK",
+  "zoho_name": "A20BK light dimmer BLACK KS60-035"
+ },
+ {
+  "id": "AW108DG",
+  "name_en": "Rotary fan control",
+  "name_ar": "منظّم مروحة دوّار",
+  "desc_en": "A round knob with a fan symbol, steps numbered around it and an ON / OFF mark.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW108DG.jpg",
+  "zoho_code": "A21GR",
+  "zoho_name": "A21GR fan dimmer 5 gears with capacitor GREY KS60-036"
+ },
+ {
+  "id": "AW108WH",
+  "name_en": "Rotary fan control",
+  "name_ar": "منظّم مروحة دوّار",
+  "desc_en": "A round knob with a fan symbol, steps numbered around it and an ON / OFF mark.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW108WH.jpg",
+  "zoho_code": "A21WH",
+  "zoho_name": "A21WH fan dimmer 5 gears with capacitor WHITE KS60-036"
+ },
+ {
+  "id": "AW108GD",
+  "name_en": "Rotary fan control",
+  "name_ar": "منظّم مروحة دوّار",
+  "desc_en": "A round knob with a fan symbol, steps numbered around it and an ON / OFF mark.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW108GD.jpg",
+  "zoho_code": "A21GD",
+  "zoho_name": "A21GD fan dimmer 5 gears with capacitor GOLDEN KS60-036"
+ },
+ {
+  "id": "AW108BK",
+  "name_en": "Rotary fan control",
+  "name_ar": "منظّم مروحة دوّار",
+  "desc_en": "A round knob with a fan symbol, steps numbered around it and an ON / OFF mark.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW108BK.jpg",
+  "zoho_code": "A21BK",
+  "zoho_name": "A21BK fan dimmer 5 gears with capacitor BLACK KS60-036"
+ },
+ {
+  "id": "AW109DG",
+  "name_en": "Motion sensor",
+  "name_ar": "حسّاس حركة",
+  "desc_en": "A dome lens in the centre of the plate.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW109DG.jpg",
+  "zoho_code": "A22GR",
+  "zoho_name": "A22GR Human body sensor switch GREY KS60-040"
+ },
+ {
+  "id": "AW109WH",
+  "name_en": "Motion sensor",
+  "name_ar": "حسّاس حركة",
+  "desc_en": "A dome lens in the centre of the plate.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW109WH.jpg",
+  "zoho_code": "A22WH",
+  "zoho_name": "A22WH Human body sensor switch WHITE KS60-040"
+ },
+ {
+  "id": "AW109GD",
+  "name_en": "Motion sensor",
+  "name_ar": "حسّاس حركة",
+  "desc_en": "A dome lens in the centre of the plate.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW109GD.jpg",
+  "zoho_code": "A22GD",
+  "zoho_name": "A22GD Human body sensor switch GOLDEN KS60-040"
+ },
+ {
+  "id": "AW109BK",
+  "name_en": "Motion sensor",
+  "name_ar": "حسّاس حركة",
+  "desc_en": "A dome lens in the centre of the plate.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW109BK.jpg",
+  "zoho_code": "A22BK",
+  "zoho_name": "A22BK Human body sensor switch BLACK KS60-040"
+ },
+ {
+  "id": "AW110DG",
+  "name_en": "Door indicator panel",
+  "name_ar": "لوحة مؤشّر الباب",
+  "desc_en": "A window with two illuminated texts, DO NOT DISTURB and PLEASE CLEAN UP, and a bell symbol below.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW110DG.jpg",
+  "zoho_code": "A10GR",
+  "zoho_name": "A10GR Door bell switch with \"do not disturb\" GREY KS60-037"
+ },
+ {
+  "id": "AW110WH",
+  "name_en": "Door indicator panel",
+  "name_ar": "لوحة مؤشّر الباب",
+  "desc_en": "A window with two illuminated texts, DO NOT DISTURB and PLEASE CLEAN UP, and a bell symbol below.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW110WH.jpg",
+  "zoho_code": "A10WH",
+  "zoho_name": "A10WH Door bell switch with \"do not disturb\" WHITE KS60-037"
+ },
+ {
+  "id": "AW110GD",
+  "name_en": "Door indicator panel",
+  "name_ar": "لوحة مؤشّر الباب",
+  "desc_en": "A window with two illuminated texts, DO NOT DISTURB and PLEASE CLEAN UP, and a bell symbol below.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW110GD.jpg",
+  "zoho_code": "A10GD",
+  "zoho_name": "A10GD Door bell switch with \"do not disturb\" GOLDEN KS60-037"
+ },
+ {
+  "id": "AW110BK",
+  "name_en": "Door indicator panel",
+  "name_ar": "لوحة مؤشّر الباب",
+  "desc_en": "A window with two illuminated texts, DO NOT DISTURB and PLEASE CLEAN UP, and a bell symbol below.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW110BK.jpg",
+  "zoho_code": "A10BK",
+  "zoho_name": "A10BK Door bell switch with \"do not disturb\" BLACK KS60-037"
+ },
+ {
+  "id": "AW123DG",
+  "name_en": "3-gang toggle switch",
+  "name_ar": "مفتاح توجل ثلاثي",
+  "desc_en": "The same flat square plate, with three polished metal levers in place of the rockers. Each lever switches one circuit.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW123DG.jpg",
+  "zoho_code": "A3GR1T",
+  "zoho_name": "A3GR1T SILVER toggle three gang one way GREY KS60-005L"
+ },
+ {
+  "id": "AW123WH",
+  "name_en": "3-gang toggle switch",
+  "name_ar": "مفتاح توجل ثلاثي",
+  "desc_en": "The same flat square plate, with three polished metal levers in place of the rockers. Each lever switches one circuit.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW123WH.jpg",
+  "zoho_code": "A3WH1T",
+  "zoho_name": "A3WH1T golden toggle three gang one way WHITE KS60-005L"
+ },
+ {
+  "id": "AW123GD",
+  "name_en": "3-gang toggle switch",
+  "name_ar": "مفتاح توجل ثلاثي",
+  "desc_en": "The same flat square plate, with three polished metal levers in place of the rockers. Each lever switches one circuit.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW123GD.jpg",
+  "zoho_code": "A3GD1T",
+  "zoho_name": "A3GD1T golden toggle three gang one way GOLDEN KS60-005L"
+ },
+ {
+  "id": "AW201DG",
+  "name_en": "Universal socket with switch",
+  "name_ar": "بريزة يونيفرسال مع مفتاح",
+  "desc_en": "A universal 3-pin outlet with a rocker switch and a red indicator.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW201DG.jpg",
+  "zoho_code": "A11GR",
+  "zoho_name": "A11GR muti socket 13A GREY KS60-015"
+ },
+ {
+  "id": "AW201WH",
+  "name_en": "Universal socket with switch",
+  "name_ar": "بريزة يونيفرسال مع مفتاح",
+  "desc_en": "A universal 3-pin outlet with a rocker switch and a red indicator.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW201WH.jpg",
+  "zoho_code": "A11WH",
+  "zoho_name": "A11WH muti socket 13A WHITE KS60-015"
+ },
+ {
+  "id": "AW201GD",
+  "name_en": "Universal socket with switch",
+  "name_ar": "بريزة يونيفرسال مع مفتاح",
+  "desc_en": "A universal 3-pin outlet with a rocker switch and a red indicator.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW201GD.jpg",
+  "zoho_code": "A11GD",
+  "zoho_name": "A11GD multi socket 13A GOLDEN KS60-015"
+ },
+ {
+  "id": "AW201BK",
+  "name_en": "Universal socket with switch",
+  "name_ar": "بريزة يونيفرسال مع مفتاح",
+  "desc_en": "A universal 3-pin outlet with a rocker switch and a red indicator.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW201BK.jpg",
+  "zoho_code": "A11BK",
+  "zoho_name": "A11BK multi socket 13A BLACK KS60-015"
+ },
+ {
+  "id": "AW202DG",
+  "name_en": "Universal socket, 2-pin + 3-pin, with switch",
+  "name_ar": "بريزة يونيفرسال، ثنائية + ثلاثية، مع مفتاح",
+  "desc_en": "A 2-pin outlet above a universal 3-pin outlet, with a rocker switch and a red indicator.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW202DG.jpg",
+  "zoho_code": "A12GR",
+  "zoho_name": "A12GR 5pin socket 13A GREY KS60-016"
+ },
+ {
+  "id": "AW202WH",
+  "name_en": "Universal socket, 2-pin + 3-pin, with switch",
+  "name_ar": "بريزة يونيفرسال، ثنائية + ثلاثية، مع مفتاح",
+  "desc_en": "A 2-pin outlet above a universal 3-pin outlet, with a rocker switch and a red indicator.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW202WH.jpg",
+  "zoho_code": "A12WH",
+  "zoho_name": "A12WH 5pin socket 13A WHITE KS60-016"
+ },
+ {
+  "id": "AW202GD",
+  "name_en": "Universal socket, 2-pin + 3-pin, with switch",
+  "name_ar": "بريزة يونيفرسال، ثنائية + ثلاثية، مع مفتاح",
+  "desc_en": "A 2-pin outlet above a universal 3-pin outlet, with a rocker switch and a red indicator.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW202GD.jpg",
+  "zoho_code": "A12GD",
+  "zoho_name": "A12GD 5pin socket 13A GOLDEN KS60-016"
+ },
+ {
+  "id": "AW202BK",
+  "name_en": "Universal socket, 2-pin + 3-pin, with switch",
+  "name_ar": "بريزة يونيفرسال، ثنائية + ثلاثية، مع مفتاح",
+  "desc_en": "A 2-pin outlet above a universal 3-pin outlet, with a rocker switch and a red indicator.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW202BK.jpg",
+  "zoho_code": "A12BK",
+  "zoho_name": "A12BK 5pin socket 13A BLACK KS60-016"
+ },
+ {
+  "id": "AW203DG",
+  "name_en": "Universal socket with USB-A and USB-C",
+  "name_ar": "بريزة يونيفرسال مع USB-A و USB-C",
+  "desc_en": "A USB-A and a USB-C port above a universal outlet, with a rocker switch.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW203DG.jpg",
+  "zoho_code": "A13GR",
+  "zoho_name": "A13GR multi socket 13A with A+C GREY KS60-055"
+ },
+ {
+  "id": "AW203WH",
+  "name_en": "Universal socket with USB-A and USB-C",
+  "name_ar": "بريزة يونيفرسال مع USB-A و USB-C",
+  "desc_en": "A USB-A and a USB-C port above a universal outlet, with a rocker switch.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW203WH.jpg",
+  "zoho_code": "A13WH",
+  "zoho_name": "A13WH muti socket 13A with A+C WHITE KS60-055"
+ },
+ {
+  "id": "AW203GD",
+  "name_en": "Universal socket with USB-A and USB-C",
+  "name_ar": "بريزة يونيفرسال مع USB-A و USB-C",
+  "desc_en": "A USB-A and a USB-C port above a universal outlet, with a rocker switch.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW203GD.jpg",
+  "zoho_code": "A13GD",
+  "zoho_name": "A13GD multi socket 13A with A+C GOLDEN KS60-055"
+ },
+ {
+  "id": "AW203BK",
+  "name_en": "Universal socket with USB-A and USB-C",
+  "name_ar": "بريزة يونيفرسال مع USB-A و USB-C",
+  "desc_en": "A USB-A and a USB-C port above a universal outlet, with a rocker switch.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW203BK.jpg",
+  "zoho_code": "A13BK",
+  "zoho_name": "A13BK muti socket 13A with A+C BLACK KS60-055"
+ },
+ {
+  "id": "AW204DG",
+  "name_en": "Double universal socket",
+  "name_ar": "بريزة يونيفرسال مزدوجة",
+  "desc_en": "Two universal outlets on a double plate, each with its own rocker switch and red indicator.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW204DG.jpg",
+  "zoho_code": "A16GR",
+  "zoho_name": "A16GR double muti socket 13A GREY KS60-046"
+ },
+ {
+  "id": "AW204WH",
+  "name_en": "Double universal socket",
+  "name_ar": "بريزة يونيفرسال مزدوجة",
+  "desc_en": "Two universal outlets on a double plate, each with its own rocker switch and red indicator.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW204WH.jpg",
+  "zoho_code": "A16WH",
+  "zoho_name": "A16WH double muti socket 13A WHITE KS60-046"
+ },
+ {
+  "id": "AW204GD",
+  "name_en": "Double universal socket",
+  "name_ar": "بريزة يونيفرسال مزدوجة",
+  "desc_en": "Two universal outlets on a double plate, each with its own rocker switch and red indicator.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW204GD.jpg",
+  "zoho_code": "A16GD",
+  "zoho_name": "A16GD double multi socket 13A GOLDEN KS60-046"
+ },
+ {
+  "id": "AW204BK",
+  "name_en": "Double universal socket",
+  "name_ar": "بريزة يونيفرسال مزدوجة",
+  "desc_en": "Two universal outlets on a double plate, each with its own rocker switch and red indicator.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW204BK.jpg",
+  "zoho_code": "A16BK",
+  "zoho_name": "A16BK double muti socket 13A BLACK KS60-046"
+ },
+ {
+  "id": "AW205DG",
+  "name_en": "Round-pin socket with switch",
+  "name_ar": "بريزة بدبابيس دائرية مع مفتاح",
+  "desc_en": "Three round pin holes with a rocker switch and a red indicator.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW205DG.jpg",
+  "zoho_code": "A14GR",
+  "zoho_name": "A14GR UK socket 15A GREY KS60-018"
+ },
+ {
+  "id": "AW205WH",
+  "name_en": "Round-pin socket with switch",
+  "name_ar": "بريزة بدبابيس دائرية مع مفتاح",
+  "desc_en": "Three round pin holes with a rocker switch and a red indicator.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW205WH.jpg",
+  "zoho_code": "A14WH",
+  "zoho_name": "A14WH UK socket 15A WHITE KS60-018"
+ },
+ {
+  "id": "AW205GD",
+  "name_en": "Round-pin socket with switch",
+  "name_ar": "بريزة بدبابيس دائرية مع مفتاح",
+  "desc_en": "Three round pin holes with a rocker switch and a red indicator.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW205GD.jpg",
+  "zoho_code": "A14GD",
+  "zoho_name": "A14GD UK socket 15A GOLDEN KS60-018"
+ },
+ {
+  "id": "AW205BK",
+  "name_en": "Round-pin socket with switch",
+  "name_ar": "بريزة بدبابيس دائرية مع مفتاح",
+  "desc_en": "Three round pin holes with a rocker switch and a red indicator.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW205BK.jpg",
+  "zoho_code": "A14BK",
+  "zoho_name": "A14BK UK socket 15A BLACK KS60-018"
+ },
+ {
+  "id": "AW206DG",
+  "name_en": "Recessed round socket",
+  "name_ar": "بريزة دائرية غاطسة",
+  "desc_en": "A round recessed outlet with two pin holes and earth contacts at the top and the bottom.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW206DG.jpg",
+  "zoho_code": "A15GR",
+  "zoho_name": "A15GR European Socket 16A GREY KS60-043"
+ },
+ {
+  "id": "AW206WH",
+  "name_en": "Recessed round socket",
+  "name_ar": "بريزة دائرية غاطسة",
+  "desc_en": "A round recessed outlet with two pin holes and earth contacts at the top and the bottom.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW206WH.jpg",
+  "zoho_code": "A15WH",
+  "zoho_name": "A15WH European Socket 16A WHITE KS60-043"
+ },
+ {
+  "id": "AW206GD",
+  "name_en": "Recessed round socket",
+  "name_ar": "بريزة دائرية غاطسة",
+  "desc_en": "A round recessed outlet with two pin holes and earth contacts at the top and the bottom.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW206GD.jpg",
+  "zoho_code": "A15GD",
+  "zoho_name": "A15GD European Socket 16A GOLDEN KS60-043"
+ },
+ {
+  "id": "AW206BK",
+  "name_en": "Recessed round socket",
+  "name_ar": "بريزة دائرية غاطسة",
+  "desc_en": "A round recessed outlet with two pin holes and earth contacts at the top and the bottom.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW206BK.jpg",
+  "zoho_code": "A15BK",
+  "zoho_name": "A15BK European Socket 16A BLACK KS60-043"
+ },
+ {
+  "id": "AW301DG",
+  "name_en": "TV socket",
+  "name_ar": "بريزة تلفزيون",
+  "desc_en": "One TV connector in the centre of the plate.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW301DG.jpg",
+  "zoho_code": "A17GR",
+  "zoho_name": "A17GR TV GREY KS60-019"
+ },
+ {
+  "id": "AW301WH",
+  "name_en": "TV socket",
+  "name_ar": "بريزة تلفزيون",
+  "desc_en": "One TV connector in the centre of the plate.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW301WH.jpg",
+  "zoho_code": "A17WH",
+  "zoho_name": "A17WH TV WHITE KS60-019"
+ },
+ {
+  "id": "AW301GD",
+  "name_en": "TV socket",
+  "name_ar": "بريزة تلفزيون",
+  "desc_en": "One TV connector in the centre of the plate.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW301GD.jpg",
+  "zoho_code": "A17GD",
+  "zoho_name": "A17GD TV GOLDEN KS60-019"
+ },
+ {
+  "id": "AW301BK",
+  "name_en": "TV socket",
+  "name_ar": "بريزة تلفزيون",
+  "desc_en": "One TV connector in the centre of the plate.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW301BK.jpg",
+  "zoho_code": "A17BK",
+  "zoho_name": "A17BK TV BLACK KS60-019"
+ },
+ {
+  "id": "AW302DG",
+  "name_en": "TV socket, threaded connector",
+  "name_ar": "بريزة تلفزيون، وصلة ملولبة",
+  "desc_en": "One TV connector with a threaded metal body.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW302DG.jpg",
+  "zoho_code": null,
+  "zoho_name": null
+ },
+ {
+  "id": "AW302WH",
+  "name_en": "TV socket, threaded connector",
+  "name_ar": "بريزة تلفزيون، وصلة ملولبة",
+  "desc_en": "One TV connector with a threaded metal body.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW302WH.jpg",
+  "zoho_code": null,
+  "zoho_name": null
+ },
+ {
+  "id": "AW302GD",
+  "name_en": "TV socket, threaded connector",
+  "name_ar": "بريزة تلفزيون، وصلة ملولبة",
+  "desc_en": "One TV connector with a threaded metal body.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW302GD.jpg",
+  "zoho_code": null,
+  "zoho_name": null
+ },
+ {
+  "id": "AW302BK",
+  "name_en": "TV socket, threaded connector",
+  "name_ar": "بريزة تلفزيون، وصلة ملولبة",
+  "desc_en": "One TV connector with a threaded metal body.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW302BK.jpg",
+  "zoho_code": null,
+  "zoho_name": null
+ },
+ {
+  "id": "AW303DG",
+  "name_en": "TV + data socket",
+  "name_ar": "بريزة تلفزيون + داتا",
+  "desc_en": "A TV connector beside a port marked with a computer symbol.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW303DG.jpg",
+  "zoho_code": "A19GR",
+  "zoho_name": "A19GR satellite +computer GREY KS60-029"
+ },
+ {
+  "id": "AW303WH",
+  "name_en": "TV + data socket",
+  "name_ar": "بريزة تلفزيون + داتا",
+  "desc_en": "A TV connector beside a port marked with a computer symbol.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW303WH.jpg",
+  "zoho_code": "A19WH",
+  "zoho_name": "A19WH satellite +computer WHITE KS60-029"
+ },
+ {
+  "id": "AW303GD",
+  "name_en": "TV + data socket",
+  "name_ar": "بريزة تلفزيون + داتا",
+  "desc_en": "A TV connector beside a port marked with a computer symbol.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW303GD.jpg",
+  "zoho_code": "A19GD",
+  "zoho_name": "A19GD satellite +computer GOLDEN KS60-029"
+ },
+ {
+  "id": "AW303BK",
+  "name_en": "TV + data socket",
+  "name_ar": "بريزة تلفزيون + داتا",
+  "desc_en": "A TV connector beside a port marked with a computer symbol.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW303BK.jpg",
+  "zoho_code": "A19BK",
+  "zoho_name": "A19BK satellite +computer BLACK KS60-029"
+ },
+ {
+  "id": "AW304DG",
+  "name_en": "TV + telephone socket",
+  "name_ar": "بريزة تلفزيون + هاتف",
+  "desc_en": "A TV connector beside a port marked with a telephone symbol.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW304DG.jpg",
+  "zoho_code": "A18GR",
+  "zoho_name": "A18GR satellite +tel GREY KS60-028"
+ },
+ {
+  "id": "AW304WH",
+  "name_en": "TV + telephone socket",
+  "name_ar": "بريزة تلفزيون + هاتف",
+  "desc_en": "A TV connector beside a port marked with a telephone symbol.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW304WH.jpg",
+  "zoho_code": "A18WH",
+  "zoho_name": "A18WH satellite +Tel WHITE KS60-028"
+ },
+ {
+  "id": "AW304GD",
+  "name_en": "TV + telephone socket",
+  "name_ar": "بريزة تلفزيون + هاتف",
+  "desc_en": "A TV connector beside a port marked with a telephone symbol.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW304GD.jpg",
+  "zoho_code": "A18GD",
+  "zoho_name": "A18GD satellite +Tel GOLDEN KS60-028"
+ },
+ {
+  "id": "AW304BK",
+  "name_en": "TV + telephone socket",
+  "name_ar": "بريزة تلفزيون + هاتف",
+  "desc_en": "A TV connector beside a port marked with a telephone symbol.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW304BK.jpg",
+  "zoho_code": "A18BK",
+  "zoho_name": "A18BK satellite +tel BLACK KS60-028"
+ },
+ {
+  "id": "AW401DG",
+  "name_en": "Blank plate",
+  "name_ar": "غطاء مصمت",
+  "desc_en": "A plain plate without openings.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW401DG.jpg",
+  "zoho_code": "A7GR",
+  "zoho_name": "A7GR blank plate GREY KS60-042"
+ },
+ {
+  "id": "AW401WH",
+  "name_en": "Blank plate",
+  "name_ar": "غطاء مصمت",
+  "desc_en": "A plain plate without openings.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW401WH.jpg",
+  "zoho_code": "A7WH",
+  "zoho_name": "A7WH blank plate WHITE KS60-042"
+ },
+ {
+  "id": "AW401GD",
+  "name_en": "Blank plate",
+  "name_ar": "غطاء مصمت",
+  "desc_en": "A plain plate without openings.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW401GD.jpg",
+  "zoho_code": "A7GD",
+  "zoho_name": "A7GD blank plate GOLDEN KS60-042"
+ },
+ {
+  "id": "AW401BK",
+  "name_en": "Blank plate",
+  "name_ar": "غطاء مصمت",
+  "desc_en": "A plain plate without openings.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW401BK.jpg",
+  "zoho_code": "A7BK",
+  "zoho_name": "A7BK blank plate BLACK KS60-042"
+ },
+ {
+  "id": "AW402DG",
+  "name_en": "Double blank plate",
+  "name_ar": "غطاء مصمت مزدوج",
+  "desc_en": "A plain double plate without openings.",
+  "finish": "Dark grey",
+  "spec": {
+   "finish": "Dark grey"
+  },
+  "photo": "photos/AW402DG.jpg",
+  "zoho_code": "A6GR",
+  "zoho_name": "A6GR DOUBLE blank plate GREY KS60-047"
+ },
+ {
+  "id": "AW402WH",
+  "name_en": "Double blank plate",
+  "name_ar": "غطاء مصمت مزدوج",
+  "desc_en": "A plain double plate without openings.",
+  "finish": "White",
+  "spec": {
+   "finish": "White"
+  },
+  "photo": "photos/AW402WH.jpg",
+  "zoho_code": "A6WH",
+  "zoho_name": "A6WH DOUBLE blank plate WHITE KS60-047"
+ },
+ {
+  "id": "AW402GD",
+  "name_en": "Double blank plate",
+  "name_ar": "غطاء مصمت مزدوج",
+  "desc_en": "A plain double plate without openings.",
+  "finish": "Gold",
+  "spec": {
+   "finish": "Gold"
+  },
+  "photo": "photos/AW402GD.jpg",
+  "zoho_code": "A6GD",
+  "zoho_name": "A6GD DOUBLE blank plate GOLDEN KS60-047"
+ },
+ {
+  "id": "AW402BK",
+  "name_en": "Double blank plate",
+  "name_ar": "غطاء مصمت مزدوج",
+  "desc_en": "A plain double plate without openings.",
+  "finish": "Black",
+  "spec": {
+   "finish": "Black"
+  },
+  "photo": "photos/AW402BK.jpg",
+  "zoho_code": "A6BK",
+  "zoho_name": "A6BK DOUBLE blank plate BLACK KS60-047"
+ },
+ {
+  "id": "AW501",
+  "name_en": "Mounting frame, single",
+  "name_ar": "إطار تثبيت مفرد",
+  "desc_en": "Fixed to the wall box through the two side slots. It carries the mechanism in its square opening, and the face is fitted over it.",
+  "finish": "",
+  "spec": {},
+  "photo": "photos/AW501.jpg",
+  "zoho_code": null,
+  "zoho_name": null
+ },
+ {
+  "id": "AW502",
+  "name_en": "Mounting frame, double",
+  "name_ar": "إطار تثبيت مزدوج",
+  "desc_en": "The wide frame for the double socket and the double blank plate, fixed the same way. Supplied with a protective cover over the opening.",
+  "finish": "",
+  "spec": {},
+  "photo": "photos/AW502.jpg",
+  "zoho_code": null,
+  "zoho_name": null
+ }
+]
