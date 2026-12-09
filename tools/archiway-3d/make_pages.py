@@ -11,7 +11,7 @@ for pid in ids:
     p = prods[pid]; glb = os.path.join(HERE, 'out', pid + '.glb')
     if not os.path.exists(glb): print('no glb', pid); continue
     rig = json.load(open(os.path.join(HERE, 'out', pid + '.rig.json'), encoding='utf-8'))
-    rig.update({'light': False, 'clips': [], 'plate': True})
+    rig.update({'light': False, 'clips': [], 'stand': True, 'face': True})
     code = p.get('zoho_code') or pid
     name_en = re.sub(r'^\S+\s+', '', p.get('zoho_name') or '') or p['name_en']
     name_ar = p['name_ar']
@@ -22,6 +22,7 @@ for pid in ids:
     s = re.sub(r'aria-label="3D model: [^"]*"', f'aria-label="3D model: {e(name_en)}, {e(code)}. Drag to rotate."', s, count=1)
     s = re.sub(r'(<aside id="info"[^>]*>)<p data-en="[^"]*" data-ar="[^"]*">[^<]*</p>', lambda m: m.group(1) + f'<p data-en="{e(p.get("desc_en") or name_en)}" data-ar="{e(name_ar)}">{e(p.get("desc_en") or name_en)}</p>', s, count=1)
     s = re.sub(r'window\.__ARCHIC_RIG=\{.*?\};</script>', 'window.__ARCHIC_RIG=' + json.dumps(rig, ensure_ascii=False).replace('</', '<\\/') + ';</script>', s, count=1, flags=re.S)
+    s = s.replace('../viewer.js?v=fd015190', '../viewer-way.js?v=071cd6b3')
     d = os.path.join(dst, pid); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(s); shutil.copy(glb, os.path.join(d, 'model.glb'))
 print('pages', len(os.listdir(dst)))
