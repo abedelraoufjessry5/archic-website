@@ -1,0 +1,2151 @@
+[
+ {
+  "id": "SIMON-Si001B4",
+  "code": "Si001B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si001B4 FL30 LED floodlight 10W4000K PF0.9 CRI80 Beam angle=90° IP65",
+   "ar": "Si001B4 FL30 LED floodlight 10W4000K PF0.9 CRI80 Beam angle=90° IP65"
+  },
+  "sp": {
+   "power": "10W",
+   "cct": "4000K",
+   "beam": "90°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si002B4",
+  "code": "Si002B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si002B4 FL30 LED floodlight 30W4000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si002B4 FL30 LED floodlight 30W4000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "30W",
+   "cct": "4000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si003B4",
+  "code": "Si003B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si003B4 FL30 LED floodlight 50W4000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si003B4 FL30 LED floodlight 50W4000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "50W",
+   "cct": "4000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si004B3",
+  "code": "Si004B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si004B3 FL30 LED floodlight 100W3000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si004B3 FL30 LED floodlight 100W3000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "100W",
+   "cct": "3000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si005B3",
+  "code": "Si005B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si005B3 FL30 LED floodlight 150W3000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si005B3 FL30 LED floodlight 150W3000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "150W",
+   "cct": "3000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si005B4",
+  "code": "Si005B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si005B4 FL30 LED floodlight 150W4000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si005B4 FL30 LED floodlight 150W4000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "150W",
+   "cct": "4000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si005B6",
+  "code": "Si005B6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si005B6 FL30 LED floodlight 150W6500K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si005B6 FL30 LED floodlight 150W6500K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "150W",
+   "cct": "6500K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si006B3",
+  "code": "Si006B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si006B3 FL30 LED floodlight 200W3000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si006B3 FL30 LED floodlight 200W3000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "200W",
+   "cct": "3000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si006B4",
+  "code": "Si006B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si006B4 FL30 LED floodlight 200W4000K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si006B4 FL30 LED floodlight 200W4000K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "200W",
+   "cct": "4000K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si006B6",
+  "code": "Si006B6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si006B6 FL30 LED floodlight 200W6500K PF0.9 CRI80 Beam angle=100° IP65",
+   "ar": "Si006B6 FL30 LED floodlight 200W6500K PF0.9 CRI80 Beam angle=100° IP65"
+  },
+  "sp": {
+   "power": "200W",
+   "cct": "6500K",
+   "beam": "100°",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si016W3",
+  "code": "Si016W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si016W3 Valor LED DL 8W R100 3000K cutΦ95~Φ105 sizeΦ115×33 CRI80 IP20",
+   "ar": "Si016W3 Valor LED DL 8W R100 3000K cutΦ95~Φ105 sizeΦ115×33 CRI80 IP20"
+  },
+  "sp": {
+   "power": "8W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si016W4",
+  "code": "Si016W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si016W4 Valor LED DL 8W R100 4000K cutΦ95~Φ105 sizeΦ115×33 CRI80 IP20",
+   "ar": "Si016W4 Valor LED DL 8W R100 4000K cutΦ95~Φ105 sizeΦ115×33 CRI80 IP20"
+  },
+  "sp": {
+   "power": "8W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si016W6",
+  "code": "Si016W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si016W6 Valor LED DL 8W R100 6500K cutΦ95~Φ105 sizeΦ115×33 CRI80 IP20",
+   "ar": "Si016W6 Valor LED DL 8W R100 6500K cutΦ95~Φ105 sizeΦ115×33 CRI80 IP20"
+  },
+  "sp": {
+   "power": "8W",
+   "cct": "6500K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si018W3",
+  "code": "Si018W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si018W3 Valor LED DL 12W R125 3000K cutΦ120~Φ119 sizeΦ140×38 CRI80 IP20",
+   "ar": "Si018W3 Valor LED DL 12W R125 3000K cutΦ120~Φ119 sizeΦ140×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "12W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si018W4",
+  "code": "Si018W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si018W4 Valor LED DL 12W R125 4000K cutΦ120~Φ119 size��140×38 CRI80 IP20",
+   "ar": "Si018W4 Valor LED DL 12W R125 4000K cutΦ120~Φ119 size��140×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "12W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si018W6",
+  "code": "Si018W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si018W6 Valor LED DL 12W R125 6500K cutΦ120~Φ119 sizeΦ140×38 CRI80 IP20",
+   "ar": "Si018W6 Valor LED DL 12W R125 6500K cutΦ120~Φ119 sizeΦ140×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "12W",
+   "cct": "6500K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si019W4",
+  "code": "Si019W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si019W4 Valor LED DL 12W R150 4000K cutΦ145~Φ155 sizeΦ165×38 CRI80 IP20",
+   "ar": "Si019W4 Valor LED DL 12W R150 4000K cutΦ145~Φ155 sizeΦ165×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "12W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si022W3",
+  "code": "Si022W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si022W3 Valor LED DL 24W R200 3000K cutΦ195~Φ205 sizeΦ215×38 CRI80 IP20",
+   "ar": "Si022W3 Valor LED DL 24W R200 3000K cutΦ195~Φ205 sizeΦ215×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "24W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si022W4",
+  "code": "Si022W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si022W4 Valor LED DL 24W R200 4000K cutΦ195~Φ205 sizeΦ215×38 CRI80 IP20",
+   "ar": "Si022W4 Valor LED DL 24W R200 4000K cutΦ195~Φ205 sizeΦ215×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "24W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si022W6",
+  "code": "Si022W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si022W6 Valor LED DL 24W R200 6500K cutΦ195~Φ205 sizeΦ215×38 CRI80 IP20",
+   "ar": "Si022W6 Valor LED DL 24W R200 6500K cutΦ195~Φ205 sizeΦ215×38 CRI80 IP20"
+  },
+  "sp": {
+   "power": "24W",
+   "cct": "6500K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si032W3",
+  "code": "Si032W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si032W3 ROHS CP20 LED Spotlight 5W3000KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I",
+   "ar": "Si032W3 ROHS CP20 LED Spotlight 5W3000KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I"
+  },
+  "sp": {
+   "power": "5W",
+   "beam": "25°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si032W4",
+  "code": "Si032W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si032W4 ROHS CP20 LED Spotlight 5W4000KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I",
+   "ar": "Si032W4 ROHS CP20 LED Spotlight 5W4000KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I"
+  },
+  "sp": {
+   "power": "5W",
+   "beam": "25°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si032W6",
+  "code": "Si032W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si032W6 ROHS CP20 LED Spotlight 5W6500KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I",
+   "ar": "Si032W6 ROHS CP20 LED Spotlight 5W6500KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I"
+  },
+  "sp": {
+   "power": "5W",
+   "beam": "25°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si033W3",
+  "code": "Si033W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si033W3 ROHS CP20 LED Spotlight 7W3000KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I",
+   "ar": "Si033W3 ROHS CP20 LED Spotlight 7W3000KRa90 cutΦ68-75 sizeΦ90×35 Anti-glare UGR16 Beam angle 25° I"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "25°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si034W3",
+  "code": "Si034W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si034W3 ROHS CP20 LED Spotlight 12W3000KRa90 cutΦ100-105 sizeΦ117×525 Anti-glare UGR16 Beam angle 2",
+   "ar": "Si034W3 ROHS CP20 LED Spotlight 12W3000KRa90 cutΦ100-105 sizeΦ117×525 Anti-glare UGR16 Beam angle 2"
+  },
+  "sp": {
+   "power": "12W"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si034W4",
+  "code": "Si034W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si034W4 SASO CP20 LED Spotlight 12W4000KRa80 cutΦ100-105 sizeΦ117×525 Anti-glare UGR16 Beam angle 2",
+   "ar": "Si034W4 SASO CP20 LED Spotlight 12W4000KRa80 cutΦ100-105 sizeΦ117×525 Anti-glare UGR16 Beam angle 2"
+  },
+  "sp": {
+   "power": "12W"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si035B3-36",
+  "code": "Si035B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si035B3 Duro LED-KC1 Module 5W3000K36° Anti glare CRI90 IP20",
+   "ar": "Si035B3 Duro LED-KC1 Module 5W3000K36° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "5W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si035B3-60",
+  "code": "Si035B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si035B3 Duro LED-KC1 Module 5W3000K60° Anti glare CRI90 IP20",
+   "ar": "Si035B3 Duro LED-KC1 Module 5W3000K60° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "5W",
+   "beam": "60°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si035B4",
+  "code": "Si035B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si035B4 Duro LED-KC1 Module 5W4000K60° Anti glare CRI90 IP20",
+   "ar": "Si035B4 Duro LED-KC1 Module 5W4000K60° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "5W",
+   "beam": "60°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si036B3-36",
+  "code": "Si036B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si036B3 Duro LED-KC1 Module 7W3000K36° Anti glare CRI90 IP20",
+   "ar": "Si036B3 Duro LED-KC1 Module 7W3000K36° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si036B3-60",
+  "code": "Si036B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si036B3 Duro LED-KC1 Module 7W3000K60° Anti glare CRI90 IP20",
+   "ar": "Si036B3 Duro LED-KC1 Module 7W3000K60° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "60°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si036B4-36",
+  "code": "Si036B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si036B4 Duro LED-KC1 Module 7W4000K36° Anti glare CRI90 IP20",
+   "ar": "Si036B4 Duro LED-KC1 Module 7W4000K36° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si036B4-60",
+  "code": "Si036B4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si036B4 Duro LED-KC1 Module 7W4000K60° Anti glare CRI90 IP20",
+   "ar": "Si036B4 Duro LED-KC1 Module 7W4000K60° Anti glare CRI90 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "60°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si046B",
+  "code": "Si046B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si046B Duro LED frame KC1 Size Φ85*23 Cut Size Φ75 Black 10° anti-glare frame",
+   "ar": "Si046B Duro LED frame KC1 Size Φ85*23 Cut Size Φ75 Black 10° anti-glare frame"
+  },
+  "sp": {
+   "beam": "10°"
+  },
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si046W",
+  "code": "Si046W",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si046W Duro KC1 10° anti-glare frame cutΦ75 sizeΦ85*23 Color: White",
+   "ar": "Si046W Duro KC1 10° anti-glare frame cutΦ75 sizeΦ85*23 Color: White"
+  },
+  "sp": {
+   "beam": "10°"
+  },
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si047B",
+  "code": "Si047B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si047B Duro LED frame KC1 Size Φ85*30 Cut Size Φ75 Black 30° anti-glare frame",
+   "ar": "Si047B Duro LED frame KC1 Size Φ85*30 Cut Size Φ75 Black 30° anti-glare frame"
+  },
+  "sp": {
+   "beam": "30°"
+  },
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si056W",
+  "code": "Si056W",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si056W Duro KC1 round embedded frame cutΦ90 sizeΦ80*35 White",
+   "ar": "Si056W Duro KC1 round embedded frame cutΦ90 sizeΦ80*35 White"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si057W",
+  "code": "Si057W",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si057W Duro KC1 square embedded frame cut90*90 size86*86*35 White",
+   "ar": "Si057W Duro KC1 square embedded frame cut90*90 size86*86*35 White"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si058W",
+  "code": "Si058W",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si058W Duro KC1 single flat grid frame cutΦ85 size97.5*97.5*30 White",
+   "ar": "Si058W Duro KC1 single flat grid frame cutΦ85 size97.5*97.5*30 White"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si060W",
+  "code": "Si060W",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si060W Duro KC1 triple flat grid frame cut85*300 size97.5*312.5*30 White",
+   "ar": "Si060W Duro KC1 triple flat grid frame cut85*300 size97.5*312.5*30 White"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si064W",
+  "code": "Si064W",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si064W Duro KC1 anti-glare plastic frame cutΦ75 sizeΦ90*30 White",
+   "ar": "Si064W Duro KC1 anti-glare plastic frame cutΦ75 sizeΦ90*30 White"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si069RG",
+  "code": "Si069RG",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si069RG Duro LED frame KC1 Size Φ85*30 Cut Size Φ75 Rose Gold anti-glare metal frame",
+   "ar": "Si069RG Duro LED frame KC1 Size Φ85*30 Cut Size Φ75 Rose Gold anti-glare metal frame"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si075W3",
+  "code": "Si075W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si075W3 CD20 LED Downlight 5W3000K cutΦ68-75 sizeΦ90×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si075W3 CD20 LED Downlight 5W3000K cutΦ68-75 sizeΦ90×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "5W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si075W4",
+  "code": "Si075W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si075W4 CD20 LED Downlight 5W4000K cutΦ68-75 sizeΦ90×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si075W4 CD20 LED Downlight 5W4000K cutΦ68-75 sizeΦ90×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "5W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si076W3",
+  "code": "Si076W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si076W3 CD20 LED Downlight 7W3000K cutΦ85-100 sizeΦ110×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si076W3 CD20 LED Downlight 7W3000K cutΦ85-100 sizeΦ110×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si076W4",
+  "code": "Si076W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si076W4 CD20 LED Downlight 7W4000K cutΦ85-100 sizeΦ110×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si076W4 CD20 LED Downlight 7W4000K cutΦ85-100 sizeΦ110×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si076W6",
+  "code": "Si076W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si076W6 CD20 LED Downlight 7W6500K cutΦ85-100 sizeΦ110×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si076W6 CD20 LED Downlight 7W6500K cutΦ85-100 sizeΦ110×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "6500K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si077W4",
+  "code": "Si077W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si077W4 CD20 LED Downlight 14W4000K cutΦ140-155 sizeΦ166×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si077W4 CD20 LED Downlight 14W4000K cutΦ140-155 sizeΦ166×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "14W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si077W6",
+  "code": "Si077W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si077W6 CD20 LED Downlight 14W6500K cutΦ140-155 sizeΦ166×35 CRI80 Beam angle=100 IP20",
+   "ar": "Si077W6 CD20 LED Downlight 14W6500K cutΦ140-155 sizeΦ166×35 CRI80 Beam angle=100 IP20"
+  },
+  "sp": {
+   "power": "14W",
+   "cct": "6500K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si079",
+  "code": "Si079",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si079 SMB65C-63 MCB 6kA 1P C10",
+   "ar": "Si079 SMB65C-63 MCB 6kA 1P C10"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si080",
+  "code": "Si080",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si080 SMB65C-63 MCB 6kA 1P C16",
+   "ar": "Si080 SMB65C-63 MCB 6kA 1P C16"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si081",
+  "code": "Si081",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si081 SMB65C-63 MCB 6kA 1P C20",
+   "ar": "Si081 SMB65C-63 MCB 6kA 1P C20"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si082",
+  "code": "Si082",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si082 SMB65C-63 MCB 6kA 1P C25",
+   "ar": "Si082 SMB65C-63 MCB 6kA 1P C25"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si083",
+  "code": "Si083",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si083 SMB65C-63 MCB 6kA 1P C32",
+   "ar": "Si083 SMB65C-63 MCB 6kA 1P C32"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si087",
+  "code": "Si087",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si087 SMB65C-63 MCB 6kA 2P C16",
+   "ar": "Si087 SMB65C-63 MCB 6kA 2P C16"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si091",
+  "code": "Si091",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si091 SMB65C-63 MCB 6kA 2P C40",
+   "ar": "Si091 SMB65C-63 MCB 6kA 2P C40"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si093",
+  "code": "Si093",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si093 SMB65C-63 MCB 6kA 2P C63",
+   "ar": "Si093 SMB65C-63 MCB 6kA 2P C63"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si103",
+  "code": "Si103",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si103 SMB65C-63 MCB 6kA 3P C63",
+   "ar": "Si103 SMB65C-63 MCB 6kA 3P C63"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si105",
+  "code": "Si105",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si105 SMB65C-100 MCB 6kA 3P C100",
+   "ar": "Si105 SMB65C-100 MCB 6kA 3P C100"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si145W3",
+  "code": "Si145W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si145W3 CS20A 24V LED Strip 12W/M-10M 120L 8mm 3000K IP20 1080lm CRI90 Beam angle110 N6824-0238",
+   "ar": "Si145W3 CS20A 24V LED Strip 12W/M-10M 120L 8mm 3000K IP20 1080lm CRI90 Beam angle110 N6824-0238"
+  },
+  "sp": {
+   "power": "12W/M",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si145W4",
+  "code": "Si145W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si145W4 CS20A 24V LED Strip 12W/M-10M 120L 8mm 4000K IP20 1155lm CRI90 Beam angle110 N6824-0240",
+   "ar": "Si145W4 CS20A 24V LED Strip 12W/M-10M 120L 8mm 4000K IP20 1155lm CRI90 Beam angle110 N6824-0240"
+  },
+  "sp": {
+   "power": "12W/M",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si146W3",
+  "code": "Si146W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si146W3 Valor LED CH22 B HV-Strip 11W/M 2835-120 3000K",
+   "ar": "Si146W3 Valor LED CH22 B HV-Strip 11W/M 2835-120 3000K"
+  },
+  "sp": {
+   "power": "11W/M",
+   "cct": "3000K"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si146W4",
+  "code": "Si146W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si146W4 Valor LED CH22 B HV-Strip 11W/M 2835-120 4000K",
+   "ar": "Si146W4 Valor LED CH22 B HV-Strip 11W/M 2835-120 4000K"
+  },
+  "sp": {
+   "power": "11W/M",
+   "cct": "4000K"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si147",
+  "code": "Si147",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si147 Valor LED CH22 B HV-Strip accessory package(without plug)",
+   "ar": "Si147 Valor LED CH22 B HV-Strip accessory package(without plug)"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si150W4",
+  "code": "Si150W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si150W4 PL22E LED Panel 36W 4000K 595×595 recessed 120lm/w CRI80 PF0.9 IP20",
+   "ar": "Si150W4 PL22E LED Panel 36W 4000K 595×595 recessed 120lm/w CRI80 PF0.9 IP20"
+  },
+  "sp": {
+   "power": "36W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si164W3",
+  "code": "Si164W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si164W3 LED G4 HV 2W 3000K ø12×37 120lm/w CRI80 IP20",
+   "ar": "Si164W3 LED G4 HV 2W 3000K ø12×37 120lm/w CRI80 IP20"
+  },
+  "sp": {
+   "power": "2W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si167W3",
+  "code": "Si167W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si167W3 LED G9 HV 3W 3000K ø18×58 115lm/w CRI80 IP20",
+   "ar": "Si167W3 LED G9 HV 3W 3000K ø18×58 115lm/w CRI80 IP20"
+  },
+  "sp": {
+   "power": "3W",
+   "cct": "3000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si170SL",
+  "code": "Si170SL",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si170SL Floor Socket with Dual Date Modules(Stainless steel) Silver",
+   "ar": "Si170SL Floor Socket with Dual Date Modules(Stainless steel) Silver"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si177",
+  "code": "Si177",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Wiring devices & protection",
+  "n": {
+   "en": "Si177 Flush Mounting Box (Depth 60mm)",
+   "ar": "Si177 Flush Mounting Box (Depth 60mm)"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/wiring.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si180W4",
+  "code": "Si180W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si180W4 CP36 LED Spotlight 5W R55 4000K 36°Ra90",
+   "ar": "Si180W4 CP36 LED Spotlight 5W R55 4000K 36°Ra90"
+  },
+  "sp": {
+   "power": "5W",
+   "cct": "4000K",
+   "beam": "36°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si181W4",
+  "code": "Si181W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si181W4 CP36 LED Spotlight 7W R55 4000K 36° Ra90",
+   "ar": "Si181W4 CP36 LED Spotlight 7W R55 4000K 36° Ra90"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "4000K",
+   "beam": "36°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si182W4",
+  "code": "Si182W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si182W4 CP36 LED Spotlight 9W R75 4000K 36° Ra90",
+   "ar": "Si182W4 CP36 LED Spotlight 9W R75 4000K 36° Ra90"
+  },
+  "sp": {
+   "power": "9W",
+   "cct": "4000K",
+   "beam": "36°"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si183W4",
+  "code": "Si183W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si183W4 CS20 24V 2835-120 12W 4000K IP65 10M Ra90",
+   "ar": "Si183W4 CS20 24V 2835-120 12W 4000K IP65 10M Ra90"
+  },
+  "sp": {
+   "power": "12W",
+   "cct": "4000K",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si185",
+  "code": "Si185",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si185 GL B2B LED Garden Post light 30W H3.5m Whistle",
+   "ar": "Si185 GL B2B LED Garden Post light 30W H3.5m Whistle"
+  },
+  "sp": {
+   "power": "30W"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si186W3",
+  "code": "Si186W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si186W3 LED 4W 3000K T5 batten(2 pin) size325×20×31mm 400lm CRI80 Beam angle120° IP20 White N05E0-",
+   "ar": "Si186W3 LED 4W 3000K T5 batten(2 pin) size325×20×31mm 400lm CRI80 Beam angle120° IP20 White N05E0-"
+  },
+  "sp": {
+   "power": "4W",
+   "cct": "3000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si186W4",
+  "code": "Si186W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si186W4 LED 4W 4000K T5 batten(2 pin) size325×20×31mm 400lm CRI80 Beam angle120° IP20 White N05E0-",
+   "ar": "Si186W4 LED 4W 4000K T5 batten(2 pin) size325×20×31mm 400lm CRI80 Beam angle120° IP20 White N05E0-"
+  },
+  "sp": {
+   "power": "4W",
+   "cct": "4000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si186W6",
+  "code": "Si186W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si186W6 LED 4W 6500K T5 batten(2 pin) size325×20×31mm 400lm CRI80 Beam angle120° IP20 White N05E0-",
+   "ar": "Si186W6 LED 4W 6500K T5 batten(2 pin) size325×20×31mm 400lm CRI80 Beam angle120° IP20 White N05E0-"
+  },
+  "sp": {
+   "power": "4W",
+   "cct": "6500K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si187W3",
+  "code": "Si187W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si187W3 LED 7W 3000K T5 batten(2 pin) size585×20×31mm 700lm CRI80 Beam angle120° IP20 White N05E0",
+   "ar": "Si187W3 LED 7W 3000K T5 batten(2 pin) size585×20×31mm 700lm CRI80 Beam angle120° IP20 White N05E0"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "3000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si187W4",
+  "code": "Si187W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si187W4 LED 7W 4000K T5 batten(2 pin) size585×20×31mm 700lm CRI80 Beam angle120° IP20 White N05E0",
+   "ar": "Si187W4 LED 7W 4000K T5 batten(2 pin) size585×20×31mm 700lm CRI80 Beam angle120° IP20 White N05E0"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "4000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si187W6",
+  "code": "Si187W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si187W6 LED 7W 6500K T5 batten(2 pin) size585×20×31mm 700lm CRI80 Beam angle120° IP20 White N05E0",
+   "ar": "Si187W6 LED 7W 6500K T5 batten(2 pin) size585×20×31mm 700lm CRI80 Beam angle120° IP20 White N05E0"
+  },
+  "sp": {
+   "power": "7W",
+   "cct": "6500K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si188W3",
+  "code": "Si188W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si188W3 LED 10W 3000K T5 batten(2 pin) size885×20×31mm 1000lm CRI80 Beam angle120° IP20 White N05",
+   "ar": "Si188W3 LED 10W 3000K T5 batten(2 pin) size885×20×31mm 1000lm CRI80 Beam angle120° IP20 White N05"
+  },
+  "sp": {
+   "power": "10W",
+   "cct": "3000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si188W4",
+  "code": "Si188W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si188W4 LED 10W 4000K T5 batten(2 pin) size885×20×31mm 1000lm CRI80 Beam angle120° IP20 White N05",
+   "ar": "Si188W4 LED 10W 4000K T5 batten(2 pin) size885×20×31mm 1000lm CRI80 Beam angle120° IP20 White N05"
+  },
+  "sp": {
+   "power": "10W",
+   "cct": "4000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si189W3",
+  "code": "Si189W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si189W3 LED 14W 3000K T5 batten(2 pin) size1185×20×31mm 1400lm CRI80 Beam angle120° IP20 White N0",
+   "ar": "Si189W3 LED 14W 3000K T5 batten(2 pin) size1185×20×31mm 1400lm CRI80 Beam angle120° IP20 White N0"
+  },
+  "sp": {
+   "power": "14W",
+   "cct": "3000K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si189W6",
+  "code": "Si189W6",
+  "f": "SIX",
+  "b": "archi",
+  "s": "linear",
+  "g": "LED strips, T5 & panels",
+  "n": {
+   "en": "Si189W6 LED 14W 6500K T5 batten(2 pin) size1185×20×31mm 1400lm CRI80 Beam angle120° IP20 White N0",
+   "ar": "Si189W6 LED 14W 6500K T5 batten(2 pin) size1185×20×31mm 1400lm CRI80 Beam angle120° IP20 White N0"
+  },
+  "sp": {
+   "power": "14W",
+   "cct": "6500K",
+   "beam": "120°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/strip.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si190W3",
+  "code": "Si190W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si190W3 Valor LED A60 9W 3000K E27 sizeΦ60*109mm 800lm CRI80 Beam angle180° IP20 White N62E0-1106",
+   "ar": "Si190W3 Valor LED A60 9W 3000K E27 sizeΦ60*109mm 800lm CRI80 Beam angle180° IP20 White N62E0-1106"
+  },
+  "sp": {
+   "power": "9W",
+   "cct": "3000K",
+   "beam": "180°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si199",
+  "code": "Si199",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si199 GL B2B LED Garden Post light 50W H3.5m DL",
+   "ar": "Si199 GL B2B LED Garden Post light 50W H3.5m DL"
+  },
+  "sp": {
+   "power": "50W"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si200",
+  "code": "Si200",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si200 GL B2B LED Garden Post light 40W H3.5m Triangle",
+   "ar": "Si200 GL B2B LED Garden Post light 40W H3.5m Triangle"
+  },
+  "sp": {
+   "power": "40W"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si216B",
+  "code": "Si216B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si216B HB32 LED highbay 100W/150W/200W 4000K/5000K/6500K 160lm/w pf0.9 CRI80 Beam angle 60/90/110 I",
+   "ar": "Si216B HB32 LED highbay 100W/150W/200W 4000K/5000K/6500K 160lm/w pf0.9 CRI80 Beam angle 60/90/110 I"
+  },
+  "sp": {
+   "power": "100W/150W/200W",
+   "cct": "4000K/5000K/6500K"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si223B3",
+  "code": "Si223B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si223B3 SFL39 LED Solar Floodlight 50W 3000K 900lm CRI70 Beam angle90 IP65 Black L05E0-0125",
+   "ar": "Si223B3 SFL39 LED Solar Floodlight 50W 3000K 900lm CRI70 Beam angle90 IP65 Black L05E0-0125"
+  },
+  "sp": {
+   "power": "50W",
+   "cct": "3000K",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si232B",
+  "code": "Si232B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si232B FL52 LED floodlight 50W/75W/100W 3000K/4000K/5000K 14000lm pf0.9 CRI80 Beam angle110 IP66 Bl",
+   "ar": "Si232B FL52 LED floodlight 50W/75W/100W 3000K/4000K/5000K 14000lm pf0.9 CRI80 Beam angle110 IP66 Bl"
+  },
+  "sp": {
+   "power": "50W/75W/100W",
+   "cct": "3000K/4000K/5000K",
+   "ip": "IP66"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si234B",
+  "code": "Si234B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si234B FL52 LED floodlight 100W/150W/200W 3000K/4000K/5000K 28000lm pf0.9 CRI80 Beam angle110 IP66",
+   "ar": "Si234B FL52 LED floodlight 100W/150W/200W 3000K/4000K/5000K 28000lm pf0.9 CRI80 Beam angle110 IP66"
+  },
+  "sp": {
+   "power": "100W/150W/200W",
+   "cct": "3000K/4000K/5000K",
+   "ip": "IP66"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si236B",
+  "code": "Si236B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si236B FL52 LED floodlight 150W/230W/300W 3000K/4000K/5000K 42000lm pf0.9 CRI80 Beam angle110 IP66",
+   "ar": "Si236B FL52 LED floodlight 150W/230W/300W 3000K/4000K/5000K 42000lm pf0.9 CRI80 Beam angle110 IP66"
+  },
+  "sp": {
+   "power": "150W/230W/300W",
+   "cct": "3000K/4000K/5000K",
+   "ip": "IP66"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si289B",
+  "code": "Si289B",
+  "f": "SIX",
+  "b": "archi",
+  "s": "outdoor",
+  "g": "Floodlights & outdoor",
+  "n": {
+   "en": "Si289B HB32C LED Highbay 100W/150W/200W 4000K/5000K/6500K 150 lm/w CRI80 pf0.9 Beam angle=90 IP65 L",
+   "ar": "Si289B HB32C LED Highbay 100W/150W/200W 4000K/5000K/6500K 150 lm/w CRI80 pf0.9 Beam angle=90 IP65 L"
+  },
+  "sp": {
+   "power": "100W/150W/200W",
+   "cct": "4000K/5000K/6500K",
+   "ip": "IP65"
+  },
+  "src": "/3d/real/simon/flood.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si301",
+  "code": "Si301",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Lamps, frames & holders",
+  "n": {
+   "en": "Si301 GU10 Holder N66E0-1578",
+   "ar": "Si301 GU10 Holder N66E0-1578"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/lamps.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si313B3",
+  "code": "Si313B3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Track lights",
+  "n": {
+   "en": "Si313B3 RS20 LED tracklight(2 wires)30W 3000K 24°BK 80lm/W 2400Lm pf≥0.9 CRI≥90 IP20 N64E0-0070",
+   "ar": "Si313B3 RS20 LED tracklight(2 wires)30W 3000K 24°BK 80lm/W 2400Lm pf≥0.9 CRI≥90 IP20 N64E0-0070"
+  },
+  "sp": {
+   "power": "30W",
+   "cct": "3000K",
+   "beam": "24°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/track.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si323W4",
+  "code": "Si323W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si323W4 CD30S LED Downlight 20W4000K R125 cut size 125mm 95lm/w 1900lm CRI90 beam angle 55 IP20 Whi",
+   "ar": "Si323W4 CD30S LED Downlight 20W4000K R125 cut size 125mm 95lm/w 1900lm CRI90 beam angle 55 IP20 Whi"
+  },
+  "sp": {
+   "power": "20W",
+   "cct": "4000K",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si336W3",
+  "code": "Si336W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si336W3 CP35 LED Spotlight 7W3000K36°R75 cut size 75 size 84*70 65lm/w 435lm CRI95 IP20 N0424-4300",
+   "ar": "Si336W3 CP35 LED Spotlight 7W3000K36°R75 cut size 75 size 84*70 65lm/w 435lm CRI95 IP20 N0424-4300"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si336W4",
+  "code": "Si336W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si336W4 CP35 LED Spotlight 7W4000K36°R75 cut size 75 size 84*70 70lm/w 480lm CRI95 IP20 N0424-4302",
+   "ar": "Si336W4 CP35 LED Spotlight 7W4000K36°R75 cut size 75 size 84*70 70lm/w 480lm CRI95 IP20 N0424-4302"
+  },
+  "sp": {
+   "power": "7W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si338W3",
+  "code": "Si338W3",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si338W3 CP35 LED Spotlight 12W3000K36°R75 cut size 75 size 84*70 65lm/w 745lm CRI95 IP20 N0424-4312",
+   "ar": "Si338W3 CP35 LED Spotlight 12W3000K36°R75 cut size 75 size 84*70 65lm/w 745lm CRI95 IP20 N0424-4312"
+  },
+  "sp": {
+   "power": "12W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Si338W4",
+  "code": "Si338W4",
+  "f": "SIX",
+  "b": "archi",
+  "s": "spot",
+  "g": "Downlights & spots",
+  "n": {
+   "en": "Si338W4 CP35 LED Spotlight 12W4000K36°R75 cut size 75 size 84*70 70lm/w 820lm CRI95 IP20 N0424-4314",
+   "ar": "Si338W4 CP35 LED Spotlight 12W4000K36°R75 cut size 75 size 84*70 70lm/w 820lm CRI95 IP20 N0424-4314"
+  },
+  "sp": {
+   "power": "12W",
+   "beam": "36°",
+   "ip": "IP20"
+  },
+  "src": "/3d/real/simon/down.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis10",
+  "code": "Sis10",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis10 I7 3 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E840TY",
+   "ar": "Sis10 I7 3 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E840TY"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis11",
+  "code": "Sis11",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis11 I7 4 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E841TY",
+   "ar": "Sis11 I7 4 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E841TY"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis112",
+  "code": "Sis112",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis112 Smart Flammable Gas Detector(Zigbee) 110-240V 50Hz S2200-0901",
+   "ar": "Sis112 Smart Flammable Gas Detector(Zigbee) 110-240V 50Hz S2200-0901"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis113",
+  "code": "Sis113",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis113 Smart Smoke Alarm Detector(Zigbee) CR123A /CR17335 S2200-0902",
+   "ar": "Sis113 Smart Smoke Alarm Detector(Zigbee) CR123A /CR17335 S2200-0902"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis115",
+  "code": "Sis115",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis115 Smart PIR Motion Sensor(Zigbee) CR2450 S00E0-S010",
+   "ar": "Sis115 Smart PIR Motion Sensor(Zigbee) CR2450 S00E0-S010"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis116",
+  "code": "Sis116",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis116 Smart Temperature and Humidity Sensor(Zigbee) CR2032 S00E0-S011",
+   "ar": "Sis116 Smart Temperature and Humidity Sensor(Zigbee) CR2032 S00E0-S011"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis117",
+  "code": "Sis117",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis117 Smart Door and Window Sensor(Zigbee) CR2032 S00E0-S012",
+   "ar": "Sis117 Smart Door and Window Sensor(Zigbee) CR2032 S00E0-S012"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis121",
+  "code": "Sis121",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis121 Smart RF Infrared Remote Controller(Wi-Fi) USB 5V/1A S00E0-S017",
+   "ar": "Sis121 Smart RF Infrared Remote Controller(Wi-Fi) USB 5V/1A S00E0-S017"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis13",
+  "code": "Sis13",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis13 I7 1 Gang Smart Easy Switch Module 250V ~50/60Hz ＞3W, 200W/Gang 70E850TY",
+   "ar": "Sis13 I7 1 Gang Smart Easy Switch Module 250V ~50/60Hz ＞3W, 200W/Gang 70E850TY"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis134",
+  "code": "Sis134",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis134 LK33 Simon smart lock WiFi Battery AA * 4 S00E0-LK33",
+   "ar": "Sis134 LK33 Simon smart lock WiFi Battery AA * 4 S00E0-LK33"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis14",
+  "code": "Sis14",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis14 I7 2 Gang Smart Easy Switch Module 250V ~50/60Hz ＞3W, 200W/Gang 70E851TY",
+   "ar": "Sis14 I7 2 Gang Smart Easy Switch Module 250V ~50/60Hz ＞3W, 200W/Gang 70E851TY"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis149",
+  "code": "Sis149",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis149 Smart curtain motor(ZigBee) ZigBee S00E0-S025",
+   "ar": "Sis149 Smart curtain motor(ZigBee) ZigBee S00E0-S025"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis151",
+  "code": "Sis151",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis151 Smart video doorphone(Wi-Fi) S00E0-S028",
+   "ar": "Sis151 Smart video doorphone(Wi-Fi) S00E0-S028"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis152",
+  "code": "Sis152",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis152 Simpad86 multi-control panel with gateway ( Alexa Speakers ) Wi-Fi,Bluetooth,Zigbee 100-240",
+   "ar": "Sis152 Simpad86 multi-control panel with gateway ( Alexa Speakers ) Wi-Fi,Bluetooth,Zigbee 100-240"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis153",
+  "code": "Sis153",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis153 Curtain Rail 1.2m - 2m",
+   "ar": "Sis153 Curtain Rail 1.2m - 2m"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis154",
+  "code": "Sis154",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis154 Curtain Rail 1.76m - 3m",
+   "ar": "Sis154 Curtain Rail 1.76m - 3m"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-SIS158",
+  "code": "SIS158",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "SIS158 Simon Zigbee RGB/W controller RGB≦ 216W / Connection mode: Zigbee connection / Voice control",
+   "ar": "SIS158 Simon Zigbee RGB/W controller RGB≦ 216W / Connection mode: Zigbee connection / Voice control"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis160",
+  "code": "Sis160",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis160 - I7 1 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang - Grey",
+   "ar": "Sis160 - I7 1 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang - Grey"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis163",
+  "code": "Sis163",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis163 - I7 4 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang - Grey",
+   "ar": "Sis163 - I7 4 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang - Grey"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis174",
+  "code": "Sis174",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis174 I7 3 Gang Smart Scene Switch Module 250V ~50/60Hz - 70E844TY (Grey)",
+   "ar": "Sis174 I7 3 Gang Smart Scene Switch Module 250V ~50/60Hz - 70E844TY (Grey)"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis25",
+  "code": "Sis25",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis25 I7 1 Gang Smart Dimming Switch(0-10V) 250V ~50/60Hz 70E856TY",
+   "ar": "Sis25 I7 1 Gang Smart Dimming Switch(0-10V) 250V ~50/60Hz 70E856TY"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ },
+ {
+  "id": "SIMON-Sis7",
+  "code": "Sis7",
+  "f": "SIX",
+  "b": "archi",
+  "s": "accessories",
+  "g": "Smart home",
+  "n": {
+   "en": "Sis7 I7 1 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E838TY",
+   "ar": "Sis7 I7 1 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E838TY"
+  },
+  "sp": {},
+  "src": "/3d/real/simon/smart.svg",
+  "req": true
+ }
+]

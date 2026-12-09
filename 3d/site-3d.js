@@ -6,6 +6,7 @@
   st.textContent = 'img[src^="/3d/_t/"]{object-fit:contain!important;background:#28284f}.bgimg img[src^="/3d/_t/"]{object-position:center;padding:4% 3% 4% 50%;box-sizing:border-box}' +
     /* real product photos: the whole piece, on a light studio backdrop */
     'img[src^="/3d/real/"]{object-fit:contain!important;background:#f3f2ef;padding:5%;box-sizing:border-box}.bgimg img[src^="/3d/real/"]{object-position:center;padding:4% 3% 4% 50%}' +
+    'img[src^="/3d/real/simon/"]{padding:0!important;background:#111116!important;object-fit:cover!important}' +
     '.pwell.rvw{background:#f3f2ef}.rv{position:relative;display:flex;flex-direction:column;width:100%;height:100%;min-height:420px;border-radius:inherit;overflow:hidden;background:#f3f2ef}' +
     '.rv-tabs{position:absolute;top:12px;inset-inline-start:12px;z-index:3;display:flex;gap:4px;background:rgba(255,255,255,.85);border-radius:999px;padding:4px;box-shadow:0 2px 10px rgba(31,30,81,.1)}' +
     '.rv-tabs button{border:0;background:none;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:600;color:#1f1e51;cursor:pointer}.rv-tabs button.on{background:#1f1e51;color:#fff}' +
@@ -285,7 +286,7 @@
   var MAGS = [["MG", "Magnetic track 20 / 35 mm", "مسار مغناطيسي 20 / 35 مم"], ["MGU", "Ultra belt system", "نظام ألترا (حزام)"], ["MS", "Slim magnetic", "مسار مغناطيسي نحيف"], ["LF", "Loft suspended track", "مسار لوفت معلّق"], ["MC", "Accessories & power", "إكسسوارات وتغذية"], ["SM", "Simon Classic system", "نظام Simon كلاسيك"], ["SMU", "Simon Ultra system", "نظام Simon ألترا"]];
   var MGRP = [["Tracks", "المسارات"], ["Connectors & corners", "الوصلات والزوايا"], ["Linear lights", "الإنارة الخطية"], ["Grille lights", "الإنارة الشبكية"], ["Spots", "السبوتات"], ["Pendants & suspended", "المعلّقات"], ["Power supplies & feeds", "التغذية والباور سبلاي"], ["Accessories", "الإكسسوارات"]];
   var magSel = null;
-  function magFams() { var D = window.ARCHIC_DATA; if (!D || !D.fams) return; MAGS.forEach(function (m) { if (!D.fams[m[0]]) D.fams[m[0]] = { b: "archi", s: "magnetic", n: { en: m[1], ar: m[2] } }; }); }
+  function magFams() { var D = window.ARCHIC_DATA; if (!D || !D.fams) return; if (!D.fams.SIX) D.fams.SIX = { b: "archi", s: "accessories", n: { en: "Simon", ar: "Simon" } }; MAGS.forEach(function (m) { if (!D.fams[m[0]]) D.fams[m[0]] = { b: "archi", s: "magnetic", n: { en: m[1], ar: m[2] } }; }); }
   function magPage() {
     if (!/^#\/archi\/magnetic/.test(location.hash)) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-magrange]")) return;
     var sec = main.querySelector(".magsec"); if (!sec) return;
@@ -316,7 +317,11 @@
   var SIS = { SM: ["Simon Classic", "Simon كلاسيك", "The classic Simon magnetic track: a 20 mm channel that takes linear diffusers, grille lights, folding modules, track spots and pendants, fed by 48 V power supplies, with a 2.4G dimmable driver and a smart knob.",
       "مسار Simon المغناطيسي الكلاسيك: مجرى 20 مم بيركب عليه إنارة خطية ناشرة، شبكية، قطع قابلة للطي، سبوتات ومعلّقات، بتغذية 48 فولت، مع درايفر 2.4G قابل للتعتيم وكنترول دوّار ذكي."],
     SMU: ["Simon Ultra", "Simon ألترا", "The Ultra system: a slimmer profile with diffuser and grille lights, zoom and accent spots, round and square downlights on the track, pendants, and intelligent 100 W / 300 W power supplies.",
-      "نظام ألترا: بروفايل أنحف، إنارة ناشرة وشبكية، سبوتات زووم وتركيز، داونلايت دائري ومربّع عالمسار، معلّقات، وباور سبلاي ذكي 100 و300 واط."] };
+      "نظام ألترا: بروفايل أنحف، إنارة ناشرة وشبكية، سبوتات زووم وتركيز، داونلايت دائري ومربّع عالمسار، معلّقات، وباور سبلاي ذكي 100 و300 واط."],
+    SIX: ["Lighting, smart home & electrical", "إنارة، سمارت هوم وكهربا", "The rest of the Simon range we carry, with the codes and names of our stock list: downlights and spots, lamps and frames, LED strips and panels, floodlights and garden posts, smart switches, sensors and locks, breakers and sockets.",
+      "باقي مجموعة Simon اللي منوفّرها، بأكوادها وأساميها متل ما هي بلائحة البضاعة: داونلايت وسبوتات، لمبات وإطارات، ستريب ليد وبانل، فلود لايت وأعمدة حدائق، سويتشات ذكية وحسّاسات وأقفال، قواطع وبرايز."] };
+  var XGRP = [["Downlights & spots", "داونلايت وسبوتات"], ["Lamps, frames & holders", "لمبات وإطارات وقواعد"], ["Track lights", "إنارة تراك"], ["LED strips, T5 & panels", "ستريب ليد، T5 وبانل"],
+    ["Floodlights & outdoor", "فلود لايت وإنارة خارجية"], ["Smart home", "سمارت هوم"], ["Wiring devices & protection", "أدوات كهربا وقواطع"]];
   // the site's own WhatsApp number, as its WhatsApp button has it
   function waLink(t) { var a = document.querySelector('a[href*="wa.me/"]'), m = a && /wa\.me\/(\d+)/.exec(a.getAttribute("href")); return "https://wa.me/" + (m ? m[1] : "9647847440000") + "?text=" + encodeURIComponent(t); }
   function siCss() {
@@ -338,7 +343,7 @@
       ".si-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,54px);margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.si-stats b{display:block;font:600 clamp(28px,3.4vw,40px)/1 Outfit,system-ui;color:#fff}.si-stats span{font-size:13px;opacity:.65;letter-spacing:.04em}" +
       ".si-sys{display:grid;grid-template-columns:1fr 1fr;gap:20px}.si-card{display:grid;grid-template-rows:auto 1fr;background:#111116;color:#fff;border-radius:22px;overflow:hidden;cursor:pointer;border:1px solid rgba(255,255,255,.06);transition:transform .25s,box-shadow .25s}" +
       ".si-card:hover{transform:translateY(-4px);box-shadow:0 22px 50px rgba(0,0,0,.28)}.si-card .ims{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#1c1c22}.si-card .ims img{width:100%;aspect-ratio:1;object-fit:cover;display:block}" +
-      ".si-card .tx{padding:22px 24px 24px}.si-card h3{margin:0 0 8px;font-size:24px}.si-card p{margin:0 0 16px;opacity:.72;line-height:1.6;font-size:14.5px}.si-card .n{color:#f7941d;font-weight:600}" +
+      ".si-wide{grid-column:1/-1;grid-template-rows:auto;background:radial-gradient(80% 140% at 90% 0%,#3a3a44 0%,#17171c 60%,#0d0d10 100%)}.si-card .tx{padding:22px 24px 24px}.si-card h3{margin:0 0 8px;font-size:24px}.si-card p{margin:0 0 16px;opacity:.72;line-height:1.6;font-size:14.5px}.si-card .n{color:#f7941d;font-weight:600}" +
       ".si-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 10px}.si-tabs button{border:1px solid rgba(17,17,22,.18);background:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-weight:600;cursor:pointer}.si-tabs button.on{background:#111116;color:#fff;border-color:#111116}" +
       ".si-grps{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 6px}.si-grps button{border:0;background:#f1efea;border-radius:999px;padding:7px 13px;font:inherit;font-size:13px;cursor:pointer}.si-grps button.on{background:#f7941d;color:#fff}" +
       ".si-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.si-facts div{background:#f6f4f0;border-radius:18px;padding:20px}.si-facts h4{margin:0 0 6px;font-size:16px}.si-facts p{margin:0;opacity:.7;font-size:14px;line-height:1.55}" +
@@ -351,6 +356,8 @@
     if (stage3d && !stage3d.el.isConnected) { try { stage3d.api.dispose(); } catch (e) {} stage3d = null; }
     if (!/^#\/simon/.test(location.hash)) return; var main = document.getElementById("main"); if (!main) return;
     var all = prods().filter(function (p) { return p.f === "SM" || p.f === "SMU"; }); if (!all.length || main.querySelector("[data-simonpage]")) return;
+    var six = prods().filter(function (p) { return p.f === "SIX"; });
+    var sixCard = six.length ? '<div class="si-card si-wide" data-si-sys="SIX"><div class="tx"><h3>' + esc(T(SIS.SIX[0], SIS.SIX[1])) + "</h3><p>" + esc(T(SIS.SIX[2], SIS.SIX[3])) + '</p><span class="n">' + six.length + " " + esc(T("order codes →", "كود ←")) + "</span></div></div>" : "";
     css(); siCss(); document.title = T("Simon — ARCHIC", "Simon — ARCHIC");
     var by = function (f) { return all.filter(function (p) { return p.f === f; }); };
     var pics = function (f) { var l = by(f).filter(function (p) { return p.m3d; }); var pick = []; ["Linear lights", "Spots", "Grille lights", "Pendants & suspended", "Power supplies & feeds"].forEach(function (g) { var x = l.filter(function (p) { return p.g === g && pick.indexOf(p) < 0; })[0]; if (x && pick.length < 3) pick.push(x); }); return pick; };
@@ -365,9 +372,9 @@
       '<div class="wm" dir="ltr">Simon<i>.</i></div><h1>' + esc(T("Magnetic lighting systems by Simon", "أنظمة إنارة مغناطيسية من Simon")) + "</h1><p>" +
       esc(T("Two complete Simon magnetic track systems, Classic and Ultra, with their linear, grille and spot modules, pendants and power supplies. Every piece below opens its own 3D page.", "نظامين مسار مغناطيسي كاملين من Simon، كلاسيك وألترا، مع القطع الخطية والشبكية والسبوتات والمعلّقات والباور سبلاي. كل قطعة تحت بتفتح صفحتها بالـ 3D.")) +
       '</p><div class="cta"><a class="btn" href="#/simon" data-si-jump="1">' + esc(T("Browse the range", "تصفّح المجموعة")) + '</a> <a class="btn line" style="color:#fff;border-color:rgba(255,255,255,.4)" href="' + waLink(msg) + '" target="_blank" rel="noopener">WhatsApp</a></div>' +
-      '<div class="si-stats"><div><b>' + all.length + "</b><span>" + esc(T("pieces", "قطعة")) + '</span></div><div><b>2</b><span>' + esc(T("systems", "نظام")) + '</span></div><div><b>48V</b><span>' + esc(T("safe low voltage", "جهد منخفض آمن")) + '</span></div><div><b>3D</b><span>' + esc(T("every piece", "لكل قطعة")) + "</span></div></div></div>" +
+      '<div class="si-stats"><div><b>' + (all.length + six.length) + "</b><span>" + esc(T("pieces", "قطعة")) + '</span></div><div><b>2</b><span>' + esc(T("systems", "نظام")) + '</span></div><div><b>48V</b><span>' + esc(T("safe low voltage", "جهد منخفض آمن")) + '</span></div><div><b>3D</b><span>' + esc(T("every piece", "لكل قطعة")) + "</span></div></div></div>" +
       '<div class="si-stage" data-si-stage dir="ltr" aria-label="' + esc(T("Simon pieces in 3D clicking onto a magnetic track; the Simon smart knob on the wall switches them on and off", "قطع Simon بالـ 3D عم تلقط عالمسار المغناطيسي، والكنترول الذكي من Simon عالحيط بيشغّلها وبيطفّيها")) + '"></div></section>' +
-      '<section class="pad"><div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Two systems", "نظامين")) + "</span><h2>" + esc(T("Choose the system", "اختار النظام")) + '</h2></div></div><div class="si-sys">' + sysCard("SM") + sysCard("SMU") + "</div></div></section>" +
+      '<section class="pad"><div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Two systems", "نظامين")) + "</span><h2>" + esc(T("Choose the system", "اختار النظام")) + '</h2></div></div><div class="si-sys">' + sysCard("SM") + sysCard("SMU") + sixCard + "</div></div></section>" +
       '<section class="pad" style="padding-top:0"><div class="wrap"><div class="si-facts">' + facts.map(function (f) { return "<div><h4>" + esc(f[0]) + "</h4><p>" + esc(f[1]) + "</p></div>"; }).join("") + "</div></div></section>" +
       '<section class="pad" data-si-range style="padding-top:0"><div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("The range", "المجموعة")) + "</span><h2>" + esc(T("Every Simon piece, with its order code", "كل قطع Simon بأكوادها")) +
       '</h2></div></div><div class="si-tabs"></div><div class="si-grps"></div><p class="st-n"></p><div class="pgrid st-grid si-grid"></div></div></section>' +
@@ -386,8 +393,8 @@
   }
   function drawSimon() {
     var root = document.querySelector("[data-simonpage]"); if (!root) return; var all = prods().filter(function (p) { return p.f === siSel; });
-    root.querySelector(".si-tabs").innerHTML = ["SM", "SMU"].map(function (f) { return '<button type="button" data-si-tab="' + f + '" class="' + (f === siSel ? "on" : "") + '">' + esc(T(SIS[f][0], SIS[f][1])) + "</button>"; }).join("");
-    var gs = MGRP.filter(function (g) { return all.some(function (p) { return p.g === g[0]; }); });
+    root.querySelector(".si-tabs").innerHTML = ["SM", "SMU", "SIX"].filter(function (f) { return prods().some(function (p) { return p.f === f; }); }).map(function (f) { return '<button type="button" data-si-tab="' + f + '" class="' + (f === siSel ? "on" : "") + '">' + esc(T(SIS[f][0], SIS[f][1])) + "</button>"; }).join("");
+    var gs = (siSel === "SIX" ? XGRP : MGRP).filter(function (g) { return all.some(function (p) { return p.g === g[0]; }); });
     root.querySelector(".si-grps").innerHTML = '<button type="button" data-si-g="" class="' + (!siG ? "on" : "") + '">' + esc(T("All", "الكل")) + "</button>" + gs.map(function (g) { return '<button type="button" data-si-g="' + esc(g[0]) + '" class="' + (siG === g[0] ? "on" : "") + '">' + esc(T(g[0], g[1])) + "</button>"; }).join("");
     var list = all.filter(function (p) { return !siG || p.g === siG; }); root.querySelector(".st-n").textContent = list.length + " " + T("pieces", "قطعة");
     root.querySelector(".si-grid").innerHTML = list.map(function (p) { return card(p); }).join("");
