@@ -160,19 +160,23 @@ function setScene(k, fly = true) {
 
 // ---------------------------------------------------------------- mounting-point markers
 const mk = new THREE.Group(); S.add(mk);
-const ringGeo = new THREE.RingGeometry(0.07, 0.1, 40);
+const dotTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d');
+  const r = g.createRadialGradient(64, 64, 0, 64, 64, 64); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(0.22, 'rgba(255,190,110,1)'); r.addColorStop(0.42, 'rgba(247,141,19,.9)'); r.addColorStop(0.62, 'rgba(247,141,19,.25)'); r.addColorStop(1, 'rgba(247,141,19,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128); g.strokeStyle = 'rgba(255,255,255,.95)'; g.lineWidth = 5; g.beginPath(); g.arc(64, 64, 40, 0, Math.PI * 2); g.stroke();
+  const t = new THREE.CanvasTexture(c); t.encoding = THREE.sRGBEncoding; return t; })();
 function markers() {
   mk.clear();
   SLOTS.forEach((s, i) => {
-    const m = new THREE.Mesh(s.len ? new THREE.PlaneGeometry(s.len, 0.08) : ringGeo, new THREE.MeshBasicMaterial({ color: 0xf7941d, transparent: true, opacity: 0.0, side: THREE.DoubleSide, depthTest: false }));
-    m.position.copy(s.p).addScaledVector(s.n, 0.012);
-    m.lookAt(m.position.clone().add(s.n));
-    if (s.len && s.along) { const q = new THREE.Quaternion().setFromUnitVectors(new THREE.Vector3(1, 0, 0), s.along); m.quaternion.premultiply(q); m.lookAt(m.position.clone().add(s.n)); m.rotateZ(s.along.z ? Math.PI / 2 : 0); }
-    m.renderOrder = 10; m.userData.slot = i; s.marker = m; mk.add(m);
+    // a glowing dot that always faces the camera; runs (track, linear) also get a glowing line along the ceiling
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex, transparent: true, opacity: 0, depthTest: false, depthWrite: false }));
+    const big = s.zone === 'outdoor' && s.type !== 'down'; sp.scale.setScalar(big ? 0.45 : 0.26);
+    sp.position.copy(s.p).addScaledVector(s.n, big ? 0.25 : 0.06); sp.renderOrder = 11; sp.userData.slot = i; s.marker = sp; mk.add(sp);
+    if (s.len) { const ln = new THREE.Mesh(new THREE.PlaneGeometry(s.len, 0.05), new THREE.MeshBasicMaterial({ color: 0xf7941d, transparent: true, opacity: 0, side: THREE.DoubleSide, depthTest: false }));
+      ln.position.copy(s.p).addScaledVector(s.n, 0.01); ln.rotation.x = Math.PI / 2; if (s.along.z) ln.rotation.z = Math.PI / 2; ln.renderOrder = 10; ln.userData.slot = i; s.line = ln; mk.add(ln); }
   });
 }
 let picking = null;   // catalogue entry being placed
-function showMarkers(type) { SLOTS.forEach(s => { const on = !!type && s.type === type && s.zone === scn; s.marker.visible = on; s.marker.material.opacity = on ? 0.9 : 0; }); }
+function showMarkers(type) { SLOTS.forEach(s => { const on = !!type && s.type === type && s.zone === scn; [s.marker, s.line].forEach(m => { if (m) { m.visible = on; m.material.opacity = on ? 0.9 : 0; } }); }); }
 
 // ---------------------------------------------------------------- placing a piece
 const tmpBox = new THREE.Box3();
@@ -288,7 +292,7 @@ function addLights(item) {
 }
 function applyNight() {
   const out = cur && cur.out, n = NIGHT.on;
-  hemi.intensity = n ? (out ? 0.16 : 0.22) : 0.9; sun.intensity = n ? 0.0 : (out ? 1.2 : 0.55);
+  hemi.intensity = n ? (out ? 0.3 : 0.22) : 0.9; sun.intensity = n ? 0.0 : (out ? 1.2 : 0.55);
   S.environment = n ? null : ENV; S.background = new THREE.Color(n ? 0x1F1E51 : 0xa9c4dd);
   placed.forEach(p => { p.lights.forEach(l => l.intensity = n ? l.userData.full : l.userData.full * 0.25); p.emit.forEach(e => e.material.emissiveIntensity = n ? 3.2 : 1.2); });
   document.querySelector('#night').classList.toggle('on', n);
@@ -366,7 +370,7 @@ let tm = 0;
 function loop(now) {
   requestAnimationFrame(loop);
   for (let i = anims.length - 1; i >= 0; i--) { const a = anims[i], k = Math.min(1, (now - a.t0) / a.d); a.f(k); if (k >= 1) { anims.splice(i, 1); a.done(); } }
-  tm = now / 1000; if (picking) SLOTS.forEach(s => { if (s.marker.visible) s.marker.material.opacity = 0.55 + 0.4 * Math.sin(tm * 4); });
+  tm = now / 1000; if (picking) SLOTS.forEach(s => { if (s.marker.visible) { const k = 0.7 + 0.3 * Math.sin(tm * 4); s.marker.material.opacity = k; if (s.line) s.line.material.opacity = 0.35 + 0.4 * k; } });
   OC.update(); R.render(S, cam);
 }
 size(); buildHouse(); setScene(Q.get('scene') || 'outdoor', false); requestAnimationFrame(loop);
