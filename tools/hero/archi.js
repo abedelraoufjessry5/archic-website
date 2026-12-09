@@ -1,5 +1,6 @@
 /* ARCHIC — ARCHI banner. A building edge in section: a soffit with the recessed downlight and the linear profile,
-   a stone facade washed by the linear wall washer, and the garden post on the terrace.
+   and a stone facade washed by the linear wall washer: architectural light in general, no single piece in front
+   (the garden post was taken out at the owner's ask, Dec 2026).
    Every product is its own 3D model, at its real size; only the building around them is drawn. */
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/examples/jsm/loaders/GLTFLoader.js';
@@ -82,10 +83,6 @@ const lSpot = spotL(0xfff1dc, 1.1, 1, 2.2); lSpot.position.set(LIN_X, -0.01, -LI
 // wall washer (grazing up the stone)
 const WX = 0.86, WZ = BACK + 0.075;
 const wSpots = [-0.16, 0, 0.16].map(dx => { const l = new THREE.SpotLight(0xffe3bd, 0, 1.7, 0.62, 0.95, 1.2); l.position.set(WX + dx, GROUND + 0.03, WZ); l.target.position.set(WX + dx * 1.6, 0.25, BACK - 0.02); S.add(l, l.target); return l; });
-// garden post
-const PX = 1.17, PZ = BACK + 0.36;
-const pSpots = [spotL(0xffd9a8, 0.9, 1, 1.4), spotL(0xffd9a8, 0.9, 1, 1.4)];
-const pGlows = [glow(0.06), glow(0.06)];
 
 // ---------- products ----------
 const L = new GLTFLoader(); L.setMeshoptDecoder(MeshoptDecoder);
@@ -95,7 +92,7 @@ const emitOf = (root, re) => { const a = []; root.traverse(o => { let n = o; whi
   if (o.isMesh && n && re.test(n.name)) { o.material = o.material.clone(); o.material.emissive = new THREE.Color(0xffe2b0); o.material.emissiveIntensity = 0; a.push(o); } }); return a; };
 const shadows = r => r.traverse(o => { if (o.isMesh) o.castShadow = o.receiveShadow = true; });
 const ANG_REST = -52.7 * Math.PI / 180, ANG_FOLD = -168 * Math.PI / 180;
-Promise.all([load('FR047_08453'), load('01699_black-aluminium-profile-opal-cover'), load('OM032_01642'), load('01655_black-garden-post-double-horn-arms')]).then(([d, l, w, p]) => {
+Promise.all([load('FR047_08453'), load('01699_black-aluminium-profile-opal-cover'), load('OM032_01642')]).then(([d, l, w]) => {
   // downlight: face down, body up into the soffit
   d.rotation.x = Math.PI; shadows(d); const dg = new THREE.Group(); dg.add(d); S.add(dg);
   const clips = []; d.traverse(o => { if (/^clip[01]/.test(o.name)) { const h = o.children[0] && o.children[0].children[0]; if (h) clips.push(h); } });
@@ -106,14 +103,11 @@ Promise.all([load('FR047_08453'), load('01699_black-aluminium-profile-opal-cover
   // wall washer: on the terrace at the foot of the facade, optics up
   shadows(w); const wg = new THREE.Group(); wg.add(w); w.position.y = 0.141; wg.position.set(WX, GROUND, WZ); S.add(wg);
   P.w = { g: wg, emit: emitOf(w, /^emit/) };
-  // garden post
-  shadows(p); const pg = new THREE.Group(); pg.add(p); p.position.y = 0.8; pg.position.set(PX, GROUND, PZ); S.add(pg);
-  const em = emitOf(p, /^emit/); P.p = { g: pg, emit: em };
   start();
 });
 
 // ---------- HUD ----------
-const STEPS = AR ? ['سبوت مدفون', 'إنارة خطية', 'واجهات', 'حدائق'] : ['Recessed spot', 'Linear', 'Facade', 'Outdoor'];
+const STEPS = AR ? ['سبوت مدفون', 'إنارة خطية', 'واجهات'] : ['Recessed spot', 'Linear', 'Facade'];
 const hud = document.getElementById('hud');
 hud.innerHTML = `<div class="t">${AR ? 'ARCHI · كل ضو بمكانه' : 'ARCHI · every light in its place'}</div><ol>${STEPS.map((s, i) => `<li><b>0${i + 1}</b>${s}</li>`).join('')}</ol>`;
 const li = [...hud.querySelectorAll('li')];
@@ -125,7 +119,7 @@ const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const seg = (t, a, b) => cl((t - a) / (b - a));
 const LOOP = 22, SPEED = 1.6; // the story runs at 1.6x: one full pass in under 14 s
 const CLOSE = { p: new THREE.Vector3(0.36, -0.12, 0.62), t: new THREE.Vector3(0.02, -0.06, -0.05), fov: 26 };
-const WIDE = { p: new THREE.Vector3(0.98, -0.56, 2.15), t: new THREE.Vector3(0.7, -0.53, -0.14), fov: 30 };
+const WIDE = { p: new THREE.Vector3(0.62, -0.30, 2.55), t: new THREE.Vector3(0.52, -0.46, -0.14), fov: 32 };   // the whole building edge: soffit lights and the washed facade
 const tmpP = new THREE.Vector3(), tmpT = new THREE.Vector3();
 
 function setLight(o, on) { o.emit.forEach(x => x.material.emissiveIntensity = 5 * on); }
@@ -142,18 +136,12 @@ function pose(t) {
   // 3 · wall washer set at the foot of the facade
   const wu = ease(seg(t, 9.4, 10.8)); P.w.g.position.z = WZ + 0.45 * (1 - wu); P.w.g.visible = t > 9.2;
   const wOn = seg(t, 11.0, 12.0) * out; setLight(P.w, wOn); wSpots.forEach(l => l.intensity = 5 * wOn);
-  // 4 · garden post lowered onto the terrace
-  const pu = ease(seg(t, 12.6, 14.0)); P.p.g.position.y = GROUND + 0.5 * (1 - pu); P.p.g.visible = t > 12.4;
-  const pOn = seg(t, 14.2, 15.0) * out; setLight(P.p, pOn);
-  S.updateMatrixWorld(true); const heads = P.p.emit.map(x => { const b = new THREE.Box3().setFromObject(x); return b.getCenter(new THREE.Vector3()); });
-  pSpots.forEach((s, i) => { const h = heads[i] || heads[0]; s.position.copy(h); s.target.position.set(h.x, GROUND, h.z + 0.02); s.intensity = 3.2 * pOn; });
-  pGlows.forEach((g, i) => { const h = heads[i] || heads[0]; g.position.copy(h).y -= 0.01; g.material.opacity = .6 * pOn; });
   // camera: close on the spot, then back to the whole edge of the building
   const k = ease(seg(t, 5.0, 7.2)) * (1 - ease(seg(t, LOOP - 1.2, LOOP)));
   tmpP.lerpVectors(CLOSE.p, WIDE.p, k); tmpT.lerpVectors(CLOSE.t, WIDE.t, k);
   const dr = 0.03 * Math.sin(t / LOOP * Math.PI * 2); tmpP.x += dr;
   cam.position.copy(tmpP); cam.lookAt(tmpT); cam.fov = CLOSE.fov + (WIDE.fov - CLOSE.fov) * k; size(true);
-  const step = t < 5.6 ? 0 : t < 9.0 ? 1 : t < 12.3 ? 2 : 3;
+  const step = t < 5.6 ? 0 : t < 9.0 ? 1 : 2;
   li.forEach((e, i) => e.classList.toggle('on', i === step)); hud.style.opacity = cv.style.opacity;
 }
 

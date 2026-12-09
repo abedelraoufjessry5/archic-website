@@ -86,9 +86,9 @@
     addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
   });
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "2ed9b451", chic: "0f9be975" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "b5e23ee9", chic: "0f9be975" };
   // warm the hero while the splash plays, so the scene is ready the moment the page shows
-  var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642", "01655_black-garden-post-double-horn-arms"],
+  var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642"],
     chic: ["B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold", "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires", "B4_CM135G_gold-16-head-curved-arm-pendant"] };
   (function () {
     var m = /^#\/(archi|chic)\b/.exec(location.hash); if (!m || !window.fetch) return; var k = m[1];
