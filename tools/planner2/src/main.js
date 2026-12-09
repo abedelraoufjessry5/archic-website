@@ -176,7 +176,7 @@ function suggestions(kind) {
 function showMarkers() {
   MK.clear(); if (!picking) return;
   suggestions(picking[1]).filter(s => Math.hypot(s.p.x - me.x, s.p.z - me.z) < 18).forEach(s => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex, transparent: true, depthTest: true, depthWrite: false })); sp.renderOrder = 29; const big = s.room === 'outdoor';
-    sp.scale.setScalar(big ? 0.42 : 0.26); sp.position.copy(s.p).addScaledVector(s.n, big ? 0.22 : 0.05); if (s.type === 'facade' || s.type === 'garden') sp.position.y += 0.25; sp.userData.slot = s; MK.add(sp); });
+    sp.scale.setScalar(big ? 0.42 : 0.26); sp.position.copy(s.p).addScaledVector(s.n, big ? 0.22 : 0.05); if ((s.type === 'facade' && !s.mount) || s.type === 'garden') sp.position.y += 0.25; sp.userData.slot = s; MK.add(sp); });
 }
 function setRay(e) { const r = cv.getBoundingClientRect(); ptr.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1); ray.setFromCamera(ptr, cam); }
 let hoverSlot = null;
@@ -185,7 +185,7 @@ function onHover(e) {
   ring.visible = false; ghostDot.visible = false; ghostLine.visible = false; hoverSlot = null; cv.style.cursor = '';
   if (picking) {
     const s = slotFor(picking[1], h); hoverSlot = s; if (!s) { cv.style.cursor = 'not-allowed'; return; }
-    cv.style.cursor = 'copy'; ghostDot.visible = true; ghostDot.position.copy(s.p).addScaledVector(s.n, 0.04); if (s.type === 'facade' || s.type === 'garden' || s.type === 'floor') ghostDot.position.y += 0.2;
+    cv.style.cursor = 'copy'; ghostDot.visible = true; ghostDot.position.copy(s.p).addScaledVector(s.n, 0.04); if ((s.type === 'facade' && !s.mount) || s.type === 'garden' || s.type === 'floor') ghostDot.position.y += 0.2;
     if (s.len) { ghostLine.visible = true; ghostLine.scale.x = s.len; ghostLine.position.copy(s.p).add(new THREE.Vector3(0, -0.01, 0)); ghostLine.rotation.set(Math.PI / 2, 0, s.along.z ? Math.PI / 2 : 0); }
     return;
   }
@@ -212,10 +212,15 @@ async function onClick(e) {
 
 // ---------------------------------------------------------------- UI
 function setStatus(t) { $('#status').textContent = t; $('#status').style.opacity = t ? 1 : 0; }
-let zoneOut = null;
+let zoneOut = null, zonePick = null, zoneHere = null;   // indoor / outdoor list: follows where you stand, unless you pick one
 function palette(force) {
-  const out = !inHouse(me.x, me.z); if (!force && out === zoneOut) return; zoneOut = out;
+  const here = !inHouse(me.x, me.z); if (here !== zoneHere) { zoneHere = here; zonePick = null; }
+  const out = zonePick == null ? here : zonePick; if (!force && out === zoneOut) return; zoneOut = out;
   const kinds = out ? OUTSIDE_KINDS : INSIDE_KINDS, el = $('#pal'); el.innerHTML = '';
+  const io = document.createElement('div'); io.className = 'io';
+  io.innerHTML = `<button type="button" data-io="0"${out ? '' : ' class="on"'}>${T('Indoor', 'داخلي')}</button><button type="button" data-io="1"${out ? ' class="on"' : ''}>${T('Outdoor', 'خارجي')}</button>`;
+  io.onclick = e => { const b = e.target.closest('[data-io]'); if (!b) return; zonePick = b.dataset.io === '1'; palette(true); };
+  el.appendChild(io);
   const K = KIND(), H = HOWTO();
   kinds.forEach(k => { const items = CAT.filter(c => c[1] === k); if (!items.length) return;
     const h = document.createElement('div'); h.className = 'kh'; h.innerHTML = `<b>${K[k]}</b><span>${k === 'down' && out ? T('Under the entrance canopy', 'تحت مظلّة المدخل') : H[k]}</span>`; el.appendChild(h);
@@ -237,7 +242,7 @@ function info(item) {
   const rows = [['power', T('Power', 'القوّة')], ['cct', T('Colour temperature', 'لون الضو')], ['led', 'LED'], ['dimensions', T('Size', 'القياس')], ['finish', T('Finish', 'اللون')]].filter(([k]) => sp[k]).map(([k, l]) => `<tr><th>${l}</th><td>${sp[k]}</td></tr>`).join('');
   const gear = { down: T('LED driver in the ceiling void · 220 V cable to the switch', 'درايفر LED بالفراغ فوق الجبس · كابل 220 للسويتش'), track: T('48 V power supply + feeder box · 220 V to the switch', 'باور سبلاي 48 فولت + فيدر بوكس · 220 للسويتش'),
     linear: T('LED driver in the void · 220 V to the switch', 'درايفر بالفراغ · 220 للسويتش'), pendant: T('220 V from the ceiling point to the switch', '220 من نقطة السقف للسويتش'), wall: T('220 V inside the wall to the switch', '220 جوّا الحيط للسويتش'),
-    floor: T('Plug and socket', 'فيش وبريزة'), facade: T('Underground cable in conduit, up inside the facade to the switch', 'كابل تحت الأرض بقسطل، وطالع جوّا الواجهة للسويتش'), wallOut: T('220 V inside the wall', '220 جوّا الحيط'), garden: T('Underground cable in conduit to the facade switch', 'كابل تحت الأرض بقسطل لسويتش الواجهة') }[item.type];
+    floor: T('Plug and socket', 'فيش وبريزة'), facade: item.slot && item.slot.mount === 'wall' ? T('220 V inside the facade wall to the switch', '220 جوّا حيط الواجهة للسويتش') : T('Underground cable in conduit, up inside the facade to the switch', 'كابل تحت الأرض بقسطل، وطالع جوّا الواجهة للسويتش'), wallOut: T('220 V inside the wall', '220 جوّا الحيط'), garden: T('Underground cable in conduit to the facade switch', 'كابل تحت الأرض بقسطل لسويتش الواجهة') }[item.type];
   el.innerHTML = `<button class="x" title="close">×</button><div class="k">${K[item.type]}</div><h3>${nameOf(item.s)}</h3>${p && p.code ? `<div class="code">${p.code}</div>` : ''}
     <p class="how">${H[item.type]}</p>${rows ? `<table>${rows}</table>` : `<p class="na">${T('Full data sheet on request', 'الداتا شيت الكاملة عند الطلب')}</p>`}<div class="dim"><label>${T('Brightness', 'قوّة الضو')} <b>${Math.round(dimOf(item) * 100)}%</b></label><input type="range" min="0" max="100" step="5" value="${Math.round(dimOf(item) * 100)}"></div><p class="gear"><b>${T('Installation', 'التمديد')}:</b> ${gear}</p>
     <div class="act">${p ? `<a href="#" data-open="${p.id}">${T('Open the product', 'افتح المنتج')}</a>` : ''}<button data-zoom>${T('Close-up', 'زوم عالتفصيلة')}</button><button data-wire>${T('Wiring', 'التمديد')}</button><button data-rm>${T('Remove', 'شيل')}</button></div>`;

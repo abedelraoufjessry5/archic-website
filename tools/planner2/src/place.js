@@ -31,7 +31,7 @@ const DRIVER = '02079_archi-plastic-led-driver-white-cables-bare-wires-plug-cap'
 export const KIND = () => ({
   down: T('Recessed downlights', 'سبوت وداونلايت غاطس'), track: T('Magnetic track', 'ماجنتيك تراك'), linear: T('Linear', 'إنارة خطية'),
   pendant: T('Chandeliers & pendants', 'ثريات ومعلّقات'), wall: T('Wall lights', 'أبليكات'), floor: T('Floor lamps', 'لامبديرات'),
-  facade: T('Facade washers', 'إنارة واجهات'), wallOut: T('Outdoor wall lights', 'أبليكات خارجية'), garden: T('Garden posts', 'أعمدة حدائق'),
+  facade: T('Facade lights', 'إنارة واجهات'), wallOut: T('Outdoor wall lights', 'أبليكات خارجية'), garden: T('Light poles & bollards', 'أعمدة إنارة'),
 });
 export const HOWTO = () => ({
   down: T('Hole cut in the gypsum; the driver sits beside it in the ceiling void', 'تبخيش بالجبس، والدرايفر جنبه فوق السقف المستعار'),
@@ -40,9 +40,9 @@ export const HOWTO = () => ({
   pendant: T('Hung from its canopy on a ceiling point, 220 V', 'تعليق من القاعدة بنقطة السقف، 220 فولت'),
   wall: T('Fixed on a wall point; the cable comes down inside the wall', 'تثبيت على نقطة بالحيط، والكابل نازل جوّا الحيط'),
   floor: T('Stands on the floor, plugged into a socket', 'واقفة عالأرض وبتنشبك بالبريزة'),
-  facade: T('At the foot of the facade, washing the wall up; cable under the ground', 'عند أسفل الواجهة بتغسل الحيط لفوق، والكابل تحت الأرض'),
+  facade: T('On the facade at any height, at its foot washing it up, or on the ground aimed at it', 'عالواجهة بأي ارتفاع، أو عند أسفلها بتغسلها لفوق، أو عالأرض موجّهة عليها'),
   wallOut: T('On the outside wall, cable inside the wall', 'عالحيط الخارجي، والكابل جوّا الحيط'),
-  garden: T('Set in the ground on a concrete base; cable runs under the ground', 'مثبّت بالأرض على قاعدة باطون، والكابل ماشي تحت الأرض'),
+  garden: T('Anywhere on the ground: garden, driveway, pavement or street, on a concrete base; cable under the ground', 'بأي مطرح عالأرض: جنينة، ممرّ، رصيف أو شارع، على قاعدة باطون، والكابل تحت الأرض'),
 });
 export const INSIDE_KINDS = ['down', 'track', 'linear', 'pendant', 'wall', 'floor'], OUTSIDE_KINDS = ['facade', 'wallOut', 'garden', 'down'];
 export const prodOf = s => { const L = (PD && PD.products) || []; return L.find(p => p.m3d === s && !p.hidden) || L.find(p => p.m3d === s) || null; };
@@ -114,11 +114,22 @@ export function slotFor(kind, h) {
     return { type: kind, p, n: h.n.clone(), room: h.room };
   }
   if (kind === 'floor') { if (h.kind !== 'floor') return null; const p = h.p.clone(); if (near(p, 0.1)) return null; return { type: kind, p, n: new THREE.Vector3(0, 1, 0), room: h.room }; }
-  if (kind === 'facade') {   // ground hit close to an outside wall: snapped to the foot of it
+  if (kind === 'facade') {   // on the facade itself at any height; at its foot (a ground hit close to it); or anywhere on the ground, aimed at the nearest facade
+    if (h.kind === 'wall' && h.room === 'outdoor' && h.face && h.face.ext && h.p.y > 0.45) {
+      const p = h.p.clone(); p.y = Math.min(3.3, Math.max(0.5, Math.round(p.y / 0.05) * 0.05)); if (h.face.horiz) p.x = snap(p.x); else p.z = snap(p.z);
+      return { type: kind, p, n: h.n.clone(), wallN: h.n.clone(), room: 'outdoor', mount: 'wall' };
+    }
     if (h.kind !== 'ground' && !(h.kind === 'wall' && h.room === 'outdoor')) return null;
     let best = null; for (const f of FACES) { if (!f.ext) continue; const a = f.horiz ? h.p.x : h.p.z, dist = (f.horiz ? h.p.z : h.p.x) - f.c; if (a < f.A || a > f.B || dist * f.sg < -0.05 || Math.abs(dist) > 1.0) continue;
       if (!best || Math.abs(dist) < best.d) best = { d: Math.abs(dist), f, a }; }
-    if (!best) return null; const f = best.f, n = f.horiz ? new THREE.Vector3(0, 0, f.sg) : new THREE.Vector3(f.sg, 0, 0), y = groundY(f.horiz ? snap(best.a) : f.c + f.sg * 0.18, f.horiz ? f.c + f.sg * 0.18 : snap(best.a));
+    if (!best) { if (h.kind !== 'ground') return null;
+      const p = h.p.clone(); p.x = snap(p.x); p.z = snap(p.z); if (near(p, 0.15)) return null; p.y = groundY(p.x, p.z);
+      let aim = null, dmin = 30; for (const f of FACES) { if (!f.ext) continue; const a = Math.min(f.B, Math.max(f.A, f.horiz ? p.x : p.z)), q = f.horiz ? new THREE.Vector3(a, 0, f.c) : new THREE.Vector3(f.c, 0, a);
+        const d = Math.hypot(q.x - p.x, q.z - p.z), side = (f.horiz ? p.z - f.c : p.x - f.c) * f.sg; if (side > 0 && d < dmin) { dmin = d; aim = q; } }
+      const wallN = aim ? new THREE.Vector3(p.x - aim.x, 0, p.z - aim.z).normalize() : new THREE.Vector3(0, 0, 1);
+      return { type: kind, p, n: new THREE.Vector3(0, 1, 0), wallN, room: 'outdoor', far: true };
+    }
+    const f = best.f, n = f.horiz ? new THREE.Vector3(0, 0, f.sg) : new THREE.Vector3(f.sg, 0, 0), y = groundY(f.horiz ? snap(best.a) : f.c + f.sg * 0.18, f.horiz ? f.c + f.sg * 0.18 : snap(best.a));
     const p = f.horiz ? new THREE.Vector3(snap(best.a), y, f.c + f.sg * 0.18) : new THREE.Vector3(f.c + f.sg * 0.18, y, snap(best.a));
     for (const [o0, o1, sill] of f.ops) if (best.a > o0 - 0.1 && best.a < o1 + 0.1 && sill === 0 && f.horiz && f.sg > 0 && Math.abs(best.a) < 1) return null;   // not in front of the door
     return { type: kind, p, n: new THREE.Vector3(0, 1, 0), wallN: n, room: 'outdoor' };
@@ -198,19 +209,21 @@ export async function install(entry, slot, { quick = false } = {}) {
       if (drop > 0.02) { const wire = new THREE.Mesh(new THREE.CylinderGeometry(0.0025, 0.0025, drop, 6), MAT.blackMetal); wire.position.set(slot.p.x, slot.p.y - drop / 2, slot.p.z); item.root.add(wire);
         const can = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.025, 24), MAT.brass); can.position.set(slot.p.x, slot.p.y - 0.0125, slot.p.z); item.root.add(can); }
       item.light = { kind: 'point', at: new THREE.Vector3(slot.p.x, y1 + (b.min.y + b.max.y) / 2, slot.p.z), range: 5 };
-    } else if (type === 'wall' || type === 'wallOut') {
+    } else if (type === 'wall' || type === 'wallOut' || slot.mount === 'wall') {
       g.rotation.y = Math.atan2(slot.n.x, slot.n.z); g.updateMatrixWorld(true); tmpBox.setFromObject(g); const cy = (tmpBox.max.y + tmpBox.min.y) / 2;
       const back = slot.n.z ? (slot.n.z > 0 ? tmpBox.min.z : -tmpBox.max.z) : (slot.n.x > 0 ? tmpBox.min.x : -tmpBox.max.x);
       g.position.copy(slot.p).addScaledVector(slot.n, -back + 0.002); g.position.y = slot.p.y - cy;
       const end = g.position.clone(); g.position.addScaledVector(slot.n, 0.3); const st = g.position.clone(); await tw(0.8, k => g.position.lerpVectors(st, end, ease(k)));
-      item.light = { kind: 'point', at: slot.p.clone().addScaledVector(slot.n, 0.35), range: type === 'wallOut' ? 6 : 4 };
+      item.light = type === 'facade' ? { kind: 'spot', at: slot.p.clone().addScaledVector(slot.n, 0.3), dir: new THREE.Vector3(slot.n.x * 0.18, 1, slot.n.z * 0.18).normalize(), angle: 0.5, range: 9 }
+        : { kind: 'point', at: slot.p.clone().addScaledVector(slot.n, 0.35), range: type === 'wallOut' ? 6 : 4 };
     } else {
       const lift = -b.min.y; g.position.copy(slot.p); g.position.y = slot.p.y + lift; const H = b.max.y - b.min.y;
       if (type !== 'floor') { const pit = new THREE.Mesh(new THREE.CircleGeometry(1, 32), new THREE.MeshBasicMaterial({ color: 0x2b2116 })); pit.rotation.x = -Math.PI / 2; pit.position.copy(slot.p); pit.position.y += 0.012; item.root.add(pit);
         await tw(0.5, k => pit.scale.setScalar(Math.max(0.001, ease(k) * Math.max(0.12, r * 0.9)))); }
       if (type === 'facade' && slot.wallN) g.rotation.y = Math.atan2(slot.wallN.x, slot.wallN.z) + Math.PI;
       const y1 = g.position.y; g.position.y = y1 - H - 0.02; await tw(0.9, k => g.position.y = (y1 - H - 0.02) * (1 - ease(k)) + y1 * ease(k));
-      if (type === 'facade') item.light = { kind: 'spot', at: new THREE.Vector3(slot.p.x, slot.p.y + H, slot.p.z), dir: new THREE.Vector3(-slot.wallN.x * 0.2, 1, -slot.wallN.z * 0.2).normalize(), angle: 0.45, range: 9 };
+      if (type === 'facade') item.light = slot.far ? { kind: 'spot', at: new THREE.Vector3(slot.p.x, slot.p.y + H, slot.p.z), dir: new THREE.Vector3(-slot.wallN.x * 0.8, 0.6, -slot.wallN.z * 0.8).normalize(), angle: 0.4, range: 16 }
+        : { kind: 'spot', at: new THREE.Vector3(slot.p.x, slot.p.y + H, slot.p.z), dir: new THREE.Vector3(-slot.wallN.x * 0.2, 1, -slot.wallN.z * 0.2).normalize(), angle: 0.45, range: 9 };
       else item.light = { kind: 'point', at: new THREE.Vector3(slot.p.x, slot.p.y + H * (type === 'floor' ? 0.75 : 0.85), slot.p.z), range: type === 'garden' ? 5 : 4 };
     }
   }
@@ -261,16 +274,17 @@ export function relink(room) {
   kinds.forEach((k, ki) => {
     let prev = null;
     list.filter(p => p.type === k).forEach(p => {
-      const a = p.driverAt ? p.driverAt.clone() : (p.type === 'wall' || p.type === 'wallOut' ? p.slot.p.clone().addScaledVector(p.slot.n, -0.06) : p.slot.p.clone());
+      const onWall = p.type === 'wall' || p.type === 'wallOut' || p.slot.mount === 'wall';
+      const a = p.driverAt ? p.driverAt.clone() : (onWall ? p.slot.p.clone().addScaledVector(p.slot.n, -0.06) : p.slot.p.clone());
       let pts;
       if (prev) { // chain from the previous light of the same circuit
         const b = prev; pts = out && p.slot.p.y < 1 ? [a, new THREE.Vector3(a.x, -0.35, a.z), new THREE.Vector3(b.x, -0.35, b.z), b] : [a, new THREE.Vector3(a.x, VOID + ki * 0.03, a.z), new THREE.Vector3(b.x, VOID + ki * 0.03, b.z), b];
       } else if (out && p.slot.p.y < 1) {      // underground, then up inside the facade to the switch by the door
         pts = [a, new THREE.Vector3(a.x, -0.35, a.z), new THREE.Vector3(swTop.x, -0.35, a.z), new THREE.Vector3(swTop.x, -0.35, swTop.z + 0.4), new THREE.Vector3(swTop.x, -0.35, swTop.z), swTop];
       } else {
-        const y = (p.type === 'wall' || p.type === 'wallOut') ? a.y : VOID + ki * 0.03;
+        const y = onWall ? a.y : VOID + ki * 0.03;
         pts = [a, new THREE.Vector3(a.x, VOID + ki * 0.03, a.z), new THREE.Vector3(swTop.x, VOID + ki * 0.03, a.z), new THREE.Vector3(swTop.x, VOID + ki * 0.03, swTop.z), swTop];
-        if (p.type === 'wall' || p.type === 'wallOut') pts.splice(1, 0, new THREE.Vector3(a.x, y, a.z));
+        if (onWall) pts.splice(1, 0, new THREE.Vector3(a.x, y, a.z));
       }
       p.mains = tube(pts, mains, 0.008); p.wires.add(p.mains); prev = a;
     });

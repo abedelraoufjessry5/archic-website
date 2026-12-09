@@ -3,7 +3,18 @@
   "use strict";
   /* 3D pictures sit whole in any frame, on the viewer's own navy */
   var st = document.createElement("style");
-  st.textContent = 'img[src^="/3d/_t/"]{object-fit:contain!important;background:#28284f}.bgimg img[src^="/3d/_t/"]{object-position:center;padding:4% 3% 4% 50%;box-sizing:border-box}';
+  st.textContent = 'img[src^="/3d/_t/"]{object-fit:contain!important;background:#28284f}.bgimg img[src^="/3d/_t/"]{object-position:center;padding:4% 3% 4% 50%;box-sizing:border-box}' +
+    /* real product photos: the whole piece, on a light studio backdrop */
+    'img[src^="/3d/real/"]{object-fit:contain!important;background:#f3f2ef;padding:5%;box-sizing:border-box}.bgimg img[src^="/3d/real/"]{object-position:center;padding:4% 3% 4% 50%}' +
+    '.pwell.rvw{background:#f3f2ef}.rv{position:relative;display:flex;flex-direction:column;width:100%;height:100%;min-height:420px;border-radius:inherit;overflow:hidden;background:#f3f2ef}' +
+    '.rv-tabs{position:absolute;top:12px;inset-inline-start:12px;z-index:3;display:flex;gap:4px;background:rgba(255,255,255,.85);border-radius:999px;padding:4px;box-shadow:0 2px 10px rgba(31,30,81,.1)}' +
+    '.rv-tabs button{border:0;background:none;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:600;color:#1f1e51;cursor:pointer}.rv-tabs button.on{background:#1f1e51;color:#fff}' +
+    '.rv-stage{position:relative;flex:1;min-height:360px;cursor:grab;touch-action:pan-y;user-select:none}.rv-stage.drag{cursor:grabbing}' +
+    '.rv-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6% 6% 4%;box-sizing:border-box;opacity:0;transition:opacity .12s linear;pointer-events:none}.rv-stage img.on{opacity:1}' +
+    '.rv-badge{position:absolute;bottom:10px;inset-inline-end:12px;font-size:11.5px;font-weight:600;color:#1f1e51;background:rgba(255,255,255,.8);border-radius:999px;padding:5px 11px}' +
+    '.rv-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 14px 14px}.rv-ctl input{flex:1 1 100%;accent-color:#f7941d}' +
+    '.rv-ctl button{border:1px solid rgba(31,30,81,.18);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer;color:#1f1e51}.rv-ctl button.on{background:#1f1e51;color:#fff;border-color:#1f1e51}.rv-ctl [data-rvplay]{margin-inline-start:auto;color:#f7941d;font-weight:700}' +
+    '.rv-3d{flex:1;display:none}.rv.is3d .rv-3d{display:block}.rv.is3d .rv-stage,.rv.is3d .rv-ctl{display:none}.rv-3d iframe{display:block;width:100%;height:100%;min-height:420px;border:0;background:#1F214A}';
   (document.head || document.documentElement).appendChild(st);
   function current() {
     var m = /^#\/p\/([^?]+)/.exec(location.hash); if (!m) return null;
@@ -25,10 +36,54 @@
     var well = document.querySelector(".pwell"); if (!well || well.getAttribute("data-m3d") === p.m3d) return;
     well.setAttribute("data-m3d", p.m3d);
     var ar = (document.documentElement.lang || "ar") !== "en";
+    if (p.real) { well.innerHTML = realViewer(p, ar); well.classList.add("rvw"); return; }
     well.innerHTML = '<iframe src="/3d/' + encodeURIComponent(p.m3d) + '/?embed=1' + (ar ? "&lang=ar" : "") +
       '" title="3D" loading="lazy" allow="fullscreen" style="display:block;width:100%;height:100%;min-height:420px;border:0;border-radius:inherit;background:#1F214A"></iframe>';
     well.classList.add("m3d");
   }
+  /* real photos: the product's own photographs from 3 sides; drag, slide or play to turn it. The 3D model stays one tab away. */
+  function realViewer(p, ar) {
+    var t = function (en, a) { return ar ? a : en; }, n = Math.min(+p.real || 1, 3), base = "/3d/real/" + encodeURIComponent(p.m3d) + "/";
+    var names = [t("Front", "قدّام"), t("Angle", "مايل"), t("Side", "جنب")], im = "", bt = "";
+    for (var i = 0; i < n; i++) { im += '<img src="' + base + (i + 1) + '.webp" alt="" draggable="false"' + (i ? ' loading="lazy"' : ' class="on"') + ">"; bt += '<button type="button" data-rvv="' + i + '"' + (i ? "" : ' class="on"') + ">" + names[i] + "</button>"; }
+    return '<div class="rv" data-rv="' + n + '" data-m3d="' + esc(p.m3d) + '"><div class="rv-tabs"><button type="button" class="on" data-rvt="real">' + t("Real photos", "صور حقيقية") + '</button><button type="button" data-rvt="3d">3D</button></div>' +
+      '<div class="rv-stage">' + im + '<span class="rv-badge">' + t("Real photos, not a render", "صور حقيقية، مش رسم") + "</span></div>" +
+      (n > 1 ? '<div class="rv-ctl"><input type="range" min="0" max="' + (n - 1) * 100 + '" value="0" step="1" data-rvr aria-label="' + t("Turn", "لفّ") + '">' + bt + '<button type="button" data-rvplay>▶ ' + t("Full turn", "لفّة كاملة") + "</button></div>" : "") +
+      '<div class="rv-3d"></div></div>';
+  }
+  function rvSet(rv, v) {
+    var n = +rv.getAttribute("data-rv"), max = (n - 1) * 100; v = Math.max(0, Math.min(max, v)); rv._v = v;
+    var ims = rv.querySelectorAll(".rv-stage img");
+    for (var i = 0; i < ims.length; i++) { var o = Math.max(0, 1 - Math.abs(v - i * 100) / 100); ims[i].style.opacity = o; ims[i].classList.toggle("on", o > 0.5); }
+    var r = rv.querySelector("[data-rvr]"); if (r && +r.value !== Math.round(v)) r.value = Math.round(v);
+    var b = rv.querySelectorAll("[data-rvv]"); for (var j = 0; j < b.length; j++) b[j].classList.toggle("on", Math.round(v / 100) === j);
+  }
+  function rvGo(rv, to, ms) {
+    var from = rv._v || 0, t0 = performance.now(); rv._a = (rv._a || 0) + 1; var me = rv._a;
+    (function step(now) { if (me !== rv._a) return; var k = Math.min(1, (now - t0) / ms), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; rvSet(rv, from + (to - from) * e); if (k < 1) requestAnimationFrame(step); })(t0);
+  }
+  document.addEventListener("click", function (e) {
+    var b = e.target.closest && e.target.closest(".rv [data-rvt], .rv [data-rvv], .rv [data-rvplay]"); if (!b) return;
+    var rv = b.closest(".rv");
+    if (b.hasAttribute("data-rvt")) {
+      var is3 = b.getAttribute("data-rvt") === "3d"; rv.classList.toggle("is3d", is3);
+      rv.querySelectorAll("[data-rvt]").forEach(function (x) { x.classList.toggle("on", x === b); });
+      var box = rv.querySelector(".rv-3d");
+      if (is3 && !box.firstChild) box.innerHTML = '<iframe src="/3d/' + encodeURIComponent(rv.getAttribute("data-m3d")) + "/?embed=1" + (AR() ? "&lang=ar" : "") + '" title="3D" allow="fullscreen"></iframe>';
+      return;
+    }
+    if (b.hasAttribute("data-rvv")) { rvGo(rv, +b.getAttribute("data-rvv") * 100, 450); return; }
+    var max = (+rv.getAttribute("data-rv") - 1) * 100; rvSet(rv, 0); rvGo(rv, max, 1300 * (max / 100));
+    setTimeout(function () { if (!rv.classList.contains("is3d")) rvGo(rv, 0, 1300 * (max / 100)); }, 1300 * (max / 100) + 500);
+  });
+  document.addEventListener("input", function (e) { var r = e.target.closest && e.target.closest(".rv [data-rvr]"); if (r) { var rv = r.closest(".rv"); rv._a = (rv._a || 0) + 1; rvSet(rv, +r.value); } });
+  document.addEventListener("pointerdown", function (e) {
+    var st = e.target.closest && e.target.closest(".rv-stage"); if (!st) return; var rv = st.closest(".rv"); if (+rv.getAttribute("data-rv") < 2) return;
+    var x0 = e.clientX, v0 = rv._v || 0, w = st.clientWidth || 600, rtl = getComputedStyle(st).direction === "rtl"; rv._a = (rv._a || 0) + 1; st.classList.add("drag");
+    var mv = function (ev) { var dx = (ev.clientX - x0) * (rtl ? 1 : -1); rvSet(rv, v0 + dx / w * 260); };
+    var up = function () { st.classList.remove("drag"); removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up); rvGo(rv, Math.round((rv._v || 0) / 100) * 100, 250); };
+    addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
+  });
   /* brand banners: a live 3D scene made of the real models */
   var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "2ed9b451", chic: "0f9be975" };
   // warm the hero while the splash plays, so the scene is ready the moment the page shows
@@ -62,7 +117,7 @@
     var img = p.src || (p.img ? "img/cat/" + p.img : "");
     var sn = SECN[p.s] || [p.s, p.s];
     return '<div class="sc"><a class="pc" href="#/p/' + encodeURIComponent(p.id) + '"><div class="im">' + (img ? '<img loading="lazy" src="' + esc(img) + '" alt="' + esc(nameOf(p)) + '">' : "") +
-      '</div><div class="tx">' + (cat ? '<span class="st-cat">' + esc(T(sn[0], sn[1])) + "</span>" : "") + '<b dir="ltr">' + esc(p.code || p.id) + '</b> <span class="fam">' + esc(nameOf(p)) + '</span></div></a>' +
+      '</div><div class="tx">' + (cat ? '<span class="st-cat">' + esc(T(sn[0], sn[1])) + "</span>" : "") + (p.code ? '<b dir="ltr">' + esc(p.code) + "</b> " : "") + '<span class="fam">' + esc(nameOf(p)) + '</span></div></a>' +
       '<button type="button" class="btn cart-add sc-add" data-cart="' + esc(p.id) + '"><span>' + esc(T("Add to cart", "أضف إلى السلة")) + "</span></button></div>";
   }
   function css() {
@@ -153,7 +208,8 @@
       secs.map(function (s) { var n = SECN[s] || [s, s]; return chip("s", s, stF.s === s, T(n[0], n[1])); }).join("") +
       '<input type="search" placeholder="' + esc(T("Search a code or a name", "دوّر على كود أو اسم")) + '" value="' + esc(stF.q) + '">';
     var q = stF.q.trim().toLowerCase();
-    var list = all.filter(function (p) { return (!stF.b || p.b === stF.b) && (!stF.s || p.s === stF.s) && (!q || (String(p.code || p.id) + " " + nameOf(p)).toLowerCase().indexOf(q) >= 0); });
+    var list = all.filter(function (p) { return (!stF.b || p.b === stF.b) && (!stF.s || p.s === stF.s) && (!q || (String(p.code || "") + " " + nameOf(p)).toLowerCase().indexOf(q) >= 0); });
+    list = list.filter(function (p) { return p.real; }).concat(list.filter(function (p) { return !p.real; }));
     root.querySelector(".st-n").textContent = list.length + " " + T("products", "منتج");
     root.querySelector(".st-grid").innerHTML = list.map(card).join("");
   }
@@ -175,7 +231,7 @@
     var m = /^#\/(archi|chic)\/?$/.exec(location.hash); if (!m) return;
     var b = m[1];
     var ORDER = b === "archi" ? ["spot", "magnetic", "linear", "facade", "outdoor", "drivers", "accessories"] : ["chandeliers", "crystal", "wall", "floor", "modern"];
-    var of = function (cat) { return prods().filter(function (x) { return x.b === b && x.s === cat && x.m3d; }); };
+    var of = function (cat) { var l = prods().filter(function (x) { return x.b === b && x.s === cat && x.m3d; }); return l.filter(function (x) { return x.real; }).concat(l.filter(function (x) { return !x.real; })); };
     // the main row: first two pieces of each range, under the studio shelf (ARCHI) or the showroom mosaic (CHIC)
     var main = [];
     for (var round = 0; round < 2; round++) ORDER.forEach(function (c) { var p = of(c).filter(function (x) { return main.indexOf(x) < 0; })[0]; if (p) main.push(p); });
@@ -222,7 +278,7 @@
     if (!on) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-planner]")) return;
     var bar = document.querySelector(".bar"), top = bar ? Math.round(bar.getBoundingClientRect().bottom) : 75, ar = (document.documentElement.lang || "").indexOf("ar") === 0;
     document.title = T("3D Planner — ARCHIC", "مخطّط 3D — ARCHIC");
-    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=37708550' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
+    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=a74c6f4f' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
     window.scrollTo(0, 0);
   }
   // ARCHI magnetic: the whole range from the price lists, by system and by kind, each piece with its 3D page (no prices)
