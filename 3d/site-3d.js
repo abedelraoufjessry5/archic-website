@@ -130,7 +130,7 @@
     pc.setAttribute("href", "#/p/" + encodeURIComponent(p.id));
     pc.innerHTML = "<b>" + esc(p.code || p.id) + "</b><span>" + esc(nameOf(p)) + "</span><small>" + esc([sp.power, sp.cct, sp.dimensions].filter(Boolean).join(" · ")) + "</small>";
   }
-  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-si-g-nav]"); if (a) { siG = a.getAttribute("data-si-g-nav"); siSel = simonAll().some(function (p) { return p.f === "SM" && p.g === siG; }) ? "SM" : "SMU"; magJump = true; siHere(); } });
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-si-g-nav]"); if (a) { siG = a.getAttribute("data-si-g-nav"); var k = function (f) { return simonAll().filter(function (p) { return p.f === f && p.g === siG; }).length; }; siSel = k("SM") >= k("SMU") ? "SM" : "SMU"; magJump = true; siHere(); } });
   function siHere() { if (!/^#\/simon/.test(location.hash)) return; magJump = false; drawSimon(); var r = document.querySelector("[data-si-range]"); if (r) r.scrollIntoView({ behavior: "smooth", block: "start" }); var d = document.activeElement; if (d && d.blur) d.blur(); }
   var stF = { b: "", s: "", q: "" };
   function storePage() {
