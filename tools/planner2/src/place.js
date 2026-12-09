@@ -187,7 +187,7 @@ export async function install(entry, slot, { quick = false } = {}) {
       const back = slot.n.z ? (slot.n.z > 0 ? tmpBox.min.z : -tmpBox.max.z) : (slot.n.x > 0 ? tmpBox.min.x : -tmpBox.max.x);
       g.position.copy(slot.p).addScaledVector(slot.n, -back + 0.002); g.position.y = slot.p.y - cy;
       const end = g.position.clone(); g.position.addScaledVector(slot.n, 0.3); const st = g.position.clone(); await tw(0.8, k => g.position.lerpVectors(st, end, ease(k)));
-      item.light = { kind: 'point', at: slot.p.clone().addScaledVector(slot.n, 0.2), range: type === 'wallOut' ? 6 : 4 };
+      item.light = { kind: 'point', at: slot.p.clone().addScaledVector(slot.n, 0.35), range: type === 'wallOut' ? 6 : 4 };
     } else {
       const lift = -b.min.y; g.position.copy(slot.p); g.position.y = slot.p.y + lift; const H = b.max.y - b.min.y;
       if (type !== 'floor') { const pit = new THREE.Mesh(new THREE.CircleGeometry(1, 32), new THREE.MeshBasicMaterial({ color: 0x2b2116 })); pit.rotation.x = -Math.PI / 2; pit.position.copy(slot.p); pit.position.y += 0.012; item.root.add(pit);
@@ -198,7 +198,7 @@ export async function install(entry, slot, { quick = false } = {}) {
       else item.light = { kind: 'point', at: new THREE.Vector3(slot.p.x, slot.p.y + H * (type === 'floor' ? 0.75 : 0.85), slot.p.z), range: type === 'garden' ? 5 : 4 };
     }
   }
-  item.light.w = watts(s) || 10;
+  item.light.w = watts(s) || 10; if (item.dim == null) item.dim = (type === 'wall' || type === 'wallOut') ? 0.6 : 1;   // decorative wall pieces start softer, so their design shows
   await gearFor(item);
   onChange('done', item);
   return item;

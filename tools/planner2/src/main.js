@@ -35,7 +35,7 @@ const S = new THREE.Scene();
 const cam = new THREE.PerspectiveCamera(66, 1, 0.03, 400);
 const composer = new EffectComposer(R);
 const ao = new N8AOPass(S, cam, 1, 1); ao.configuration.gammaCorrection = false; ao.configuration.aoRadius = 0.7; ao.configuration.distanceFalloff = 0.8; ao.configuration.intensity = 2.6; ao.configuration.halfRes = true; ao.setQualityMode(MOBILE ? 'Performance' : 'Medium');
-const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.35, 0.5, 0.92); bloom.enabled = false;
+const bloom = new UnrealBloomPass(new THREE.Vector2(1, 1), 0.2, 0.4, 0.96); bloom.enabled = false;
 const smaa = new SMAAPass(1, 1);
 composer.addPass(ao); composer.addPass(bloom); composer.addPass(new OutputPass()); composer.addPass(smaa);
 
@@ -65,6 +65,7 @@ for (let i = 0; i < NSPOT; i++) { const l = new THREE.SpotLight(0xffd3a1, 0, 12,
 for (let i = 0; i < NPOINT; i++) { const l = new THREE.PointLight(0xffd3a1, 0, 8, 2); S.add(l); POINTS.push(l); }
 let CCT = 3000, NIGHT = Q.get('t') === 'night';
 const kelvin = k => k <= 2800 ? 0xffc58a : k <= 3200 ? 0xffd3a1 : k <= 4200 ? 0xfff1df : 0xf2f6ff;
+const dimOf = p => p.dim == null ? 1 : p.dim;
 function assignLights() {
   const here = roomAt(me.x, me.z), hereId = here ? here.id : 'outdoor', col = kelvin(CCT);
   const live = placed.filter(p => p.light && switchState(p.room));
@@ -74,11 +75,11 @@ function assignLights() {
   for (const p of live) {
     const L = p.light;
     if (L.kind === 'spot' && si < SPOTS.length) { const l = SPOTS[si++]; l.position.copy(L.at); l.target.position.copy(L.at).addScaledVector(L.dir, 3); l.angle = L.angle; l.distance = L.range || 9; l.color.setHex(col);
-      l.intensity = L.w * (p.type === 'facade' ? 7 : 5.5); }
-    else if ((L.kind === 'point' || L.kind === 'line') && pi < POINTS.length) { const l = POINTS[pi++]; l.position.copy(L.at); l.distance = L.range || 5; l.color.setHex(col); l.intensity = L.w * (L.kind === 'line' ? 0.9 : 1.6); }
+      l.intensity = L.w * (p.type === 'facade' ? 7 : 5.5) * dimOf(p); }
+    else if ((L.kind === 'point' || L.kind === 'line') && pi < POINTS.length) { const l = POINTS[pi++]; l.position.copy(L.at); l.distance = L.range || 5; l.color.setHex(col); l.intensity = L.w * (L.kind === 'line' ? 0.9 : (p.type === 'wall' || p.type === 'wallOut') ? 0.9 : 1.6) * dimOf(p); }
   }
   for (; si < SPOTS.length; si++) SPOTS[si].intensity = 0; for (; pi < POINTS.length; pi++) POINTS[pi].intensity = 0;
-  for (const p of placed) { const on = switchState(p.room); p.emit.forEach(e => { e.material.emissive.setHex(col); e.material.emissiveIntensity = on ? (NIGHT ? 5 : 2.5) : 0; }); }
+  for (const p of placed) { const on = switchState(p.room); p.emit.forEach(e => { e.material.emissive.setHex(col); e.material.emissiveIntensity = on ? (NIGHT ? 2.2 : 1.2) * Math.pow(dimOf(p), 1.5) : 0; }); }
 }
 
 // ---------------------------------------------------------------- day / night, inside / outside
@@ -208,10 +209,11 @@ function info(item) {
     linear: T('LED driver in the void · 220 V to the switch', 'درايفر بالفراغ · 220 للسويتش'), pendant: T('220 V from the ceiling point to the switch', '220 من نقطة السقف للسويتش'), wall: T('220 V inside the wall to the switch', '220 جوّا الحيط للسويتش'),
     floor: T('Plug and socket', 'فيش وبريزة'), facade: T('Underground cable in conduit, up inside the facade to the switch', 'كابل تحت الأرض بقسطل، وطالع جوّا الواجهة للسويتش'), wallOut: T('220 V inside the wall', '220 جوّا الحيط'), garden: T('Underground cable in conduit to the facade switch', 'كابل تحت الأرض بقسطل لسويتش الواجهة') }[item.type];
   el.innerHTML = `<button class="x" title="close">×</button><div class="k">${K[item.type]}</div><h3>${nameOf(item.s)}</h3>${p && p.code ? `<div class="code">${p.code}</div>` : ''}
-    <p class="how">${H[item.type]}</p>${rows ? `<table>${rows}</table>` : `<p class="na">${T('Full data sheet on request', 'الداتا شيت الكاملة عند الطلب')}</p>`}<p class="gear"><b>${T('Installation', 'التمديد')}:</b> ${gear}</p>
+    <p class="how">${H[item.type]}</p>${rows ? `<table>${rows}</table>` : `<p class="na">${T('Full data sheet on request', 'الداتا شيت الكاملة عند الطلب')}</p>`}<div class="dim"><label>${T('Brightness', 'قوّة الضو')} <b>${Math.round(dimOf(item) * 100)}%</b></label><input type="range" min="0" max="100" step="5" value="${Math.round(dimOf(item) * 100)}"></div><p class="gear"><b>${T('Installation', 'التمديد')}:</b> ${gear}</p>
     <div class="act">${p ? `<a href="#" data-open="${p.id}">${T('Open the product', 'افتح المنتج')}</a>` : ''}<button data-wire>${T('Show the wiring', 'ورجيني التمديد')}</button><button data-rm>${T('Remove', 'شيل')}</button></div>`;
   el.classList.add('on'); el.querySelector('.x').onclick = () => info(null); el.querySelector('[data-rm]').onclick = () => { remove(item); info(null); };
   el.querySelector('[data-wire]').onclick = () => xray(true);
+  { const r = el.querySelector('.dim input'), b = el.querySelector('.dim b'); r.oninput = () => { item.dim = r.value / 100; b.textContent = r.value + '%'; assignLights(); }; }
   const o = el.querySelector('[data-open]'); if (o) o.onclick = ev => { ev.preventDefault(); try { parent.location.hash = '#/p/' + encodeURIComponent(o.dataset.open); } catch (x) {} };
 }
 function totals() {
