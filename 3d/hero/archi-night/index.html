@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ARCHI</title>
+<!-- ARCHI banner: one villa at night lit only with ARCHI pieces (facade washers, entrance-canopy downlights, outdoor wall
+     lights, recessed and linear light inside), rendered from the 3D planner's house; four views, each drifting slowly. -->
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#0d0f24}
+.sl{position:fixed;inset:0;opacity:0;transition:opacity 1.6s ease}
+.sl.on{opacity:1}
+.sl img{width:100%;height:100%;object-fit:cover;display:block;transform-origin:var(--o,40% 55%);will-change:transform}
+.sl.on img{animation:kb 9s ease-out both}
+@keyframes kb{from{transform:scale(1.0) translateX(0)}to{transform:scale(1.07) translateX(var(--dx,-1.2%))}}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(var(--g,270deg),rgba(13,15,36,0) 38%,rgba(13,15,36,.55) 62%,rgba(13,15,36,.82) 100%)}
+[dir=rtl] body:after{--g:90deg}
+#hud{position:fixed;inset-inline-end:24px;top:20px;z-index:2;background:rgba(18,17,48,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:10px 14px;border-radius:12px;border:1px solid rgba(255,255,255,.08);font:500 12px/1.4 "Inter","Tajawal",system-ui,sans-serif;color:#d9dcf5}
+#hud .t{font-weight:600;color:#fff;margin-bottom:8px;font-size:12.5px}
+#hud ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 14px}
+#hud li{opacity:.4;transition:opacity .5s,color .5s;display:flex;gap:6px;align-items:baseline}
+#hud li b{font:600 10px/1 ui-monospace,Menlo,monospace;color:#f7941d}
+#hud li.on{opacity:1;color:#fff}
+@media (max-width:700px){#hud{inset-inline-end:14px;top:12px;font-size:11px}}
+@media (prefers-reduced-motion:reduce){.sl.on img{animation:none}}
+</style></head><body><div id="hud"></div>
+<script>
+(function () {
+  var AR = new URLSearchParams(location.search).get('lang') === 'ar'; if (AR) document.documentElement.dir = 'rtl';
+  var side = AR ? 'ar' : 'en';
+  var V = [['front', 'Facade & entrance', 'الواجهة والمدخل'], ['left', 'Washed facade', 'غسيل الواجهة'], ['right', 'Side & driveway', 'الجانب والممر'], ['wide', 'The whole house', 'البيت كامل']];
+  var hud = document.getElementById('hud');
+  hud.innerHTML = '<div class="t">' + (AR ? 'ARCHI · كل ضو بمكانه' : 'ARCHI · every light in its place') + '</div><ol>' + V.map(function (v, i) { return '<li><b>0' + (i + 1) + '</b>' + (AR ? v[2] : v[1]) + '</li>'; }).join('') + '</ol>';
+  var li = hud.querySelectorAll('li'), sl = V.map(function (v, i) {
+    var d = document.createElement('div'); d.className = 'sl';
+    d.innerHTML = '<img alt="" src="' + v[0] + '-' + side + '.webp"' + (i ? ' loading="lazy"' : '') + '>';
+    d.style.setProperty('--dx', (AR ? 1 : -1) * (i % 2 ? 1.4 : 0.8) + '%'); d.style.setProperty('--o', (AR ? '38%' : '62%') + ' 55%');
+    document.body.insertBefore(d, hud); return d; });
+  var k = 0; function show(n) { sl.forEach(function (s, i) { s.classList.toggle('on', i === n); }); li.forEach(function (l, i) { l.classList.toggle('on', i === n); }); }
+  var first = sl[0].querySelector('img'); var go = function () { show(0); setInterval(function () { k = (k + 1) % sl.length; show(k); }, 7000); };
+  if (first.complete) go(); else first.onload = first.onerror = go;
+})();
+</script></body></html>
