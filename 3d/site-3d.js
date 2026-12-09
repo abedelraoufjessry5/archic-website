@@ -178,7 +178,7 @@
     if (!on) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-planner]")) return;
     var bar = document.querySelector(".bar"), top = bar ? Math.round(bar.getBoundingClientRect().bottom) : 75, ar = (document.documentElement.lang || "").indexOf("ar") === 0;
     document.title = T("3D Planner — ARCHIC", "مخطّط 3D — ARCHIC");
-    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=b8aa530f' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
+    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=15d4d897' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
     window.scrollTo(0, 0);
   }
   function tick() { swap(); hero(); navItem(); navPlanner(); navTrim(); storePage(); plannerPage(); storeRow(); eager(); wayGrey(); }

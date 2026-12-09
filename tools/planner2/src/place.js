@@ -264,7 +264,7 @@ export function relink(room) {
 const SWG = new THREE.Group();
 export async function buildSwitches(scene) {
   scene.add(SWG);
-  for (const room in SWITCH) { const g = new THREE.Group(); g.userData.room = room; SWG.add(g); SW[room] = { g, gang: -1, on: true }; await updateSwitch(room, 0); }
+  const jobs = []; for (const room in SWITCH) { const g = new THREE.Group(); g.userData.room = room; SWG.add(g); SW[room] = { g, gang: -1, on: true }; jobs.push(updateSwitch(room, 0)); } await Promise.all(jobs);
 }
 async function updateSwitch(room, n) {
   const sw = SW[room]; if (!sw) return; const gang = Math.max(1, Math.min(4, n)); if (sw.gang === gang) return; sw.gang = gang;

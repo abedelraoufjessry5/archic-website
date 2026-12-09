@@ -1,7 +1,7 @@
 /* Outside: the plot with its boundary wall and gates, the front path and driveway, lawn, date palms, round trees,
    hedges and bougainvillea, a back terrace and a pool; the street in front and neighbours' walls around. */
 import * as THREE from 'three';
-import { MAT } from './mats.js';
+import { MAT, K } from './mats.js';
 import { add, boxMM, colliders, Piece } from './build.js';
 
 const r01 = (k) => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
@@ -12,18 +12,16 @@ export const TREES = [];   // trunk positions (for collision, and so garden ligh
 function plane(x0, z0, x1, z1, y, mat, opt) { const g = new THREE.PlaneGeometry(x1 - x0, z1 - z0); g.rotateX(-Math.PI / 2); g.translate((x0 + x1) / 2, y, (z0 + z1) / 2); add(g, mat, opt); }
 function hedgeMat() {
   if (MAT.hedge) return MAT.hedge;
-  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); g.fillStyle = '#26401c'; g.fillRect(0, 0, 256, 256);
+  const t = K('hedge', () => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); g.fillStyle = '#26401c'; g.fillRect(0, 0, 256, 256);
   for (let i = 0; i < 1400; i++) { const x = r01(i) * 256, y = r01(i + 9000) * 256, l = 5 + r01(i + 333) * 7; g.fillStyle = ['#2f4f22', '#3b6129', '#4b7433', '#22381a', '#5a8040'][i % 5];
-    g.save(); g.translate(x, y); g.rotate(r01(i + 77) * 6.28); g.beginPath(); g.ellipse(0, 0, l, l * 0.45, 0, 0, 6.28); g.fill(); g.restore(); }
-  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
+    g.save(); g.translate(x, y); g.rotate(r01(i + 77) * 6.28); g.beginPath(); g.ellipse(0, 0, l, l * 0.45, 0, 0, 6.28); g.fill(); g.restore(); } return c; });
   MAT.hedge = new THREE.MeshStandardMaterial({ map: t, roughness: 0.95, bumpMap: t, bumpScale: 3 }); MAT.hedge.userData.tile = 0.9; return MAT.hedge;
 }
 function bougMat() {
   if (MAT.boug) return MAT.boug;
-  const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
+  const t = K('boug', () => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d');
   for (let i = 0; i < 160; i++) { const a = r01(i) * 6.28, r = Math.sqrt(r01(i + 5)) * 110, x = 128 + Math.cos(a) * r, y = 128 + Math.sin(a) * r; g.fillStyle = i % 3 ? '#c2186b' : '#e0448f';
-    if (i % 4 === 0) g.fillStyle = '#3a5a26'; g.save(); g.translate(x, y); g.rotate(r01(i + 9) * 6.28); g.beginPath(); g.ellipse(0, 0, 9, 6, 0, 0, 6.28); g.fill(); g.restore(); }
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace;
+    if (i % 4 === 0) g.fillStyle = '#3a5a26'; g.save(); g.translate(x, y); g.rotate(r01(i + 9) * 6.28); g.beginPath(); g.ellipse(0, 0, 9, 6, 0, 0, 6.28); g.fill(); g.restore(); } return c; }, 'a');
   MAT.boug = new THREE.MeshStandardMaterial({ map: t, alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.8 }); return MAT.boug;
 }
 
@@ -121,6 +119,5 @@ export function buildGarden() {
   boxMM(-90, 0, 26, 90, 2.6, 26.3, MAT.render);
   for (const [a, b, c, d, h] of [[-36, -20, -18, 12, 7.5], [18, -18, 34, 10, 4.2], [-30, 28, -10, 40, 7.8], [6, 28, 26, 40, 4.4]]) boxMM(a, 0, b, c, h, d, MAT.render);
 }
-function ASPHALT() { if (MAT.asphalt) return MAT.asphalt; const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); const im = g.createImageData(256, 256);
-  for (let i = 0; i < im.data.length; i += 4) { const k = 70 + r01(i) * 30; im.data[i] = k; im.data[i + 1] = k; im.data[i + 2] = k + 3; im.data[i + 3] = 255; } g.putImageData(im, 0, 0);
-  const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; MAT.asphalt = new THREE.MeshStandardMaterial({ map: t, roughness: 0.95 }); MAT.asphalt.userData.tile = 1.2; return MAT.asphalt; }
+function ASPHALT() { if (MAT.asphalt) return MAT.asphalt; const t = K('asphalt', () => { const c = document.createElement('canvas'); c.width = c.height = 256; const g = c.getContext('2d'); const im = g.createImageData(256, 256);
+  for (let i = 0; i < im.data.length; i += 4) { const k = 70 + r01(i) * 30; im.data[i] = k; im.data[i + 1] = k; im.data[i + 2] = k + 3; im.data[i + 3] = 255; } g.putImageData(im, 0, 0); return c; }); MAT.asphalt = new THREE.MeshStandardMaterial({ map: t, roughness: 0.95 }); MAT.asphalt.userData.tile = 1.2; return MAT.asphalt; }

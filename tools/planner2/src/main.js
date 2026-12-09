@@ -10,7 +10,7 @@ import { Sky } from 'three/examples/jsm/objects/Sky.js';
 import { RGBELoader } from 'three/examples/jsm/loaders/RGBELoader.js';
 import { OrbitControls } from 'three/examples/jsm/controls/OrbitControls.js';
 import { N8AOPass } from 'n8ao';
-import { buildMaterials, MAT } from './mats.js';
+import { buildMaterials, MAT, BAKE, BAKED } from './mats.js';
 import { finalize, TAGGED } from './build.js';
 import { buildHouse, ROOMS, roomAt, inHouse, CEILINGS, FL, CEIL, SWITCH } from './house.js';
 import { furnish } from './furniture.js';
@@ -63,7 +63,7 @@ const NSPOT = MOBILE ? 6 : 10, NPOINT = MOBILE ? 6 : 10, SPOTS = [], POINTS = []
 for (let i = 0; i < NSPOT; i++) { const l = new THREE.SpotLight(0xffd3a1, 0, 12, 0.5, 0.6, 2); l.castShadow = i < (MOBILE ? 1 : 3); if (l.castShadow) { l.shadow.mapSize.set(512, 512); l.shadow.bias = -0.0008; l.shadow.normalBias = 0.02; l.shadow.camera.near = 0.05; }
   S.add(l, l.target); SPOTS.push(l); }
 for (let i = 0; i < NPOINT; i++) { const l = new THREE.PointLight(0xffd3a1, 0, 8, 2); S.add(l); POINTS.push(l); }
-let CCT = 3000, NIGHT = Q.get('t') !== 'day';
+let CCT = 3000, NIGHT = Q.get('t') === 'night';
 const kelvin = k => k <= 2800 ? 0xffc58a : k <= 3200 ? 0xffd3a1 : k <= 4200 ? 0xfff1df : 0xf2f6ff;
 function assignLights() {
   const here = roomAt(me.x, me.z), hereId = here ? here.id : 'outdoor', col = kelvin(CCT);
@@ -259,11 +259,14 @@ hint(); setTimeout(() => { $('#hint').style.transition = 'opacity .8s'; $('#hint
 // ---------------------------------------------------------------- start
 initPlace(S, (ev, item) => { totals(); assignLights(); if (ev === 'done' && !item.quick) info(item); if (ev === 'switch') assignLights(); });
 bindInput(cv, { onClick, onHover });
-await buildSwitches(S);
+buildSwitches(S);
 function size() { const w = cv.clientWidth, h = cv.clientHeight; R.setSize(w, h, false); composer.setSize(w, h); cam.aspect = w / h; cam.fov = w < h ? 78 : 66; cam.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
 const start = VIEWS.find(v => v[0] === (Q.get('at') || 'gate')) || VIEWS[0]; teleport(start[2][0], start[2][1], Math.atan2(-(start[3][0] - start[2][0]), -(start[3][2] - start[2][1])), -0.04);
 applyTime(); palette(true); totals();
+if (BAKE) window.__baked = () => Object.entries(BAKED).map(([n, { c, kind }]) => [n, kind, c.toDataURL(kind === 'c' ? 'image/jpeg' : 'image/png', 0.9)]);
+$('#load').textContent = T('Preparing the house…', 'عم نجهّز البيت…');
+try { if (!TEST && R.compileAsync) await Promise.race([R.compileAsync(S, cam), new Promise(r => setTimeout(r, 15000))]); } catch (e) {}
 let last = performance.now(), acc = 0, frames = 0, fpsT = 0, lowQ = false;
 function loop(now) {
   if (!TEST) requestAnimationFrame(loop); const dt = Math.min(0.05, (now - last) / 1000); last = now;
