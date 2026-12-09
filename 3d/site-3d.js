@@ -102,8 +102,12 @@
         ".si-drop .si-ls{display:flex;flex-direction:column}.si-drop .si-ls .sep{height:1px;background:var(--line);margin:4px 6px}@media (max-width:900px){.nav>.ni>.drop.si-drop{width:auto;grid-template-columns:1fr}.si-drop .si-3d{display:none}}";
       document.head.appendChild(c); }
     document.querySelectorAll('a[href="#/store"][data-nav="store"]').forEach(function (a) {
-      var box = a.closest(".ni") || a; if (!box || !box.parentNode) return;
-      var old = box.parentNode.querySelector("[data-simon-nav]"); if (old && old.querySelector(".si-drop")) return; if (old) old.remove();
+      var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode) return;
+      var old = box.parentNode.querySelector("[data-simon-nav]");
+      if (!box.parentNode.matches("nav.nav")) { // the phone menu, the tools list and the footer keep a plain link, like Store's
+        if (old) return; var m = box.cloneNode(true); m.removeAttribute("data-store-nav"); m.setAttribute("data-simon-nav", "1"); var ml = m.matches("a") ? m : m.querySelector("a");
+        ml.setAttribute("href", "#/simon"); ml.setAttribute("data-nav", "simon"); ml.classList.remove("on"); ml.textContent = "Simon"; box.parentNode.insertBefore(m, box); return; }
+      if (old && old.querySelector(".si-drop")) return; if (old) old.remove();
       var n = document.createElement("div"); n.className = box.classList.contains("ni") ? "ni" : ""; n.setAttribute("data-simon-nav", "1");
       var cnt = function (f) { return all.filter(function (p) { return p.f === f; }).length; };
       n.innerHTML = '<a href="#/simon" data-nav="simon"><span class="brandtag">Simon</span><svg class="caret" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3.5l3 3 3-3"/></svg></a>' +
@@ -114,7 +118,7 @@
       box.parentNode.insertBefore(n, box);
       n.addEventListener("mouseenter", function () { simonPeek(n); });
     });
-    document.querySelectorAll("[data-simon-nav] > a").forEach(function (l) { l.classList.toggle("on", /^#\/simon/.test(location.hash)); });
+    document.querySelectorAll("[data-simon-nav] > a, a[data-simon-nav]").forEach(function (l) { l.classList.toggle("on", /^#\/simon/.test(location.hash)); });
   }
   var peekAt = 0;
   function simonPeek(n) {
