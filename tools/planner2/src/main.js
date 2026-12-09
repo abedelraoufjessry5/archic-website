@@ -56,7 +56,13 @@ const hemi = new THREE.HemisphereLight(0xdfe8ff, 0x6b5a45, 0.25); S.add(hemi);
 const pmrem = new THREE.PMREMGenerator(R);
 const ENV = { day: null, night: null, nightBg: null };
 { const sc = new THREE.Scene(); const sk = new Sky(); sk.scale.setScalar(900); Object.assign(sk.material.uniforms, {}); for (const k in su) sk.material.uniforms[k].value = su[k].value; sc.add(sk); ENV.day = pmrem.fromScene(sc, 0, 0.1, 1000).texture; }
-new RGBELoader().load('assets/hdr/moonless_golf_1k.hdr', t => { t.mapping = THREE.EquirectangularReflectionMapping; ENV.nightBg = t; ENV.night = pmrem.fromEquirectangular(t).texture; applyTime(); });
+// night: a clean dark sky with stars behind the house (the night photo only lights the scene, it is not shown)
+{ const c = document.createElement('canvas'); c.width = 2048; c.height = 1024; const g = c.getContext('2d'), gr = g.createLinearGradient(0, 0, 0, 1024);
+  gr.addColorStop(0, '#05081a'); gr.addColorStop(0.42, '#0c1430'); gr.addColorStop(0.5, '#1b2446'); gr.addColorStop(0.53, '#0d1124'); gr.addColorStop(1, '#07080f'); g.fillStyle = gr; g.fillRect(0, 0, 2048, 1024);
+  let k = 7; const rnd = () => (k = (k * 16807) % 2147483647) / 2147483647;
+  for (let i = 0; i < 900; i++) { const y = Math.pow(rnd(), 1.6) * 480, x = rnd() * 2048, a = 0.25 + rnd() * 0.75, r = rnd() < 0.06 ? 1.6 : 0.8; g.fillStyle = `rgba(255,255,255,${a})`; g.beginPath(); g.arc(x, y, r, 0, 6.283); g.fill(); }
+  const t = new THREE.CanvasTexture(c); t.mapping = THREE.EquirectangularReflectionMapping; t.colorSpace = THREE.SRGBColorSpace; ENV.nightBg = t; }
+new RGBELoader().load('assets/hdr/moonless_golf_1k.hdr', t => { t.mapping = THREE.EquirectangularReflectionMapping; ENV.night = pmrem.fromEquirectangular(t).texture; applyTime(); });
 
 // ---------------------------------------------------------------- light pool: a fixed set of lights given to the installed pieces nearest to you
 const NSPOT = MOBILE ? 4 : 6, NPOINT = MOBILE ? 4 : 6, SPOTS = [], POINTS = [];
@@ -66,9 +72,12 @@ for (let i = 0; i < NPOINT; i++) { const l = new THREE.PointLight(0xffd3a1, 0, 8
 let CCT = 3000, NIGHT = Q.get('t') === 'night';
 const kelvin = k => k <= 2800 ? 0xffc58a : k <= 3200 ? 0xffd3a1 : k <= 4200 ? 0xfff1df : 0xf2f6ff;
 const dimOf = p => p.dim == null ? 1 : p.dim;
+const OPEN = { hall: ['salon', 'corridor', 'kitchen'], salon: ['hall'], family: ['kitchen'], kitchen: ['family', 'hall'], corridor: ['hall'] };
 function assignLights() {
-  const here = roomAt(me.x, me.z), hereId = here ? here.id : 'outdoor', col = kelvin(CCT);
-  const live = placed.filter(p => p.light && switchState(p.room));
+  const here = roomAt(me.x, me.z), hereId = close ? close.item.room : (here ? here.id : 'outdoor'), col = kelvin(CCT);
+  // only the lights of the space you are in (and the spaces open to it) get real light: lights do not pass through walls
+  const near = [hereId, ...(OPEN[hereId] || [])];
+  const live = placed.filter(p => p.light && switchState(p.room) && near.includes(p.room));
   const score = p => Math.hypot(p.light.at.x - me.x, p.light.at.z - me.z) + (p.room === hereId ? 0 : 7);
   live.sort((a, b) => score(a) - score(b));
   let si = 0, pi = 0;
@@ -87,7 +96,7 @@ function assignLights() {
 let insideK = 0;
 function applyTime() {
   sky.visible = !NIGHT; sun.visible = true; sun.intensity = NIGHT ? 0.12 : 4.6; sun.color.setHex(NIGHT ? 0x9fb4ff : 0xfff1dc); sun.castShadow = !NIGHT;
-  S.background = NIGHT ? (ENV.nightBg || new THREE.Color(0x0b1024)) : null; S.backgroundIntensity = 0.35;
+  S.background = NIGHT ? (ENV.nightBg || new THREE.Color(0x0b1024)) : null; S.backgroundIntensity = 1;
   S.environment = NIGHT ? (ENV.night || null) : ENV.day; bloom.enabled = NIGHT; hemi.intensity = NIGHT ? 0.03 : 0.25;
   R.toneMappingExposure = NIGHT ? 1.15 : 0.62; $('#night').classList.toggle('on', NIGHT); $('#night').textContent = NIGHT ? T('Night', 'ليل') : T('Day', 'نهار'); assignLights();
 }
@@ -154,18 +163,20 @@ function suggestions(kind) {
       for (let a = 0; a < 24; a++) { const ang = a / 24 * Math.PI * 2; tmp.set(c, new THREE.Vector3(Math.cos(ang), 0, Math.sin(ang))); const h = pick(tmp); if (h && h.kind === 'wall' && h.room === id) out.push(slotFor(kind, h)); } }
     if (kind === 'floor') for (const [fx, fz] of [[0.12, 0.12], [0.88, 0.12], [0.12, 0.88], [0.88, 0.88]]) out.push(slotFor(kind, { kind: 'floor', room: id, p: new THREE.Vector3(here.x0 + (here.x1 - here.x0) * fx, FL, here.z0 + (here.z1 - here.z0) * fz) }));
   } else {
-    if (kind === 'facade') for (const x of [-8.8, -7.2, -5.6, -4.0, -2.6, 2.6, 4.2, 5.8, 7.4, 8.9]) out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(x, 0.03, 0.6) }));
+    if (kind === 'facade') { for (const x of [-8.8, -7.2, -5.6, -4.0, -2.6, 2.6, 4.2, 5.8, 7.4, 8.9]) out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(x, 0.03, 0.6) }));
+      for (const x of [-8.8, -2.6, -1.4, 2.4, 5.3, 8.9]) out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(x, 0.03, -12.7) }));
+      for (const z of [-11.5, -6.5, -0.6]) { out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(-9.7, 0.03, z) })); out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(9.7, 0.03, z) })); } }
     if (kind === 'garden') { for (let z = 3.5; z < 13.5; z += 2.5) for (const x of [-1.85, 1.85]) out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(x, 0.03, z) }));
       for (const [x, z] of [[-9.6, 6.5], [-11.4, 6.5], [5.4, 4.6], [-2.2, -14.0], [-8.8, -15.0], [0.6, -15.0]]) out.push(slotFor(kind, { kind: 'ground', room: 'outdoor', p: new THREE.Vector3(x, 0.03, z) })); }
-    if (kind === 'wallOut') for (const [x, z, nx, nz] of [[-1.15, 0.25, 0, 1], [2.9, 0.3, 0, 1], [-9.25, -1.0, -1, 0], [9.25, -0.8, 1, 0], [-2.6, -12.25, 0, -1], [-8.9, -12.25, 0, -1]]) { const p = new THREE.Vector3(x, 2.3, z); out.push({ type: kind, p, n: new THREE.Vector3(nx, 0, nz), room: 'outdoor' }); }
+    if (kind === 'wallOut') for (const [x, z, nx, nz] of [[-1.15, 0.25, 0, 1], [2.9, 0.3, 0, 1], [-9.25, -1.0, -1, 0], [-9.25, -6.0, -1, 0], [9.25, -0.8, 1, 0], [9.25, -6.0, 1, 0], [-2.6, -12.25, 0, -1], [-8.9, -12.25, 0, -1], [2.4, -12.25, 0, -1], [5.3, -12.25, 0, -1], [8.9, -12.25, 0, -1]]) { const p = new THREE.Vector3(x, 2.3, z); out.push({ type: kind, p, n: new THREE.Vector3(nx, 0, nz), room: 'outdoor' }); }
     if (kind === 'down') for (const x of [-2.2, -0.9, 0.9, 2.2]) out.push(slotFor(kind, { kind: 'ceiling', room: 'outdoor', p: new THREE.Vector3(x, 3.15, 1.35) }));
   }
   return out.filter(Boolean).filter(s => !placed.some(p => p.slot.p.distanceTo(s.p) < 0.25));
 }
 function showMarkers() {
   MK.clear(); if (!picking) return;
-  suggestions(picking[1]).forEach(s => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex, transparent: true, depthTest: false })); sp.renderOrder = 29; const big = s.room === 'outdoor';
-    sp.scale.setScalar(big ? 0.42 : 0.26); sp.position.copy(s.p).addScaledVector(s.n, 0.05); if (s.type === 'facade' || s.type === 'garden') sp.position.y += 0.25; sp.userData.slot = s; MK.add(sp); });
+  suggestions(picking[1]).filter(s => Math.hypot(s.p.x - me.x, s.p.z - me.z) < 18).forEach(s => { const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: dotTex, transparent: true, depthTest: true, depthWrite: false })); sp.renderOrder = 29; const big = s.room === 'outdoor';
+    sp.scale.setScalar(big ? 0.42 : 0.26); sp.position.copy(s.p).addScaledVector(s.n, big ? 0.22 : 0.05); if (s.type === 'facade' || s.type === 'garden') sp.position.y += 0.25; sp.userData.slot = s; MK.add(sp); });
 }
 function setRay(e) { const r = cv.getBoundingClientRect(); ptr.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1); ray.setFromCamera(ptr, cam); }
 let hoverSlot = null;
@@ -190,7 +201,8 @@ async function onClick(e) {
   setRay(e);
   if (close) { const it = hitPlaced(); if (it) closeUp(it); return; }
   if (picking) {
-    const mk = ray.intersectObjects(MK.children, false)[0]; const s = mk ? mk.object.userData.slot : (onHover(e), hoverSlot);
+    let mk = ray.intersectObjects(MK.children, false)[0]; if (mk) { const h0 = pick(ray.ray); if (h0 && h0.t < mk.distance - 0.4) mk = null; }
+    const s = mk ? mk.object.userData.slot : (onHover(e), hoverSlot);
     if (!s) return; const c = picking; setStatus(T('Installing…', 'عم يتركّب…')); await install(c, s); if (picking === c && !close) { setStatus(T('Click another point to add one more, or pick another piece', 'اكبس نقطة تانية لتزيد وحدة، أو اختار قطعة تانية')); showMarkers(); } else setStatus(''); return;
   }
   const sw = hitSwitch(); if (sw) { const on = toggleRoom(sw); setStatus(on ? T('Lights on', 'الضو شغّال') : T('Lights off', 'الضو مطفي')); setTimeout(() => setStatus(''), 1400); return; }
@@ -324,4 +336,4 @@ window.__demo = async () => {
 };
 window.__sim = (n = 1) => { for (let i = 0; i < n; i++) stepWalk(0.05, cam); return [me.x, me.z, !!me.route]; };
 window.__frame = (n = 1) => { assignLights(); palette(); for (let i = 0; i < n; i++) loop(performance.now()); return true; };
-window.__planner = { cam, ORBIT, closeUp, exitClose, install: async (s, kind, h) => install(CAT.find(c => c[0] === s), slotFor(kind, h)), placed: () => placed, me, teleport, goView, setNight: v => { NIGHT = v; applyTime(); }, xray, setBirds, pick, slotFor, routeTo, R };
+window.__planner = { MK, cam, ORBIT, closeUp, exitClose, install: async (s, kind, h) => install(CAT.find(c => c[0] === s), slotFor(kind, h)), placed: () => placed, me, teleport, goView, setNight: v => { NIGHT = v; applyTime(); }, xray, setBirds, pick, slotFor, routeTo, R };
