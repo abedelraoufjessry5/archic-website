@@ -78,7 +78,7 @@
     document.head.appendChild(s);
   }
   function navItem() {
-    if (!document.getElementById("store-nav-css")) { var c = document.createElement("style"); c.id = "store-nav-css"; c.textContent = ".bar .ni a{white-space:nowrap}@media (max-width:1240px){.bar .nav .ni a{padding-left:8px;padding-right:8px}}"; document.head.appendChild(c); }
+    if (!document.getElementById("store-nav-css")) { var c = document.createElement("style"); c.id = "store-nav-css"; c.textContent = ".bar .ni a{white-space:nowrap}@media (max-width:1320px){.bar .nav .ni a{padding-left:8px;padding-right:8px}}@media (max-width:1180px){.bar .nav .ni a{padding-left:5px;padding-right:5px;font-size:13.5px}.bar .nav .ni a svg{width:10px}}@media (max-width:1080px){.bar .nav .ni a{padding-left:4px;padding-right:4px;font-size:13px;letter-spacing:0}}"; document.head.appendChild(c); }
     document.querySelectorAll('a[href="#/tools"]').forEach(function (a) {
       var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode || box.parentNode.querySelector('[data-store-nav]')) return;
       if (box === a && a.parentNode.querySelector('a[href="#/store"]')) return;
