@@ -88,16 +88,46 @@
       box.parentNode.insertBefore(n, box);
     });
   }
-  // Simon: its own item in the top bar, right after the three brands (before Store)
+  // Simon: its own item in the top bar, right after the three brands (before Store), with a drop-down like theirs:
+  // a live 3D of one Simon piece (a different one each time) with its details, and the systems and kinds with their counts
+  var SIN = [["Linear lights", "إنارة خطية"], ["Grille lights", "إنارة شبكية"], ["Spots", "سبوتات"], ["Pendants & suspended", "معلّقات"], ["Power supplies & feeds", "تغذية وباور سبلاي"], ["Accessories", "إكسسوارات"]];
+  function simonAll() { return prods().filter(function (p) { return p.f === "SM" || p.f === "SMU"; }); }
   function navSimon() {
+    var all = simonAll(); if (!all.length) return;
+    if (!document.getElementById("si-nav-css")) { var c = document.createElement("style"); c.id = "si-nav-css";
+      c.textContent = ".nav>.ni>.drop.si-drop{min-width:0;width:560px;display:grid;grid-template-columns:230px 1fr;gap:6px 14px;padding:10px}.si-drop .head{grid-column:1/-1}" +
+        ".si-drop .si-3d{display:flex;flex-direction:column;gap:8px}.si-drop .si-box{position:relative;width:230px;height:200px;border-radius:12px;overflow:hidden;background:radial-gradient(90% 80% at 50% 40%,#ffffff,#ececee 65%,#dedee2)}" +
+        ".si-drop .si-box iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none}.si-drop .si-box .ld{position:absolute;inset:0;display:grid;place-items:center;font-size:12px;color:#8a8ca8}" +
+        ".si-drop a.si-pc{display:block;padding:6px 8px}.si-drop a.si-pc b{display:block;font-family:'Roboto Mono',monospace;font-size:12.5px;color:#f7941d}.si-drop a.si-pc span{display:block;font-size:13px;line-height:1.35;color:var(--navy)}.si-drop a.si-pc small{display:block;font-size:11.5px;color:#8a8ca8;margin-top:2px}" +
+        ".si-drop .si-ls{display:flex;flex-direction:column}.si-drop .si-ls .sep{height:1px;background:var(--line);margin:4px 6px}@media (max-width:900px){.nav>.ni>.drop.si-drop{width:auto;grid-template-columns:1fr}.si-drop .si-3d{display:none}}";
+      document.head.appendChild(c); }
     document.querySelectorAll('a[href="#/store"][data-nav="store"]').forEach(function (a) {
-      var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode || box.parentNode.querySelector("[data-simon-nav]")) return;
-      var n = box.cloneNode(true); n.removeAttribute("data-store-nav"); n.setAttribute("data-simon-nav", "1"); var l = n.matches("a") ? n : n.querySelector("a");
-      l.setAttribute("href", "#/simon"); l.setAttribute("data-nav", "simon"); l.classList.remove("on"); l.textContent = "Simon";
+      var box = a.closest(".ni") || a; if (!box || !box.parentNode) return;
+      var old = box.parentNode.querySelector("[data-simon-nav]"); if (old && old.querySelector(".si-drop")) return; if (old) old.remove();
+      var n = document.createElement("div"); n.className = box.classList.contains("ni") ? "ni" : ""; n.setAttribute("data-simon-nav", "1");
+      var cnt = function (f) { return all.filter(function (p) { return p.f === f; }).length; };
+      n.innerHTML = '<a href="#/simon" data-nav="simon"><span class="brandtag">Simon</span><svg class="caret" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 3.5l3 3 3-3"/></svg></a>' +
+        '<div class="drop si-drop"><a class="head" href="#/simon"><span>' + esc(T("Magnetic lighting systems", "أنظمة إنارة مغناطيسية")) + '</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>' +
+        '<div class="si-3d"><div class="si-box"><div class="ld">3D</div></div><a class="si-pc" href="#/simon"></a></div><div class="si-ls">' +
+        '<a href="#/simon" data-simon-sys="SM"><span>Simon ' + esc(T("Classic", "كلاسيك")) + '</span><span class="n">' + cnt("SM") + '</span></a><a href="#/simon" data-simon-sys="SMU"><span>Simon ' + esc(T("Ultra", "ألترا")) + '</span><span class="n">' + cnt("SMU") + '</span></a><div class="sep"></div>' +
+        SIN.map(function (g) { var k = all.filter(function (p) { return p.g === g[0]; }).length; return k ? '<a href="#/simon" data-si-g-nav="' + esc(g[0]) + '"><span>' + esc(T(g[0], g[1])) + '</span><span class="n">' + k + "</span></a>" : ""; }).join("") + "</div></div>";
       box.parentNode.insertBefore(n, box);
+      n.addEventListener("mouseenter", function () { simonPeek(n); });
     });
-    document.querySelectorAll('[data-simon-nav] a, a[data-simon-nav]').forEach(function (l) { l.classList.toggle("on", /^#\/simon/.test(location.hash)); });
+    document.querySelectorAll("[data-simon-nav] > a").forEach(function (l) { l.classList.toggle("on", /^#\/simon/.test(location.hash)); });
   }
+  var peekAt = 0;
+  function simonPeek(n) {
+    if (!matchMedia("(hover:hover) and (min-width:901px)").matches || Date.now() - peekAt < 1500) return; peekAt = Date.now();
+    var l = simonAll().filter(function (p) { return p.m3d && ["Linear lights", "Grille lights", "Spots", "Pendants & suspended"].indexOf(p.g) >= 0; }); if (!l.length) return;
+    var p = l[Math.floor(Math.random() * l.length)], sp = p.sp || {};
+    var bx = n.querySelector(".si-box"), pc = n.querySelector(".si-pc"); if (!bx || !pc) return;
+    bx.innerHTML = '<div class="ld">3D</div><iframe title="3D" loading="eager" src="/3d/' + encodeURIComponent(p.m3d) + "/?embed=1&ui=0&bg=light" + (AR() ? "&lang=ar" : "") + '"></iframe>';
+    pc.setAttribute("href", "#/p/" + encodeURIComponent(p.id));
+    pc.innerHTML = "<b>" + esc(p.code || p.id) + "</b><span>" + esc(nameOf(p)) + "</span><small>" + esc([sp.power, sp.cct, sp.dimensions].filter(Boolean).join(" · ")) + "</small>";
+  }
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-si-g-nav]"); if (a) { siG = a.getAttribute("data-si-g-nav"); siSel = simonAll().some(function (p) { return p.f === "SM" && p.g === siG; }) ? "SM" : "SMU"; magJump = true; siHere(); } });
+  function siHere() { if (!/^#\/simon/.test(location.hash)) return; magJump = false; drawSimon(); var r = document.querySelector("[data-si-range]"); if (r) r.scrollIntoView({ behavior: "smooth", block: "start" }); var d = document.activeElement; if (d && d.blur) d.blur(); }
   var stF = { b: "", s: "", q: "" };
   function storePage() {
     if (!/^#\/store/.test(location.hash)) return;
@@ -312,7 +342,7 @@
     sec.parentNode.insertBefore(d.firstChild, sec.nextSibling);
   }
   var magJump = false;
-  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-simon-sys]"); if (a) { magSel = a.getAttribute("data-simon-sys"); siSel = magSel; siG = ""; magJump = true; } });
+  document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("[data-simon-sys]"); if (a) { magSel = a.getAttribute("data-simon-sys"); siSel = magSel; siG = ""; magJump = true; siHere(); } });
   function tick() { swap(); hero(); navItem(); navPlanner(); navTrim(); storePage(); plannerPage(); storeRow(); eager(); wayGrey(); magFams(); magPage(); homeSimon(); navSimon(); simonPage(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
