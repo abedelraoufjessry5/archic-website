@@ -16,7 +16,7 @@
    "beam": "90°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -36,7 +36,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -56,7 +56,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -76,7 +76,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -96,7 +96,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -116,7 +116,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -136,7 +136,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -156,7 +156,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -176,7 +176,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -196,7 +196,7 @@
    "beam": "100°",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -215,7 +215,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -234,7 +234,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -253,7 +253,7 @@
    "cct": "6500K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -272,7 +272,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -291,7 +291,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -310,7 +310,7 @@
    "cct": "6500K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -329,7 +329,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -348,7 +348,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -367,7 +367,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -386,7 +386,7 @@
    "cct": "6500K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -404,7 +404,7 @@
    "power": "5W",
    "beam": "25°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -422,7 +422,7 @@
    "power": "5W",
    "beam": "25°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -440,7 +440,7 @@
    "power": "5W",
    "beam": "25°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -458,7 +458,7 @@
    "power": "7W",
    "beam": "25°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -475,7 +475,7 @@
   "sp": {
    "power": "12W"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -492,7 +492,7 @@
   "sp": {
    "power": "12W"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -511,7 +511,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -530,7 +530,7 @@
    "beam": "60°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -549,7 +549,7 @@
    "beam": "60°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -568,7 +568,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -587,7 +587,7 @@
    "beam": "60°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -606,7 +606,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -625,7 +625,7 @@
    "beam": "60°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -642,7 +642,7 @@
   "sp": {
    "beam": "10°"
   },
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -659,7 +659,7 @@
   "sp": {
    "beam": "10°"
   },
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -676,7 +676,7 @@
   "sp": {
    "beam": "30°"
   },
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -691,7 +691,7 @@
    "ar": "Si056W Duro KC1 round embedded frame cutΦ90 sizeΦ80*35 White"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -706,7 +706,7 @@
    "ar": "Si057W Duro KC1 square embedded frame cut90*90 size86*86*35 White"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -721,7 +721,7 @@
    "ar": "Si058W Duro KC1 single flat grid frame cutΦ85 size97.5*97.5*30 White"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -736,7 +736,7 @@
    "ar": "Si060W Duro KC1 triple flat grid frame cut85*300 size97.5*312.5*30 White"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -751,7 +751,7 @@
    "ar": "Si064W Duro KC1 anti-glare plastic frame cutΦ75 sizeΦ90*30 White"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -766,7 +766,7 @@
    "ar": "Si069RG Duro LED frame KC1 Size Φ85*30 Cut Size Φ75 Rose Gold anti-glare metal frame"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -785,7 +785,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -804,7 +804,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -823,7 +823,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -842,7 +842,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -861,7 +861,7 @@
    "cct": "6500K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -880,7 +880,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -899,7 +899,7 @@
    "cct": "6500K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -914,7 +914,7 @@
    "ar": "Si079 SMB65C-63 MCB 6kA 1P C10"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -929,7 +929,7 @@
    "ar": "Si080 SMB65C-63 MCB 6kA 1P C16"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -944,7 +944,7 @@
    "ar": "Si081 SMB65C-63 MCB 6kA 1P C20"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -959,7 +959,7 @@
    "ar": "Si082 SMB65C-63 MCB 6kA 1P C25"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -974,7 +974,7 @@
    "ar": "Si083 SMB65C-63 MCB 6kA 1P C32"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -989,7 +989,7 @@
    "ar": "Si087 SMB65C-63 MCB 6kA 2P C16"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1004,7 +1004,7 @@
    "ar": "Si091 SMB65C-63 MCB 6kA 2P C40"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1019,7 +1019,7 @@
    "ar": "Si093 SMB65C-63 MCB 6kA 2P C63"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1034,7 +1034,7 @@
    "ar": "Si103 SMB65C-63 MCB 6kA 3P C63"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1049,7 +1049,7 @@
    "ar": "Si105 SMB65C-100 MCB 6kA 3P C100"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1068,7 +1068,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1087,7 +1087,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1105,7 +1105,7 @@
    "power": "11W/M",
    "cct": "3000K"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1123,7 +1123,7 @@
    "power": "11W/M",
    "cct": "4000K"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1138,7 +1138,7 @@
    "ar": "Si147 Valor LED CH22 B HV-Strip accessory package(without plug)"
   },
   "sp": {},
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1157,7 +1157,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1176,7 +1176,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -1195,7 +1195,7 @@
    "cct": "3000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -1210,7 +1210,7 @@
    "ar": "Si170SL Floor Socket with Dual Date Modules(Stainless steel) Silver"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1225,7 +1225,7 @@
    "ar": "Si177 Flush Mounting Box (Depth 60mm)"
   },
   "sp": {},
-  "src": "/3d/real/simon/wiring.svg",
+  "src": "/3d/real/simon/wiring.webp",
   "req": true
  },
  {
@@ -1244,7 +1244,7 @@
    "cct": "4000K",
    "beam": "36°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1263,7 +1263,7 @@
    "cct": "4000K",
    "beam": "36°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1282,7 +1282,7 @@
    "cct": "4000K",
    "beam": "36°"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1301,7 +1301,7 @@
    "cct": "4000K",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1318,7 +1318,7 @@
   "sp": {
    "power": "30W"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1338,7 +1338,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1358,7 +1358,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1378,7 +1378,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1398,7 +1398,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1418,7 +1418,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1438,7 +1438,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1458,7 +1458,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1478,7 +1478,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1498,7 +1498,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1518,7 +1518,7 @@
    "beam": "120°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/strip.svg",
+  "src": "/3d/real/simon/strip.webp",
   "req": true
  },
  {
@@ -1538,7 +1538,7 @@
    "beam": "180°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -1555,7 +1555,7 @@
   "sp": {
    "power": "50W"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1572,7 +1572,7 @@
   "sp": {
    "power": "40W"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1590,7 +1590,7 @@
    "power": "100W/150W/200W",
    "cct": "4000K/5000K/6500K"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1609,7 +1609,7 @@
    "cct": "3000K",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1628,7 +1628,7 @@
    "cct": "3000K/4000K/5000K",
    "ip": "IP66"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1647,7 +1647,7 @@
    "cct": "3000K/4000K/5000K",
    "ip": "IP66"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1666,7 +1666,7 @@
    "cct": "3000K/4000K/5000K",
    "ip": "IP66"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1685,7 +1685,7 @@
    "cct": "4000K/5000K/6500K",
    "ip": "IP65"
   },
-  "src": "/3d/real/simon/flood.svg",
+  "src": "/3d/real/simon/flood.webp",
   "req": true
  },
  {
@@ -1700,7 +1700,7 @@
    "ar": "Si301 GU10 Holder N66E0-1578"
   },
   "sp": {},
-  "src": "/3d/real/simon/lamps.svg",
+  "src": "/3d/real/simon/lamps.webp",
   "req": true
  },
  {
@@ -1720,7 +1720,7 @@
    "beam": "24°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/track.svg",
+  "src": "/3d/real/simon/track.webp",
   "req": true
  },
  {
@@ -1739,7 +1739,7 @@
    "cct": "4000K",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1758,7 +1758,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1777,7 +1777,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1796,7 +1796,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1815,7 +1815,7 @@
    "beam": "36°",
    "ip": "IP20"
   },
-  "src": "/3d/real/simon/down.svg",
+  "src": "/3d/real/simon/down.webp",
   "req": true
  },
  {
@@ -1830,7 +1830,7 @@
    "ar": "Sis10 I7 3 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E840TY"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1845,7 +1845,7 @@
    "ar": "Sis11 I7 4 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E841TY"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1860,7 +1860,7 @@
    "ar": "Sis112 Smart Flammable Gas Detector(Zigbee) 110-240V 50Hz S2200-0901"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1875,7 +1875,7 @@
    "ar": "Sis113 Smart Smoke Alarm Detector(Zigbee) CR123A /CR17335 S2200-0902"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1890,7 +1890,7 @@
    "ar": "Sis115 Smart PIR Motion Sensor(Zigbee) CR2450 S00E0-S010"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1905,7 +1905,7 @@
    "ar": "Sis116 Smart Temperature and Humidity Sensor(Zigbee) CR2032 S00E0-S011"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1920,7 +1920,7 @@
    "ar": "Sis117 Smart Door and Window Sensor(Zigbee) CR2032 S00E0-S012"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1935,7 +1935,7 @@
    "ar": "Sis121 Smart RF Infrared Remote Controller(Wi-Fi) USB 5V/1A S00E0-S017"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1950,7 +1950,7 @@
    "ar": "Sis13 I7 1 Gang Smart Easy Switch Module 250V ~50/60Hz ＞3W, 200W/Gang 70E850TY"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1965,7 +1965,7 @@
    "ar": "Sis134 LK33 Simon smart lock WiFi Battery AA * 4 S00E0-LK33"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1980,7 +1980,7 @@
    "ar": "Sis14 I7 2 Gang Smart Easy Switch Module 250V ~50/60Hz ＞3W, 200W/Gang 70E851TY"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -1995,7 +1995,7 @@
    "ar": "Sis149 Smart curtain motor(ZigBee) ZigBee S00E0-S025"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2010,7 +2010,7 @@
    "ar": "Sis151 Smart video doorphone(Wi-Fi) S00E0-S028"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2025,7 +2025,7 @@
    "ar": "Sis152 Simpad86 multi-control panel with gateway ( Alexa Speakers ) Wi-Fi,Bluetooth,Zigbee 100-240"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2040,7 +2040,7 @@
    "ar": "Sis153 Curtain Rail 1.2m - 2m"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2055,7 +2055,7 @@
    "ar": "Sis154 Curtain Rail 1.76m - 3m"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2070,7 +2070,7 @@
    "ar": "SIS158 Simon Zigbee RGB/W controller RGB≦ 216W / Connection mode: Zigbee connection / Voice control"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2085,7 +2085,7 @@
    "ar": "Sis160 - I7 1 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang - Grey"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2100,7 +2100,7 @@
    "ar": "Sis163 - I7 4 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang - Grey"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2115,7 +2115,7 @@
    "ar": "Sis174 I7 3 Gang Smart Scene Switch Module 250V ~50/60Hz - 70E844TY (Grey)"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2130,7 +2130,7 @@
    "ar": "Sis25 I7 1 Gang Smart Dimming Switch(0-10V) 250V ~50/60Hz 70E856TY"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  },
  {
@@ -2145,7 +2145,7 @@
    "ar": "Sis7 I7 1 Gang Smart Switch Module 250V ~50/60Hz 200W/Gang 70E838TY"
   },
   "sp": {},
-  "src": "/3d/real/simon/smart.svg",
+  "src": "/3d/real/simon/smart.webp",
   "req": true
  }
 ]
