@@ -159,7 +159,10 @@
   function navTrim() { var a = document.querySelector('.bar .nav .ni > a[href="#/products"]'); if (a && a.parentElement.style.display !== "none") a.parentElement.style.display = "none"; }
   // pictures on the brand pages load straight away, not as they scroll into view
   function eager() { if (!/^#\/(archi|chic)\/?$/.test(location.hash)) return; var l = document.querySelectorAll('#main img[loading="lazy"]'); for (var i = 0; i < l.length; i++) l[i].loading = "eager"; }
-  function tick() { swap(); hero(); navItem(); navTrim(); storePage(); storeRow(); eager(); }
+  // ARCHI WAY colours as Zoho names them: "Dark grey" is "Grey"
+  function wayGrey() { var F = window.ARCHIC_DATA && window.ARCHIC_DATA.fams; if (F && F.AWDG && F.AWDG.n && F.AWDG.n.en !== "Grey") F.AWDG.n = { en: "Grey", ar: "رمادي" };
+    if (!/^#\/archi-way/.test(location.hash)) return; var b = document.querySelectorAll("#main button, #main .chip, #main a"); for (var i = 0; i < b.length; i++) { var n = b[i].firstChild; if (n && n.nodeType === 3 && /^\s*Dark grey\s*$/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace("Dark grey", "Grey"); if (n && n.nodeType === 3 && /^\s*رمادي غامق\s*$/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace("رمادي غامق", "رمادي"); } }
+  function tick() { swap(); hero(); navItem(); navTrim(); storePage(); storeRow(); eager(); wayGrey(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
     .observe(document.documentElement, { childList: true, subtree: true });
