@@ -136,8 +136,22 @@ function orient(model, type) {
   if (type === 'down' || type === 'track' || type === 'linear') model.rotation.x = Math.PI;
   g.updateMatrixWorld(true); tmpBox.setFromObject(model); return { g, b: tmpBox.clone() };
 }
+let INNER = null, EDGE = null;
 function emitsOf(o) { const a = []; o.traverse(x => { let n = x; while (n && !(n.name && /^[a-z]/i.test(n.name))) n = n.parent;
-  if (x.isMesh && n && /^(emit|cover)/.test(n.name)) { x.material = x.material.clone(); x.material.emissive = new THREE.Color(0xffe6c0); x.material.emissiveIntensity = 0; a.push(x); } }); return a; }
+  if (!x.isMesh) return;
+  if (n && /^(emit|cover)/.test(n.name)) { x.material = x.material.clone(); x.material.emissive = new THREE.Color(0xffe6c0); x.material.emissiveIntensity = 0; a.push(x); }
+  else if (/refl|inner|bore|cone|lens|tube_in/i.test(x.material.name || '')) { x.material = x.material.clone(); x.material.emissive = new THREE.Color(0xffe6c0); x.material.emissiveIntensity = 0; x.userData.inner = true; a.push(x); } }); return a; }
+// the soft halo a lit lamp shows at its opening, seen from any side
+let HALO = null;
+function haloTex() { if (HALO) return HALO; const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'), r = g.createRadialGradient(64, 64, 0, 64, 64, 64);
+  r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(0.12, 'rgba(255,255,255,.9)'); r.addColorStop(0.3, 'rgba(255,255,255,.28)'); r.addColorStop(0.6, 'rgba(255,255,255,.06)'); r.addColorStop(1, 'rgba(255,255,255,0)');
+  g.fillStyle = r; g.fillRect(0, 0, 128, 128); HALO = new THREE.CanvasTexture(c); HALO.colorSpace = THREE.SRGBColorSpace; return HALO; }
+function addHalo(item) {
+  const src = item.emit.filter(e => !e.userData.inner); if (!src.length) return; const bb = new THREE.Box3(); src.forEach(e => bb.expandByObject(e));
+  const c = bb.getCenter(new THREE.Vector3()), sz = bb.getSize(new THREE.Vector3()), r = Math.max(0.01, Math.max(sz.x, sz.y, sz.z) / 2);
+  const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: haloTex(), color: 0xffd3a1, transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false }));
+  if (item.light && item.light.dir) c.addScaledVector(item.light.dir, Math.min(0.03, r * 0.5)); sp.position.copy(c); sp.scale.setScalar(Math.min(0.9, Math.max(0.14, r * 5))); sp.renderOrder = 12; item.root.add(sp); item.halo = sp;
+}
 export const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
 export const anims = [];
 export const tween = (d, f, done) => new Promise(res => anims.push({ t0: performance.now(), d: d * 1000, f, done: () => { done && done(); res(); } }));
@@ -172,8 +186,10 @@ export async function install(entry, slot, { quick = false } = {}) {
     const r = Math.max(b.max.x - b.min.x, b.max.z - b.min.z) / 2;
     if (type === 'down') {
       const hole = new THREE.Mesh(new THREE.CircleGeometry(1, 40), dark); hole.position.copy(slot.p).addScaledVector(slot.n, 0.002); hole.lookAt(hole.position.clone().add(slot.n)); item.root.add(hole);
+      const edge = new THREE.Mesh(new THREE.CylinderGeometry(1, 1, 0.0125, 48, 1, true), EDGE || (EDGE = new THREE.MeshStandardMaterial({ color: 0xeeece6, roughness: 0.95, side: THREE.DoubleSide })));   // the cut edge of the 12.5 mm board
+      edge.position.copy(slot.p); edge.position.y += 0.00625; edge.scale.set(0.001, 1, 0.001); item.root.add(edge);
       const dust = quick ? null : dustAt(slot.p, item.root);
-      g.visible = false; await tw(0.7, k => { hole.scale.setScalar(Math.max(0.001, ease(k) * r * 0.86)); dust && dust(k); });
+      g.visible = false; await tw(0.7, k => { const q = Math.max(0.001, ease(k) * r * 0.86); hole.scale.setScalar(q); edge.scale.set(q, 1, q); dust && dust(k); });
       g.visible = true; g.position.copy(slot.p); g.position.y -= 0.35; await tw(0.8, k => g.position.y = slot.p.y - 0.35 * (1 - ease(k)));
       item.light = { kind: 'spot', at: slot.p.clone().add(new THREE.Vector3(0, -0.02, 0)), dir: new THREE.Vector3(0, -1, 0), angle: 0.5 };
     } else if (type === 'pendant') {
@@ -198,6 +214,7 @@ export async function install(entry, slot, { quick = false } = {}) {
       else item.light = { kind: 'point', at: new THREE.Vector3(slot.p.x, slot.p.y + H * (type === 'floor' ? 0.75 : 0.85), slot.p.z), range: type === 'garden' ? 5 : 4 };
     }
   }
+  if (item.type !== 'linear') addHalo(item);
   item.light.w = watts(s) || 10; if (item.dim == null) item.dim = (type === 'wall' || type === 'wallOut') ? 0.6 : 1;   // decorative wall pieces start softer, so their design shows
   await gearFor(item);
   onChange('done', item);

@@ -49,6 +49,9 @@ body.xr #legend{display:flex}#legend i{display:inline-block;width:18px;height:4p
 #stick{position:fixed;left:22px;bottom:22px;width:110px;height:110px;border-radius:50%;background:rgba(18,17,48,.35);border:2px solid rgba(255,255,255,.35);touch-action:none;z-index:4}
 #stick i{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px;border-radius:50%;background:rgba(255,255,255,.85)}
 #toggle{display:none}
+#back{position:fixed;left:calc(50% + 160px);top:104px;transform:translateX(-50%);z-index:6;border:0;background:#fff;color:var(--navy);font:700 13px/1 inherit;padding:11px 16px;border-radius:999px;box-shadow:0 6px 18px rgba(0,0,0,.3);cursor:pointer}
+body.close #status{top:150px}
+@media (max-width:820px){#back{left:50%;top:112px}}
 #load{position:fixed;inset:0;display:grid;place-items:center;background:#11122e;color:#d9dcf5;font-size:14px;z-index:9;transition:opacity .5s}
 @media (max-width:820px){
  #side{inset:auto 8px 8px 8px;top:auto;width:auto;height:52%;transform:translateY(calc(100% + 10px));transition:transform .3s;z-index:5}
@@ -66,6 +69,6 @@ body.xr #legend{display:flex}#legend i{display:inline-block;width:18px;height:4p
 <div id="bar"><div id="tot" class="gl"></div><div id="cct" class="gl"></div><div id="tools" class="gl"><button id="xray"></button><button id="birds"></button><button id="night" class="on"></button><button id="clear"></button></div></div>
 <div id="legend" class="gl"><span><i style="background:#ff7a1a"></i>220 V</span><span><i style="background:#40c4ff"></i>LED DC</span></div>
 <div id="note"></div><div id="hint" class="gl"></div><div id="status"></div><div id="info"></div>
-<div id="stick"><i></i></div><button id="toggle">+ ARCHIC</button>
+<button id="back" hidden></button><div id="stick"><i></i></div><button id="toggle">+ ARCHIC</button>
 <div id="load">ARCHIC · 3D</div>
 <script type="module" src="planner.js"></script></body></html>

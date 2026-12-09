@@ -79,7 +79,8 @@ function assignLights() {
     else if ((L.kind === 'point' || L.kind === 'line') && pi < POINTS.length) { const l = POINTS[pi++]; l.position.copy(L.at); l.distance = L.range || 5; l.color.setHex(col); l.intensity = L.w * (L.kind === 'line' ? 0.9 : (p.type === 'wall' || p.type === 'wallOut') ? 0.9 : 1.6) * dimOf(p); }
   }
   for (; si < SPOTS.length; si++) SPOTS[si].intensity = 0; for (; pi < POINTS.length; pi++) POINTS[pi].intensity = 0;
-  for (const p of placed) { const on = switchState(p.room); p.emit.forEach(e => { e.material.emissive.setHex(col); e.material.emissiveIntensity = on ? (NIGHT ? 2.2 : 1.2) * Math.pow(dimOf(p), 1.5) : 0; }); }
+  for (const p of placed) { const on = switchState(p.room); const d = dimOf(p); p.emit.forEach(e => { e.material.emissive.setHex(col); e.material.emissiveIntensity = on ? (e.userData.inner ? (NIGHT ? 0.5 : 0.25) * d : (NIGHT ? 3.0 : 1.6) * Math.pow(d, 1.2)) : 0; });
+    if (p.halo) { p.halo.material.color.setHex(col); p.halo.material.opacity = on ? (NIGHT ? 0.95 : 0.5) * Math.pow(d, 1.3) * (close ? 0.15 : 1) : 0; } }
 }
 
 // ---------------------------------------------------------------- day / night, inside / outside
@@ -100,9 +101,25 @@ const ORBIT = new OrbitControls(cam, cv); ORBIT.enabled = false; ORBIT.enableDam
 let birds = false;
 const roofMeshes = STATIC.filter(m => m.material === MAT.gravel || m.material === MAT.slab);
 function setBirds(on) {
-  birds = on; ORBIT.enabled = on; roofMeshes.forEach(m => m.visible = !on); CEILINGS.forEach(c => c.visible = !on); HOUSE.children.forEach(c => { if (!c.userData.surface) c.visible = !on; });
+  if (on && close) exitClose(); birds = on; ORBIT.enabled = on; Object.assign(ORBIT, { minDistance: 8, maxDistance: 60, maxPolarAngle: 1.2, minPolarAngle: 0 }); roofMeshes.forEach(m => m.visible = !on); CEILINGS.forEach(c => c.visible = !on); HOUSE.children.forEach(c => { if (!c.userData.surface) c.visible = !on; });
   if (on) { stop(); cam.position.set(me.x + 14, 26, me.z + 18); ORBIT.target.set(me.x * 0.3, 0, -6); ORBIT.update(); }
   $('#birds').classList.toggle('on', on); hint(); }
+// close-up: orbit a piece, as near as you like, the ceiling see-through so the fitting, clips, driver and cables show
+let close = null;
+function closeUp(item) {
+  if (birds) setBirds(false); stop(); if (picking) choose(null); MK.clear(); ring.visible = ghostDot.visible = ghostLine.visible = false; info(item);
+  const bb = new THREE.Box3().setFromObject(item.root), c = bb.getCenter(new THREE.Vector3()), r = Math.max(0.12, bb.getSize(new THREE.Vector3()).length() / 2);
+  if (!close) close = { xr: XR }; close.item = item;
+  Object.assign(ORBIT, { minDistance: 0.06, maxDistance: 5, maxPolarAngle: Math.PI, minPolarAngle: 0, enablePan: true, zoomSpeed: 1.3 }); ORBIT.enabled = true; ORBIT.target.copy(c);
+  const dir = new THREE.Vector3(me.x - c.x, 0, me.z - c.z); if (dir.lengthSq() < 1e-4) dir.set(1, 0, 1); dir.normalize();
+  const n = item.slot.n, d = r * 2.4 + 0.2;
+  if (n.y < -0.5) cam.position.set(c.x + dir.x * d * 0.8, c.y - d * 0.6, c.z + dir.z * d * 0.8);          // ceiling pieces: from below, at an angle
+  else if (Math.abs(n.y) < 0.5) cam.position.set(c.x + n.x * d + dir.x * 0.2, c.y + 0.1, c.z + n.z * d + dir.z * 0.2);   // wall pieces: from the front
+  else cam.position.set(c.x + dir.x * d, c.y + d * 0.5, c.z + dir.z * d);                                    // floor and garden: from the side, a little above
+  cam.near = 0.005; cam.updateProjectionMatrix(); ORBIT.update();
+  assignLights(); xray(true); $('#back').hidden = false; document.body.classList.add('close'); hint(); $('#hint').style.opacity = 0.9;
+}
+function exitClose() { if (!close) return; setTimeout(assignLights, 0); ORBIT.enabled = false; cam.near = 0.03; cam.updateProjectionMatrix(); xray(close.xr); close = null; $('#back').hidden = true; document.body.classList.remove('close'); hint(); }
 const VIEWS = [
   ['gate', T('Front garden', 'الحديقة الأمامية'), [0, 12.8], [0, 2.2, -2]],
   ['porch', T('Facade & entrance', 'الواجهة والمدخل'), [0.6, 6.2], [0, 2.0, 0]],
@@ -115,7 +132,7 @@ const VIEWS = [
   ['bath', T('Bathroom', 'الحمّام'), [4.6, -7.7], [3.5, 1.4, -11]],
   ['back', T('Back garden & pool', 'الحديقة الخلفية والمسبح'), [-0.4, -13.6], [-5, 0.4, -18]],
 ];
-function goView(k) { const v = VIEWS.find(q => q[0] === k); if (!v) return; if (birds) setBirds(false); routeTo(v[2][0], v[2][1], v[3], true); document.querySelectorAll('#rooms button').forEach(b => b.classList.toggle('on', b.dataset.k === k)); }
+function goView(k) { const v = VIEWS.find(q => q[0] === k); if (!v) return; if (birds) setBirds(false); if (close) exitClose(); routeTo(v[2][0], v[2][1], v[3], true); document.querySelectorAll('#rooms button').forEach(b => b.classList.toggle('on', b.dataset.k === k)); }
 
 // ---------------------------------------------------------------- picking, ghost, markers
 let picking = null; const ray = new THREE.Raycaster(), ptr = new THREE.Vector2();
@@ -153,7 +170,7 @@ function showMarkers() {
 function setRay(e) { const r = cv.getBoundingClientRect(); ptr.set((e.clientX - r.left) / r.width * 2 - 1, -(e.clientY - r.top) / r.height * 2 + 1); ray.setFromCamera(ptr, cam); }
 let hoverSlot = null;
 function onHover(e) {
-  if (birds) return; setRay(e); const h = pick(ray.ray);
+  if (birds) return; if (close) { setRay(e); cv.style.cursor = hitPlaced() ? 'pointer' : 'grab'; return; } setRay(e); const h = pick(ray.ray);
   ring.visible = false; ghostDot.visible = false; ghostLine.visible = false; hoverSlot = null; cv.style.cursor = '';
   if (picking) {
     const s = slotFor(picking[1], h); hoverSlot = s; if (!s) { cv.style.cursor = 'not-allowed'; return; }
@@ -171,9 +188,10 @@ async function onClick(e) {
   if (birds) { setRay(e); const t = (0.0 - ray.ray.origin.y) / ray.ray.direction.y; const x = ray.ray.origin.x + ray.ray.direction.x * t, z = ray.ray.origin.z + ray.ray.direction.z * t, r = roomAt(x, z);
     setBirds(false); if (r) { teleport(Math.min(r.x1 - 0.5, Math.max(r.x0 + 0.5, x)), Math.min(r.z1 - 0.5, Math.max(r.z0 + 0.5, z)), me.yaw); } else teleport(x, z, me.yaw); return; }
   setRay(e);
+  if (close) { const it = hitPlaced(); if (it) closeUp(it); return; }
   if (picking) {
     const mk = ray.intersectObjects(MK.children, false)[0]; const s = mk ? mk.object.userData.slot : (onHover(e), hoverSlot);
-    if (!s) return; const c = picking; setStatus(T('Installing…', 'عم يتركّب…')); await install(c, s); setStatus(T('Click another point to add one more, or pick another piece', 'اكبس نقطة تانية لتزيد وحدة، أو اختار قطعة تانية')); showMarkers(); return;
+    if (!s) return; const c = picking; setStatus(T('Installing…', 'عم يتركّب…')); await install(c, s); if (picking === c && !close) { setStatus(T('Click another point to add one more, or pick another piece', 'اكبس نقطة تانية لتزيد وحدة، أو اختار قطعة تانية')); showMarkers(); } else setStatus(''); return;
   }
   const sw = hitSwitch(); if (sw) { const on = toggleRoom(sw); setStatus(on ? T('Lights on', 'الضو شغّال') : T('Lights off', 'الضو مطفي')); setTimeout(() => setStatus(''), 1400); return; }
   const it = hitPlaced(); if (it) { info(it); return; }
@@ -210,9 +228,9 @@ function info(item) {
     floor: T('Plug and socket', 'فيش وبريزة'), facade: T('Underground cable in conduit, up inside the facade to the switch', 'كابل تحت الأرض بقسطل، وطالع جوّا الواجهة للسويتش'), wallOut: T('220 V inside the wall', '220 جوّا الحيط'), garden: T('Underground cable in conduit to the facade switch', 'كابل تحت الأرض بقسطل لسويتش الواجهة') }[item.type];
   el.innerHTML = `<button class="x" title="close">×</button><div class="k">${K[item.type]}</div><h3>${nameOf(item.s)}</h3>${p && p.code ? `<div class="code">${p.code}</div>` : ''}
     <p class="how">${H[item.type]}</p>${rows ? `<table>${rows}</table>` : `<p class="na">${T('Full data sheet on request', 'الداتا شيت الكاملة عند الطلب')}</p>`}<div class="dim"><label>${T('Brightness', 'قوّة الضو')} <b>${Math.round(dimOf(item) * 100)}%</b></label><input type="range" min="0" max="100" step="5" value="${Math.round(dimOf(item) * 100)}"></div><p class="gear"><b>${T('Installation', 'التمديد')}:</b> ${gear}</p>
-    <div class="act">${p ? `<a href="#" data-open="${p.id}">${T('Open the product', 'افتح المنتج')}</a>` : ''}<button data-wire>${T('Show the wiring', 'ورجيني التمديد')}</button><button data-rm>${T('Remove', 'شيل')}</button></div>`;
+    <div class="act">${p ? `<a href="#" data-open="${p.id}">${T('Open the product', 'افتح المنتج')}</a>` : ''}<button data-zoom>${T('Close-up', 'زوم عالتفصيلة')}</button><button data-wire>${T('Wiring', 'التمديد')}</button><button data-rm>${T('Remove', 'شيل')}</button></div>`;
   el.classList.add('on'); el.querySelector('.x').onclick = () => info(null); el.querySelector('[data-rm]').onclick = () => { remove(item); info(null); };
-  el.querySelector('[data-wire]').onclick = () => xray(true);
+  el.querySelector('[data-wire]').onclick = () => xray(true); el.querySelector('[data-zoom]').onclick = () => closeUp(item);
   { const r = el.querySelector('.dim input'), b = el.querySelector('.dim b'); r.oninput = () => { item.dim = r.value / 100; b.textContent = r.value + '%'; assignLights(); }; }
   const o = el.querySelector('[data-open]'); if (o) o.onclick = ev => { ev.preventDefault(); try { parent.location.hash = '#/p/' + encodeURIComponent(o.dataset.open); } catch (x) {} };
 }
@@ -248,7 +266,7 @@ $('#tabP').onclick = () => { $('#tabP').classList.add('on'); $('#tabF').classLis
 $('#tabF').onclick = () => { $('#tabF').classList.add('on'); $('#tabP').classList.remove('on'); $('#pal').hidden = true; $('#fin').hidden = false; finishes(); };
 $('#toggle').onclick = () => $('#side').classList.toggle('open');
 $('#note').textContent = T('Real ARCHIC pieces, each from its own 3D model. The light is illustrative.', 'قطع ARCHIC حقيقية، كل وحدة من موديل الـ 3D تبعها. الضو توضيحي.');
-function hint() { $('#hint').innerHTML = birds ? T('Drag to turn · scroll to zoom · click a room to walk in', 'اسحب لتلفّ · مرّر لتقرّب · اكبس على غرفة لتفوت')
+function hint() { $('#hint').innerHTML = close ? (MOBILE ? T('Drag to turn around it · pinch to zoom · two fingers to move', 'اسحب لتلفّ حواليها · قرّب بإصبعين · إصبعين لتحرّك') : T('Drag to turn around it · scroll to zoom in · right-drag to move · Esc to go back', 'اسحب لتلفّ حواليها · مرّر لتقرّب · كليك يمين واسحب لتحرّك · Esc للرجوع')) : birds ? T('Drag to turn · scroll to zoom · click a room to walk in', 'اسحب لتلفّ · مرّر لتقرّب · اكبس على غرفة لتفوت')
   : MOBILE ? T('Left stick to walk · drag to look · tap the floor to go there', 'الجويستيك للمشي · اسحب لتطلّع · اكبس عالأرض لتروح') : T('W A S D or arrows to walk · drag to look · click the floor to go there · Shift to run', 'W A S D أو الأسهم للمشي · اسحب لتطلّع · اكبس عالأرض لتروح · Shift للركض'); }
 hint(); setTimeout(() => { $('#hint').style.transition = 'opacity .8s'; $('#hint').style.opacity = 0; }, 12000);
 // touch stick
@@ -261,6 +279,9 @@ hint(); setTimeout(() => { $('#hint').style.transition = 'opacity .8s'; $('#hint
 // ---------------------------------------------------------------- start
 initPlace(S, (ev, item) => { totals(); assignLights(); if (ev === 'done' && !item.quick) info(item); if (ev === 'switch') assignLights(); });
 bindInput(cv, { onClick, onHover });
+cv.addEventListener('dblclick', e => { setRay(e); const it = hitPlaced(); if (it) closeUp(it); });
+addEventListener('keydown', e => { if (e.code === 'Escape') { if (close) exitClose(); else if (picking) choose(null); } });
+$('#back').textContent = T('← Back to walking', '→ رجوع للمشي'); $('#back').onclick = exitClose;
 buildSwitches(S);
 function size() { const w = cv.clientWidth, h = cv.clientHeight; R.setSize(w, h, false); composer.setSize(w, h); cam.aspect = w / h; cam.fov = w < h ? 78 : 66; cam.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
@@ -273,7 +294,8 @@ let last = performance.now(), acc = 0, frames = 0, fpsT = 0, lowQ = false;
 function loop(now) {
   if (!TEST) requestAnimationFrame(loop); const dt = Math.min(0.05, (now - last) / 1000); last = now;
   for (let i = anims.length - 1; i >= 0; i--) { const a = anims[i], k = Math.min(1, (now - a.t0) / a.d); a.f(k); if (k >= 1) { anims.splice(i, 1); a.done(); } }
-  if (birds) ORBIT.update(); else stepWalk(TEST ? 0.05 : dt, cam);
+  if (birds || close) ORBIT.update(); else stepWalk(TEST ? 0.05 : dt, cam);
+  hemi.intensity += ((close ? (NIGHT ? 0.45 : 0.6) : (NIGHT ? 0.03 : 0.25)) - hemi.intensity) * Math.min(1, dt * 4);
   updateAmbient(dt); acc += dt; if (acc > 0.25) { acc = 0; assignLights(); palette(); if (picking) showMarkers(); }
   if (picking) { const k = 0.75 + 0.25 * Math.sin(now / 160); MK.children.forEach(m => m.material.opacity = k); }
   // keep the frame rate: if it stays low, drop the AO quality and pixel ratio once
@@ -302,4 +324,4 @@ window.__demo = async () => {
 };
 window.__sim = (n = 1) => { for (let i = 0; i < n; i++) stepWalk(0.05, cam); return [me.x, me.z, !!me.route]; };
 window.__frame = (n = 1) => { assignLights(); palette(); for (let i = 0; i < n; i++) loop(performance.now()); return true; };
-window.__planner = { install: async (s, kind, h) => install(CAT.find(c => c[0] === s), slotFor(kind, h)), placed: () => placed, me, teleport, goView, setNight: v => { NIGHT = v; applyTime(); }, xray, setBirds, pick, slotFor, routeTo, R };
+window.__planner = { cam, ORBIT, closeUp, exitClose, install: async (s, kind, h) => install(CAT.find(c => c[0] === s), slotFor(kind, h)), placed: () => placed, me, teleport, goView, setNight: v => { NIGHT = v; applyTime(); }, xray, setBirds, pick, slotFor, routeTo, R };

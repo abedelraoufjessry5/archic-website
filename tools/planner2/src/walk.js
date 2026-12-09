@@ -73,7 +73,7 @@ export function bindInput(dom, { onClick, onHover }) {
     else onHover(e);
   });
   dom.addEventListener('pointerup', e => { if (drag && !drag.moved && performance.now() - drag.t < 600) onClick(e); drag = null; });
-  dom.addEventListener('wheel', e => { e.preventDefault(); stop(); const f = -Math.sign(e.deltaY) * 4.2; me.vx += -Math.sin(me.yaw) * f; me.vz += -Math.cos(me.yaw) * f; }, { passive: false });
+  dom.addEventListener('wheel', e => { e.preventDefault(); if (document.body.classList.contains('close')) return; stop(); const f = -Math.sign(e.deltaY) * 4.2; me.vx += -Math.sin(me.yaw) * f; me.vz += -Math.cos(me.yaw) * f; }, { passive: false });
 }
 export const stick = { x: 0, y: 0 };      // touch joystick, -1..1
 
