@@ -24,6 +24,7 @@ const clamp01 = (t) => Math.max(0, Math.min(1, t));
 
 export function mount(el, opts = {}) {
   const AR = opts.lang === 'ar';
+  const RTL = !!opts.rtl, SGN = RTL ? -1 : 1;     // text on the right: the scene sits on the left, mirrored
   const info = opts.info || {};               // code -> { id, label, kind }
   const base = opts.base || '/3d/';
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -48,7 +49,7 @@ export function mount(el, opts = {}) {
   const fill = new THREE.DirectionalLight(0x9a9ab4, 1.4); fill.position.set(1.2, -2.2, 3.0); scene.add(fill);
 
   const camera = new THREE.PerspectiveCamera(34, 1, 0.05, 30);
-  const target = new THREE.Vector3(0.52, 2.4, -0.05);
+  const target = new THREE.Vector3(0.52 * SGN, 2.4, -0.05);
 
   // ---------- room: ceiling with a recessed track slot, the wall behind, a floor ----------
   const mCeil = new THREE.MeshStandardMaterial({ color: 0x4a4a52, roughness: 0.9 });
@@ -170,7 +171,7 @@ export function mount(el, opts = {}) {
   });
 
   // ---------- camera: slow drift, drag to look around ----------
-  let az0 = 0.42, dragAz = 0, dragEl = 0, drag = null;
+  let az0 = 0.42 * SGN, dragAz = 0, dragEl = 0, drag = null;
   el.addEventListener('pointerdown', (e) => { if (e.target.closest('.s3-ui,.s3-tag')) return; drag = { x: e.clientX, y: e.clientY, a: dragAz, b: dragEl }; el.setPointerCapture(e.pointerId); el.classList.add('grab'); });
   el.addEventListener('pointermove', (e) => { if (!drag) return; dragAz = Math.max(-0.75, Math.min(0.75, drag.a - (e.clientX - drag.x) * 0.005)); dragEl = Math.max(-0.12, Math.min(0.2, drag.b + (e.clientY - drag.y) * 0.003)); });
   const endDrag = () => { drag = null; el.classList.remove('grab'); };
@@ -220,7 +221,7 @@ export function mount(el, opts = {}) {
     const r = el.getBoundingClientRect(); W = Math.max(1, Math.round(r.width)); Hh = Math.max(1, Math.round(r.height));
     renderer.setSize(W, Hh, false); composer.setSize(W, Hh); bloom.setSize(W, Hh);
     camera.aspect = W / Hh; camera.updateProjectionMatrix();
-    camera.setViewOffset(W, Hh, small ? 0 : -W * 0.11, 0, W, Hh);
+    camera.setViewOffset(W, Hh, small ? 0 : -W * 0.11 * SGN, 0, W, Hh);
   }
   const ro = new ResizeObserver(resize); ro.observe(el); resize();
 

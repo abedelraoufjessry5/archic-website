@@ -269,12 +269,14 @@
       ".si-hero:after{content:'';position:absolute;inset:auto -10% -40% 40%;height:70%;background:radial-gradient(closest-side,rgba(247,148,29,.22),transparent);pointer-events:none}" +
       ".si-hero>.wrap{position:relative;z-index:2;pointer-events:none}.si-hero>.wrap>*{pointer-events:auto}" +
       ".si-stage{position:absolute;inset:0 0 0 36%;z-index:1;opacity:0;transition:opacity 1.4s ease;touch-action:pan-y;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%);mask-image:linear-gradient(90deg,transparent,#000 14%)}.si-stage.ready{opacity:1}.si-stage.grab{cursor:grabbing}" +
+      "[dir=rtl] .si-stage{inset:0 36% 0 0;-webkit-mask-image:linear-gradient(270deg,transparent,#000 14%);mask-image:linear-gradient(270deg,transparent,#000 14%)}[dir=rtl] .si-hero .wm{text-align:right}[dir=rtl] .s3-ui{right:auto;left:18px}" +
+      "@media (max-width:1240px) and (min-width:901px){.si-stage{inset:0 0 0 46%}[dir=rtl] .si-stage{inset:0 46% 0 0}}" +
       ".si-stage canvas{width:100%!important;height:100%!important;display:block}.s3-ui{position:absolute;right:18px;bottom:18px;display:flex;gap:8px;z-index:2;flex-wrap:wrap;justify-content:flex-end}" +
       ".s3-seg{display:flex;background:rgba(255,255,255,.09);border-radius:999px;padding:3px}.s3-seg button,.s3-re{border:0;background:none;color:#fff;font:500 12.5px/1 inherit;padding:8px 12px;border-radius:999px;cursor:pointer;opacity:.78}" +
       ".s3-seg button.on{background:#fff;color:#14141a;opacity:1}.s3-re{background:rgba(255,255,255,.09);opacity:1;display:grid;place-items:center;width:34px;height:34px;padding:0}.s3-re:hover,.s3-seg button:hover{opacity:1}" +
       ".s3-tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}.s3-tag{position:absolute;left:0;top:0;pointer-events:auto;display:flex;gap:6px;align-items:center;white-space:nowrap;font-size:11px;color:#fff;background:rgba(17,17,20,.74);border:1px solid rgba(255,255,255,.14);padding:4px 9px;border-radius:999px;transition:opacity .35s;opacity:0}" +
       ".s3-tag b{font:600 11px 'Roboto Mono',monospace;color:#f7941d}.s3-tag:hover{border-color:#f7941d}" +
-      "@media (max-width:900px){.si-stage{position:relative;inset:auto;height:360px;margin-top:18px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent)}.s3-ui{right:10px;bottom:10px}.s3-tag span{display:none}}" +
+      "@media (max-width:900px){.si-stage,[dir=rtl] .si-stage{position:relative;inset:auto;height:360px;margin-top:18px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent)}.s3-ui{right:10px;bottom:10px}.s3-tag span{display:none}}" +
       ".si-hero .wm{font:600 clamp(80px,14vw,190px)/.82 Outfit,system-ui,sans-serif;letter-spacing:-.045em;margin:10px 0 18px}.si-hero .wm i{font-style:normal;color:#f7941d}" +
       ".si-hero h1{font-size:clamp(24px,3vw,36px);margin:0 0 12px;font-weight:600}.si-hero p{max-width:620px;opacity:.78;margin:0 0 26px;font-size:17px;line-height:1.6}" +
       ".si-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,4vw,54px);margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}.si-stats b{display:block;font:600 clamp(28px,3.4vw,40px)/1 Outfit,system-ui;color:#fff}.si-stats span{font-size:13px;opacity:.65;letter-spacing:.04em}" +
@@ -323,7 +325,7 @@
     var el = document.querySelector("[data-si-stage]"); if (!el || el.getAttribute("data-on")) return; el.setAttribute("data-on", "1");
     try { var c = document.createElement("canvas"); if (!(c.getContext("webgl2") || c.getContext("webgl"))) { el.remove(); return; } } catch (e) { el.remove(); return; }
     var info = {}; all.forEach(function (p) { info[p.code || p.id] = { id: p.id, label: (p.sp && p.sp.power) || "", kind: p.g || "" }; });
-    var go = function () { import("/3d/simon-hero.js?v=1").then(function (m) { if (el.isConnected) stage3d = { el: el, api: m.mount(el, { info: info, lang: AR() ? "ar" : "en", base: "/3d/", sys: siSel === "SMU" ? "SMU" : "SM" }) }; }).catch(function () { el.remove(); }); };
+    var go = function () { import("/3d/simon-hero.js?v=2").then(function (m) { if (el.isConnected) stage3d = { el: el, api: m.mount(el, { info: info, lang: AR() ? "ar" : "en", rtl: AR(), base: "/3d/", sys: siSel === "SMU" ? "SMU" : "SM" }) }; }).catch(function () { el.remove(); }); };
     if (document.readyState === "complete") setTimeout(go, 150); else addEventListener("load", function () { setTimeout(go, 150); }, { once: true });
   }
   function drawSimon() {
