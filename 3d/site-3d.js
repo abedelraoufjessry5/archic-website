@@ -162,7 +162,26 @@
   // ARCHI WAY colours as Zoho names them: "Dark grey" is "Grey"
   function wayGrey() { var F = window.ARCHIC_DATA && window.ARCHIC_DATA.fams; if (F && F.AWDG && F.AWDG.n && F.AWDG.n.en !== "Grey") F.AWDG.n = { en: "Grey", ar: "رمادي" };
     if (!/^#\/archi-way/.test(location.hash)) return; var b = document.querySelectorAll("#main button, #main .chip, #main a"); for (var i = 0; i < b.length; i++) { var n = b[i].firstChild; if (n && n.nodeType === 3 && /^\s*Dark grey\s*$/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace("Dark grey", "Grey"); if (n && n.nodeType === 3 && /^\s*رمادي غامق\s*$/.test(n.nodeValue)) n.nodeValue = n.nodeValue.replace("رمادي غامق", "رمادي"); } }
-  function tick() { swap(); hero(); navItem(); navTrim(); storePage(); storeRow(); eager(); wayGrey(); }
+  // 3D Planner: a page in the top bar, right after Tools — the ARCHIC house, where each real piece is installed in its own place
+  function navPlanner() {
+    document.querySelectorAll('a[href="#/tools"]').forEach(function (a) {
+      var box = a.closest(".ni") || a.closest("li") || a; if (!box || !box.parentNode || box.parentNode.querySelector("[data-planner-nav]")) return;
+      var n = box.cloneNode(true); n.setAttribute("data-planner-nav", "1"); var l = n.matches("a") ? n : n.querySelector("a");
+      l.setAttribute("href", "#/planner"); l.setAttribute("data-nav", "planner"); l.classList.remove("on"); l.textContent = T("3D Planner", "مخطّط 3D");
+      if (/^#\/planner/.test(location.hash)) l.classList.add("on");
+      box.parentNode.insertBefore(n, box.nextSibling);
+    });
+  }
+  function plannerPage() {
+    var on = /^#\/planner/.test(location.hash); document.body.classList.toggle("pl-on", on);
+    if (!document.getElementById("pl-css")) { var c = document.createElement("style"); c.id = "pl-css"; c.textContent = "body.pl-on #wa,body.pl-on .ab-launch,body.pl-on .ab-teaser{display:none!important}body.pl-on footer{display:none}"; document.head.appendChild(c); }
+    if (!on) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-planner]")) return;
+    var bar = document.querySelector(".bar"), top = bar ? Math.round(bar.getBoundingClientRect().bottom) : 75, ar = (document.documentElement.lang || "").indexOf("ar") === 0;
+    document.title = T("3D Planner — ARCHIC", "مخطّط 3D — ARCHIC");
+    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=cc37dc74' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
+    window.scrollTo(0, 0);
+  }
+  function tick() { swap(); hero(); navItem(); navPlanner(); navTrim(); storePage(); plannerPage(); storeRow(); eager(); wayGrey(); }
   var t = null;
   new MutationObserver(function () { if (t) return; t = setTimeout(function () { t = null; tick(); }, 60); })
     .observe(document.documentElement, { childList: true, subtree: true });
