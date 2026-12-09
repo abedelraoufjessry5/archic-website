@@ -7,7 +7,7 @@
     /* real product photos: the whole piece, on a light studio backdrop */
     'img[src^="/3d/real/"]{object-fit:contain!important;background:#f3f2ef;padding:5%;box-sizing:border-box}.bgimg img[src^="/3d/real/"]{object-position:center;padding:4% 3% 4% 50%}' +
     'img[src^="/3d/real/simon/"]{padding:0!important;background:#111116!important;object-fit:cover!important}' +
-    '.pwell.rvw{background:#f3f2ef}.rv{position:relative;display:flex;flex-direction:column;width:100%;height:100%;min-height:420px;border-radius:inherit;overflow:hidden;background:#f3f2ef}' +
+    '.pwell.rvw{background:#f3f2ef}.rpv{position:relative;display:flex;flex-direction:column;width:100%;height:100%;min-height:420px;border-radius:inherit;overflow:hidden;background:#f3f2ef}' +
     '.rv-tabs{position:absolute;top:12px;inset-inline-start:12px;z-index:3;display:flex;gap:4px;background:rgba(255,255,255,.85);border-radius:999px;padding:4px;box-shadow:0 2px 10px rgba(31,30,81,.1)}' +
     '.rv-tabs button{border:0;background:none;border-radius:999px;padding:7px 14px;font:inherit;font-size:13px;font-weight:600;color:#1f1e51;cursor:pointer}.rv-tabs button.on{background:#1f1e51;color:#fff}' +
     '.rv-stage{position:relative;flex:1;min-height:360px;cursor:grab;touch-action:pan-y;user-select:none}.rv-stage.drag{cursor:grabbing}' +
@@ -15,7 +15,7 @@
     '.rv-badge{position:absolute;bottom:10px;inset-inline-end:12px;font-size:11.5px;font-weight:600;color:#1f1e51;background:rgba(255,255,255,.8);border-radius:999px;padding:5px 11px}' +
     '.rv-ctl{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 14px 14px}.rv-ctl input{flex:1 1 100%;accent-color:#f7941d}' +
     '.rv-ctl button{border:1px solid rgba(31,30,81,.18);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:12.5px;cursor:pointer;color:#1f1e51}.rv-ctl button.on{background:#1f1e51;color:#fff;border-color:#1f1e51}.rv-ctl [data-rvplay]{margin-inline-start:auto;color:#f7941d;font-weight:700}' +
-    '.rv-3d{flex:1;display:none}.rv.is3d .rv-3d{display:block}.rv.is3d .rv-stage,.rv.is3d .rv-ctl{display:none}.rv-3d iframe{display:block;width:100%;height:100%;min-height:420px;border:0;background:#1F214A}';
+    '.rv-3d{flex:1;display:none}.rpv.is3d .rv-3d{display:block}.rpv.is3d .rv-stage,.rpv.is3d .rv-ctl{display:none}.rv-3d iframe{display:block;width:100%;height:100%;min-height:420px;border:0;background:#1F214A}';
   (document.head || document.documentElement).appendChild(st);
   function current() {
     var m = /^#\/p\/([^?]+)/.exec(location.hash); if (!m) return null;
@@ -47,7 +47,7 @@
     var t = function (en, a) { return ar ? a : en; }, n = Math.min(+p.real || 1, 3), base = "/3d/real/" + encodeURIComponent(p.m3d) + "/";
     var names = [t("Front", "قدّام"), t("Angle", "مايل"), t("Side", "جنب")], im = "", bt = "";
     for (var i = 0; i < n; i++) { im += '<img src="' + base + (i + 1) + '.webp" alt="" draggable="false"' + (i ? ' loading="lazy"' : ' class="on"') + ">"; bt += '<button type="button" data-rvv="' + i + '"' + (i ? "" : ' class="on"') + ">" + names[i] + "</button>"; }
-    return '<div class="rv" data-rv="' + n + '" data-m3d="' + esc(p.m3d) + '"><div class="rv-tabs"><button type="button" class="on" data-rvt="real">' + t("Real photos", "صور حقيقية") + '</button><button type="button" data-rvt="3d">3D</button></div>' +
+    return '<div class="rpv" data-rv="' + n + '" data-m3d="' + esc(p.m3d) + '"><div class="rv-tabs"><button type="button" class="on" data-rvt="real">' + t("Real photos", "صور حقيقية") + '</button><button type="button" data-rvt="3d">3D</button></div>' +
       '<div class="rv-stage">' + im + '<span class="rv-badge">' + t("Real photos, not a render", "صور حقيقية، مش رسم") + "</span></div>" +
       (n > 1 ? '<div class="rv-ctl"><input type="range" min="0" max="' + (n - 1) * 100 + '" value="0" step="1" data-rvr aria-label="' + t("Turn", "لفّ") + '">' + bt + '<button type="button" data-rvplay>▶ ' + t("Full turn", "لفّة كاملة") + "</button></div>" : "") +
       '<div class="rv-3d"></div></div>';
@@ -64,8 +64,8 @@
     (function step(now) { if (me !== rv._a) return; var k = Math.min(1, (now - t0) / ms), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2; rvSet(rv, from + (to - from) * e); if (k < 1) requestAnimationFrame(step); })(t0);
   }
   document.addEventListener("click", function (e) {
-    var b = e.target.closest && e.target.closest(".rv [data-rvt], .rv [data-rvv], .rv [data-rvplay]"); if (!b) return;
-    var rv = b.closest(".rv");
+    var b = e.target.closest && e.target.closest(".rpv [data-rvt], .rpv [data-rvv], .rpv [data-rvplay]"); if (!b) return;
+    var rv = b.closest(".rpv");
     if (b.hasAttribute("data-rvt")) {
       var is3 = b.getAttribute("data-rvt") === "3d"; rv.classList.toggle("is3d", is3);
       rv.querySelectorAll("[data-rvt]").forEach(function (x) { x.classList.toggle("on", x === b); });
@@ -77,9 +77,9 @@
     var max = (+rv.getAttribute("data-rv") - 1) * 100; rvSet(rv, 0); rvGo(rv, max, 1300 * (max / 100));
     setTimeout(function () { if (!rv.classList.contains("is3d")) rvGo(rv, 0, 1300 * (max / 100)); }, 1300 * (max / 100) + 500);
   });
-  document.addEventListener("input", function (e) { var r = e.target.closest && e.target.closest(".rv [data-rvr]"); if (r) { var rv = r.closest(".rv"); rv._a = (rv._a || 0) + 1; rvSet(rv, +r.value); } });
+  document.addEventListener("input", function (e) { var r = e.target.closest && e.target.closest(".rpv [data-rvr]"); if (r) { var rv = r.closest(".rpv"); rv._a = (rv._a || 0) + 1; rvSet(rv, +r.value); } });
   document.addEventListener("pointerdown", function (e) {
-    var st = e.target.closest && e.target.closest(".rv-stage"); if (!st) return; var rv = st.closest(".rv"); if (+rv.getAttribute("data-rv") < 2) return;
+    var st = e.target.closest && e.target.closest(".rv-stage"); if (!st) return; var rv = st.closest(".rpv"); if (+rv.getAttribute("data-rv") < 2) return;
     var x0 = e.clientX, v0 = rv._v || 0, w = st.clientWidth || 600, rtl = getComputedStyle(st).direction === "rtl"; rv._a = (rv._a || 0) + 1; st.classList.add("drag");
     var mv = function (ev) { var dx = (ev.clientX - x0) * (rtl ? 1 : -1); rvSet(rv, v0 + dx / w * 260); };
     var up = function () { st.classList.remove("drag"); removeEventListener("pointermove", mv); removeEventListener("pointerup", up); removeEventListener("pointercancel", up); rvGo(rv, Math.round((rv._v || 0) / 100) * 100, 250); };
@@ -388,7 +388,7 @@
     var el = document.querySelector("[data-si-stage]"); if (!el || el.getAttribute("data-on")) return; el.setAttribute("data-on", "1");
     try { var c = document.createElement("canvas"); if (!(c.getContext("webgl2") || c.getContext("webgl"))) { el.remove(); return; } } catch (e) { el.remove(); return; }
     var info = {}; all.forEach(function (p) { info[p.code || p.id] = { id: p.id, label: (p.sp && p.sp.power) || "", kind: p.g || "" }; });
-    var go = function () { import("/3d/simon-hero.js?v=3").then(function (m) { if (el.isConnected) stage3d = { el: el, api: m.mount(el, { info: info, lang: AR() ? "ar" : "en", rtl: AR(), base: "/3d/", sys: siSel === "SMU" ? "SMU" : "SM" }) }; }).catch(function () { el.remove(); }); };
+    var go = function () { import("/3d/simon-hero.js?v=4").then(function (m) { if (el.isConnected) stage3d = { el: el, api: m.mount(el, { info: info, lang: AR() ? "ar" : "en", rtl: AR(), base: "/3d/", sys: siSel === "SMU" ? "SMU" : "SM" }) }; }).catch(function () { el.remove(); }); };
     if (document.readyState === "complete") setTimeout(go, 150); else addEventListener("load", function () { setTimeout(go, 150); }, { once: true });
   }
   function drawSimon() {

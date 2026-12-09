@@ -11,9 +11,14 @@ import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment
 const H = 2.7;            // ceiling height (m)
 const WALL_Z = -0.24;     // the wall behind the track
 const GAP = 0.15;         // space between pieces on the track
+// each opening shows a fresh mix: every slot draws one real Simon piece of the same kind and about the same length,
+// so the row always fits (longest mix about as long as the first set); `codes` is the fallback if a model fails to load
+const SPOT_U = ['SMU12B', 'SMU53B', 'SMU54B', 'SMU13B', 'SMU14B', 'SMU15B', 'SMU16B', 'SMU17B'];
 const SETS = {
-  SM: { w: 0.024, codes: ['SM142', 'SM160', 'SM152', 'SM170', 'SM159', 'SM141'], ctrl: 'SM180' },   // SM180: Simon Classic smart knob
-  SMU: { w: 0.034, codes: ['SMU20B', 'SMU53B', 'SMU21B', 'SMU18GR', 'SMU53B', 'SMU9B'] },
+  SM: { w: 0.024, codes: ['SM142', 'SM160', 'SM152', 'SM170', 'SM159', 'SM141'], ctrl: 'SM180',   // SM180: Simon Classic smart knob
+    pools: [['SM142', 'SM144', 'SM145', 'SM141', 'SM150'], ['SM158', 'SM159', 'SM160'], ['SM151', 'SM152', 'SM153', 'SM154', 'SM156', 'SM157'], ['SM170', 'SM139'], ['SM158', 'SM159', 'SM160'], ['SM141', 'SM145', 'SM150']] },
+  SMU: { w: 0.034, codes: ['SMU20B', 'SMU53B', 'SMU21B', 'SMU18GR', 'SMU53B', 'SMU9B'],
+    pools: [['SMU20B', 'SMU9B'], SPOT_U, ['SMU21B', 'SMU10B', 'SMU11B'], ['SMU18GR', 'SMU27B', 'SMU22B'], SPOT_U, ['SMU9B', 'SMU20B']] },
 };
 const CCT = { 3000: new THREE.Color(1.0, 0.70, 0.42), 4000: new THREE.Color(1.0, 0.82, 0.64) };
 const GLOW_MATS = /opal|lens|led|diffuser|emit/i;
@@ -119,11 +124,13 @@ export function mount(el, opts = {}) {
   let main = 1, mainTo = 1, autoAt = 0, manualUntil = 0, pressT = -9;
   let sys = opts.sys === 'SMU' ? 'SMU' : 'SM', cct = 3000, pieces = [], phase = 'idle', phaseT = 0, clock = 0, built = false;
   async function buildSet(which) {
-    const set = SETS[which];
-    const codes = [...new Set(set.codes)];
-    await Promise.all(codes.map(async (c) => { if (!rigs[c]) rigs[c] = await rigOf(c); await loadCode(c); }));
+    const set = SETS[which], used = new Set();
+    const pick = set.pools.map((pool, i) => { const ok = pool.filter((c) => !Object.keys(info).length || info[c]); const free = ok.filter((c) => !used.has(c)), from = free.length ? free : ok.length ? ok : [set.codes[i]];
+      const c = from[Math.floor(Math.random() * from.length)]; used.add(c); return c; });
+    const got = await Promise.all(pick.map(async (c, i) => { try { if (!rigs[c]) rigs[c] = await rigOf(c); return [c, await loadCode(c)]; }
+      catch (e) { const d = set.codes[i]; if (!rigs[d]) rigs[d] = await rigOf(d); return [d, await loadCode(d)]; } }));
     const list = [];
-    for (const c of set.codes) list.push(makePiece(c, await loadCode(c), rigs[c] || {}));
+    for (const [c, src] of got) list.push(makePiece(c, src, rigs[c] || {}));
     const total = list.reduce((a, p) => a + p.width, 0) + GAP * (list.length - 1);
     let x = -total / 2; list.forEach((p, i) => { p.x = x + p.width / 2; x += p.width + GAP; p.t0 = 0.5 + i * 0.62; p.root.position.set(p.x, H, 0); scene.add(p.root); });
     buildCeiling(set.w);
