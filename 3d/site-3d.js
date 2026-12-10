@@ -86,13 +86,14 @@
     addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
   });
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "b5e23ee9", chic: "0f9be975" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "6c20464f", chic: "0f9be975" };
   // warm the hero while the splash plays, so the scene is ready the moment the page shows
   var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642"],
     chic: ["B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold", "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires", "B4_CM135G_gold-16-head-curved-arm-pendant"] };
   (function () {
     var m = /^#\/(archi|chic)\b/.exec(location.hash); if (!m || !window.fetch) return; var k = m[1];
-    ["/3d/hero/" + k + "/" + k + ".js?v=" + HV[k]].concat(HM[k].map(function (n) { return "/3d/hero/models/" + n + ".glb"; }))
+    (k === "archi" ? ["/3d/hero/archi-night/front-" + ((document.documentElement.lang || "ar") !== "en" ? "ar" : "en") + ".webp"] :   // ARCHI: the villa-at-night banner (still images)
+      ["/3d/hero/" + k + "/" + k + ".js?v=" + HV[k]].concat(HM[k].map(function (n) { return "/3d/hero/models/" + n + ".glb"; })))
       .forEach(function (u) { try { fetch(u, { credentials: "same-origin" }).then(function (r) { return r.arrayBuffer(); }).catch(function () {}); } catch (e) {} });
   })();
   function hero() {
@@ -100,7 +101,7 @@
     var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
     bg.setAttribute("data-hero3d", k);
     var ar = (document.documentElement.lang || "ar") !== "en";
-    bg.innerHTML = '<iframe src="/3d/hero/' + k + '/?v=' + HV[k] + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
+    bg.innerHTML = '<iframe src="/3d/hero/' + (k === "archi" ? "archi-night" : k) + '/?v=' + HV[k] + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
       'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
     var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
   }
