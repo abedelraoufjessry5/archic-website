@@ -1,51 +1,342 @@
 {
- "DCH005BK": {"src": "/3d/real/DL005B_01530/1.webp", "real": 3},
- "DCH006BK": {"src": "/3d/real/DL006B_01554/1.webp", "real": 3},
- "SLH003B": {"src": "/3d/real/SF003_01876/1.webp", "real": 2},
- "SLH002B": {"src": "/3d/real/SF002B_01933/1.webp", "real": 3},
- "ARC-006": {"src": "/3d/real/FR041_08467/1.webp", "real": 3},
- "ARC-017": {"src": "/3d/real/08487_white-drum-frame-swivel-black-cone-orange-clips/1.webp", "real": 3},
- "ARC-022": {"src": "/3d/real/FR056_08492/1.webp", "real": 3},
- "ARC-035": {"src": "/3d/real/FR058_08513/1.webp", "real": 2},
- "ARC-061": {"src": "/3d/real/FR041_08567/1.webp", "real": 2},
- "ARC-065": {"src": "/3d/real/08578_twin-white-oval-frame-raised-black-cones-black-clips/1.webp", "real": 3},
- "ARC-110": {"src": "/3d/real/01796_black-cylinder-spot-purple-chrome-cup-cob-slotted-back/1.webp", "real": 3},
- "ARC-123": {"src": "/3d/real/SF009B_01970/1.webp", "real": 3},
- "ARC-149": {"src": "/3d/real/01659_black-garden-pole-teardrop-loop-head/1.webp", "real": 1},
- "3D-01473": {"src": "/3d/real/01473_gold-hoop-pendant-two-glass-discs/1.webp", "real": 3},
- "3D-01494": {"src": "/3d/real/01494_smoke-glass-flower-wall-cluster-of-3/1.webp", "real": 1},
- "3D-01495": {"src": "/3d/real/01495_charred-wood-log-lamp/1.webp", "real": 3},
- "3D-01498": {"src": "/3d/real/01498_wall-lamp-dark-wood-plank-travertine-disc-brass-pull-chain/1.webp", "real": 2},
- "3D-01855": {"src": "/3d/real/01855_black-round-cob-drum-uv-chrome-reflector/1.webp", "real": 2},
- "3D-02006": {"src": "/3d/real/02006_black-cylinder-spot-purple-chrome-cup-cob-plain-back/1.webp", "real": 3},
- "3D-02013": {"src": "/3d/real/02013_black-tall-cylinder-spot-purple-chrome-cup-cob/1.webp", "real": 1},
- "3D-08563": {"src": "/3d/real/08563_white-round-stepped-baffle-frame-wire-clips/1.webp", "real": 3},
- "3D-08597": {"src": "/3d/real/08597_black-round-deep-cone-frame-wire-clips/1.webp", "real": 3},
- "3D-39": {"src": "/3d/real/B3_39_grey-fluted-3-ring-led-pendant/1.webp", "real": 1},
- "3D-41": {"src": "/3d/real/B3_41_white-fluted-single-ring-led-pendant/1.webp", "real": 1},
- "3D-42": {"src": "/3d/real/B3_42_dark-grey-fluted-2-ring-led-pendant/1.webp", "real": 1},
- "3D-CM037B": {"src": "/3d/real/B4_CM037B_ring-pendant-d80-three-spots-black/1.webp", "real": 1},
- "3D-CM038B": {"src": "/3d/real/B4_CM038B_wall-lamp-led-bar-spot-40-black/1.webp", "real": 1},
- "3D-CM040G": {"src": "/3d/real/B4_CM040G_gold-ring-pendant-40-spot-stubs/1.webp", "real": 1},
- "3D-CM049G": {"src": "/3d/real/B4_CM049G_free-curve-loop-pendant-small-gold/1.webp", "real": 1},
- "3D-CM050G": {"src": "/3d/real/B4_CM050G_free-curve-loop-pendant-medium-gold/1.webp", "real": 1},
- "3D-CM051G": {"src": "/3d/real/B4_CM051G_free-curve-loop-pendant-large-gold/1.webp", "real": 1},
- "3D-CM126B": {"src": "/3d/real/B4_CM126B_wavy-ring-crystal-fringe-pendant-d60-black/1.webp", "real": 1},
- "3D-CM126G": {"src": "/3d/real/B4_CM126G_wavy-ring-crystal-fringe-pendant-d60-gold/1.webp", "real": 1},
- "3D-CM128B": {"src": "/3d/real/B4_CM128B_s-wave-crystal-fringe-pendant-120-black/1.webp", "real": 1},
- "3D-CM128G": {"src": "/3d/real/B4_CM128G_s-wave-crystal-fringe-pendant-120-gold/1.webp", "real": 1},
- "3D-CM129G": {"src": "/3d/real/B4_CM129G_wave-crystal-fringe-wall-lamp-40-gold/1.webp", "real": 1},
- "3D-CM132B": {"src": "/3d/real/B4_CM132B_black-linear-pendant-7-clear-heads-1200/1.webp", "real": 1},
- "3D-CM133B": {"src": "/3d/real/B4_CM133B_black-ring-pendant-10-clear-heads-d850/1.webp", "real": 1},
- "3D-CM134B": {"src": "/3d/real/B4_CM134B_black-wall-lamp-2-clear-heads/1.webp", "real": 1},
- "3D-PS001": {"src": "/3d/real/PS001_01873/1.webp", "real": 2},
- "3D-PS002": {"src": "/3d/real/PS002_01602/1.webp", "real": 3},
- "3D-PS003": {"src": "/3d/real/PS003_01870/1.webp", "real": 2},
- "3D-PS004": {"src": "/3d/real/PS004_01583/1.webp", "real": 3},
- "3D-PS008": {"src": "/3d/real/PS008_01883/1.webp", "real": 3},
- "3D-02095": {"src": "/3d/real/02095_black-magnetic-track-grille-bar-5-cell/1.webp", "real": 3},
- "3D-02112": {"src": "/3d/real/02112_black-magnetic-track-linear-head-opal-strip-deep/1.webp", "real": 3},
- "3D-02116": {"src": "/3d/real/02116_black-square-feeder-box-with-end-cap/1.webp", "real": 3},
- "3D-02121": {"src": "/3d/real/02121_black-magnetic-track-4-tube-spot-bar/1.webp", "real": 3},
- "3D-02154": {"src": "/3d/real/02154_black-magnetic-track-grille-bar-12-round-cells/1.webp", "real": 3}
+ "DCH005BK": {
+  "src": "/3d/real/DL005B_01530/1.webp",
+  "real": 3
+ },
+ "DCH006BK": {
+  "src": "/3d/real/DL006B_01554/1.webp",
+  "real": 3
+ },
+ "SLH003B": {
+  "src": "/3d/real/SF003_01876/1.webp",
+  "real": 2
+ },
+ "SLH002B": {
+  "src": "/3d/real/SF002B_01933/1.webp",
+  "real": 3
+ },
+ "ARC-006": {
+  "src": "/3d/real/FR041_08467/1.webp",
+  "real": 3
+ },
+ "ARC-017": {
+  "src": "/3d/real/08487_white-drum-frame-swivel-black-cone-orange-clips/1.webp",
+  "real": 3
+ },
+ "ARC-022": {
+  "src": "/3d/real/FR056_08492/1.webp",
+  "real": 3
+ },
+ "ARC-035": {
+  "src": "/3d/real/FR058_08513/1.webp",
+  "real": 2
+ },
+ "ARC-061": {
+  "src": "/3d/real/FR041_08567/1.webp",
+  "real": 2
+ },
+ "ARC-065": {
+  "src": "/3d/real/08578_twin-white-oval-frame-raised-black-cones-black-clips/1.webp",
+  "real": 3
+ },
+ "ARC-110": {
+  "src": "/3d/real/01796_black-cylinder-spot-purple-chrome-cup-cob-slotted-back/1.webp",
+  "real": 3
+ },
+ "ARC-123": {
+  "src": "/3d/real/SF009B_01970/1.webp",
+  "real": 3
+ },
+ "ARC-149": {
+  "src": "/3d/real/01659_black-garden-pole-teardrop-loop-head/1.webp",
+  "real": 1
+ },
+ "3D-01473": {
+  "src": "/3d/real/01473_gold-hoop-pendant-two-glass-discs/1.webp",
+  "real": 3
+ },
+ "3D-01494": {
+  "src": "/3d/real/01494_smoke-glass-flower-wall-cluster-of-3/1.webp",
+  "real": 1
+ },
+ "3D-01495": {
+  "src": "/3d/real/01495_charred-wood-log-lamp/1.webp",
+  "real": 3
+ },
+ "3D-01498": {
+  "src": "/3d/real/01498_wall-lamp-dark-wood-plank-travertine-disc-brass-pull-chain/1.webp",
+  "real": 2
+ },
+ "3D-01855": {
+  "src": "/3d/real/01855_black-round-cob-drum-uv-chrome-reflector/1.webp",
+  "real": 2
+ },
+ "3D-02006": {
+  "src": "/3d/real/02006_black-cylinder-spot-purple-chrome-cup-cob-plain-back/1.webp",
+  "real": 3
+ },
+ "3D-02013": {
+  "src": "/3d/real/02013_black-tall-cylinder-spot-purple-chrome-cup-cob/1.webp",
+  "real": 1
+ },
+ "3D-08563": {
+  "src": "/3d/real/08563_white-round-stepped-baffle-frame-wire-clips/1.webp",
+  "real": 3
+ },
+ "3D-08597": {
+  "src": "/3d/real/08597_black-round-deep-cone-frame-wire-clips/1.webp",
+  "real": 3
+ },
+ "3D-39": {
+  "src": "/3d/real/B3_39_grey-fluted-3-ring-led-pendant/1.webp",
+  "real": 1
+ },
+ "3D-41": {
+  "src": "/3d/real/B3_41_white-fluted-single-ring-led-pendant/1.webp",
+  "real": 1
+ },
+ "3D-42": {
+  "src": "/3d/real/B3_42_dark-grey-fluted-2-ring-led-pendant/1.webp",
+  "real": 1
+ },
+ "3D-CM037B": {
+  "src": "/3d/real/B4_CM037B_ring-pendant-d80-three-spots-black/1.webp",
+  "real": 1
+ },
+ "3D-CM038B": {
+  "src": "/3d/real/B4_CM038B_wall-lamp-led-bar-spot-40-black/1.webp",
+  "real": 1
+ },
+ "3D-CM040G": {
+  "src": "/3d/real/B4_CM040G_gold-ring-pendant-40-spot-stubs/1.webp",
+  "real": 1
+ },
+ "3D-CM049G": {
+  "src": "/3d/real/B4_CM049G_free-curve-loop-pendant-small-gold/1.webp",
+  "real": 1
+ },
+ "3D-CM050G": {
+  "src": "/3d/real/B4_CM050G_free-curve-loop-pendant-medium-gold/1.webp",
+  "real": 1
+ },
+ "3D-CM051G": {
+  "src": "/3d/real/B4_CM051G_free-curve-loop-pendant-large-gold/1.webp",
+  "real": 1
+ },
+ "3D-CM126B": {
+  "src": "/3d/real/B4_CM126B_wavy-ring-crystal-fringe-pendant-d60-black/1.webp",
+  "real": 1
+ },
+ "3D-CM126G": {
+  "src": "/3d/real/B4_CM126G_wavy-ring-crystal-fringe-pendant-d60-gold/1.webp",
+  "real": 1
+ },
+ "3D-CM128B": {
+  "src": "/3d/real/B4_CM128B_s-wave-crystal-fringe-pendant-120-black/1.webp",
+  "real": 1
+ },
+ "3D-CM128G": {
+  "src": "/3d/real/B4_CM128G_s-wave-crystal-fringe-pendant-120-gold/1.webp",
+  "real": 1
+ },
+ "3D-CM129G": {
+  "src": "/3d/real/B4_CM129G_wave-crystal-fringe-wall-lamp-40-gold/1.webp",
+  "real": 1
+ },
+ "3D-CM132B": {
+  "src": "/3d/real/B4_CM132B_black-linear-pendant-7-clear-heads-1200/1.webp",
+  "real": 1
+ },
+ "3D-CM133B": {
+  "src": "/3d/real/B4_CM133B_black-ring-pendant-10-clear-heads-d850/1.webp",
+  "real": 1
+ },
+ "3D-CM134B": {
+  "src": "/3d/real/B4_CM134B_black-wall-lamp-2-clear-heads/1.webp",
+  "real": 1
+ },
+ "3D-PS001": {
+  "src": "/3d/real/PS001_01873/1.webp",
+  "real": 2
+ },
+ "3D-PS002": {
+  "src": "/3d/real/PS002_01602/1.webp",
+  "real": 3
+ },
+ "3D-PS003": {
+  "src": "/3d/real/PS003_01870/1.webp",
+  "real": 2
+ },
+ "3D-PS004": {
+  "src": "/3d/real/PS004_01583/1.webp",
+  "real": 3
+ },
+ "3D-PS008": {
+  "src": "/3d/real/PS008_01883/1.webp",
+  "real": 3
+ },
+ "3D-02095": {
+  "src": "/3d/real/02095_black-magnetic-track-grille-bar-5-cell/1.webp",
+  "real": 3
+ },
+ "3D-02112": {
+  "src": "/3d/real/02112_black-magnetic-track-linear-head-opal-strip-deep/1.webp",
+  "real": 3
+ },
+ "3D-02116": {
+  "src": "/3d/real/02116_black-square-feeder-box-with-end-cap/1.webp",
+  "real": 3
+ },
+ "3D-02121": {
+  "src": "/3d/real/02121_black-magnetic-track-4-tube-spot-bar/1.webp",
+  "real": 3
+ },
+ "3D-02154": {
+  "src": "/3d/real/02154_black-magnetic-track-grille-bar-12-round-cells/1.webp",
+  "real": 3
+ },
+ "SLH001B": {
+  "src": "/3d/real/SF001B_01804/1.webp",
+  "real": 2
+ },
+ "WW002GR3": {
+  "src": "/3d/real/OM030_01629/1.webp",
+  "real": 3
+ },
+ "WW003GR3": {
+  "src": "/3d/real/OM031_01638/1.webp",
+  "real": 3
+ },
+ "WW004GR3": {
+  "src": "/3d/real/OM032_01642/1.webp",
+  "real": 2
+ },
+ "WW007GR3": {
+  "src": "/3d/real/OM035_01620/1.webp",
+  "real": 3
+ },
+ "WW010GR3": {
+  "src": "/3d/real/OM038_01605/1.webp",
+  "real": 3
+ },
+ "ARC-012": {
+  "src": "/3d/real/08477_white-deep-frame-matt-black-liner-orange-clips/1.webp",
+  "real": 3
+ },
+ "ARC-066": {
+  "src": "/3d/real/08586_black-round-tilt-frame-steel-leaf-clips/1.webp",
+  "real": 3
+ },
+ "ARC-118": {
+  "src": "/3d/real/SF007B_01906/1.webp",
+  "real": 2
+ },
+ "ARC-122": {
+  "src": "/3d/real/SF004B_01942/1.webp",
+  "real": 3
+ },
+ "ARC-125": {
+  "src": "/3d/real/SF008B_01976/1.webp",
+  "real": 2
+ },
+ "ARC-127": {
+  "src": "/3d/real/01986_black-elbow-swivel-light-white-diffuser/1.webp",
+  "real": 3
+ },
+ "ARC-141": {
+  "src": "/3d/real/01612_grey-led-floodlight-yoke-medium/1.webp",
+  "real": 3
+ },
+ "ARC-150": {
+  "src": "/3d/real/01655_black-garden-post-double-horn-arms/1.webp",
+  "real": 1
+ },
+ "ARC-152": {
+  "src": "/3d/real/01776_black-twin-cylinder-outdoor-light-frosted-caps/1.webp",
+  "real": 3
+ },
+ "ARC-160": {
+  "src": "/3d/real/PS005_01866/1.webp",
+  "real": 2
+ },
+ "ARC-162": {
+  "src": "/3d/real/01880_sw-201-led-controller-black-box-sd-card/1.webp",
+  "real": 2
+ },
+ "3D-01455": {
+  "src": "/3d/real/01455_clear-glass-flower-ring-chandelier/1.webp",
+  "real": 3
+ },
+ "3D-01463": {
+  "src": "/3d/real/01463_glass-disc-ring-chandelier-blue-tint-d800/1.webp",
+  "real": 2
+ },
+ "3D-01470": {
+  "src": "/3d/real/01470_glass-disc-linear-chandelier-two-rows/1.webp",
+  "real": 1
+ },
+ "3D-01478": {
+  "src": "/3d/real/01478_crown-ring-chandelier-oval-glass-leaves/1.webp",
+  "real": 2
+ },
+ "3D-01489": {
+  "src": "/3d/real/01489_gold-ring-u-crystal-bar-chandelier-teal-stone-caps/1.webp",
+  "real": 2
+ },
+ "3D-01802": {
+  "src": "/3d/real/01802_black-cylinder-spot-22w-purple-chrome-cup-cob-grey-slotted-back/1.webp",
+  "real": 1
+ },
+ "3D-02043": {
+  "src": "/3d/real/02043_oval-black-wall-light-side-junction-box-7w/1.webp",
+  "real": 3
+ },
+ "3D-08481": {
+  "src": "/3d/real/08481_white-tilt-gimbal-frame-nickel-clips/1.webp",
+  "real": 3
+ },
+ "3D-35": {
+  "src": "/3d/real/B3_35_chrome-two-tier-capsule-ring-chandelier/1.webp",
+  "real": 1
+ },
+ "3D-CM135G": {
+  "src": "/3d/real/B4_CM135G_gold-16-head-curved-arm-pendant/1.webp",
+  "real": 1
+ },
+ "3D-CM137G": {
+  "src": "/3d/real/B4_CM137G_gold-2-head-wall-lamp/1.webp",
+  "real": 1
+ },
+ "3D-ML20212": {
+  "src": "/3d/real/B4_ML20212_black-floor-lamp-20-spot-stubs/1.webp",
+  "real": 1
+ },
+ "3D-PL003G": {
+  "src": "/3d/real/B4_PL003G_gold-bar-pendant-amber-half-moon-glass/1.webp",
+  "real": 1
+ },
+ "3D-PL004G": {
+  "src": "/3d/real/B4_PL004G_gold-bar-pendant-blue-half-moon-glass/1.webp",
+  "real": 1
+ },
+ "3D-PL005G": {
+  "src": "/3d/real/B4_PL005G_gold-bar-pendant-clear-half-moon-glass/1.webp",
+  "real": 1
+ },
+ "3D-CM061G": {
+  "src": "/3d/real/CM061G_01441/1.webp",
+  "real": 3
+ },
+ "3D-CM065G": {
+  "src": "/3d/real/CM065G_01485/1.webp",
+  "real": 2
+ },
+ "3D-DL003": {
+  "src": "/3d/real/DL003_01962/1.webp",
+  "real": 3
+ },
+ "3D-FR050": {
+  "src": "/3d/real/FR050_08497/1.webp",
+  "real": 2
+ }
 }
