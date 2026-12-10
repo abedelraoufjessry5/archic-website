@@ -13,7 +13,7 @@
 },
 "SLH003B": {
 "src": "/3d/real/SF003_01876/1.webp",
-"real": 3
+"real": 2
 },
 "SLH002B": {
 "src": "/3d/real/SF002B_01933/1.webp",
@@ -29,7 +29,7 @@
 },
 "WW004GR3": {
 "src": "/3d/real/OM032_01642/1.webp",
-"real": 3
+"real": 2
 },
 "WW007GR3": {
 "src": "/3d/real/OM035_01620/1.webp",
@@ -61,7 +61,7 @@
 },
 "ARC-035": {
 "src": "/3d/real/FR058_08513/1.webp",
-"real": 3
+"real": 2
 },
 "ARC-039": {
 "src": "/3d/real/08524_bronze-cob-spot-engine-finned-with-driver/1.webp",
@@ -73,7 +73,7 @@
 },
 "ARC-061": {
 "src": "/3d/real/FR041_08567/1.webp",
-"real": 3
+"real": 2
 },
 "ARC-065": {
 "src": "/3d/real/08578_twin-white-oval-frame-raised-black-cones-black-clips/1.webp",
@@ -113,7 +113,7 @@
 },
 "ARC-149": {
 "src": "/3d/real/01659_black-garden-pole-teardrop-loop-head/1.webp",
-"real": 2
+"real": 1
 },
 "ARC-150": {
 "src": "/3d/real/01655_black-garden-post-double-horn-arms/1.webp",
@@ -121,10 +121,6 @@
 },
 "ARC-152": {
 "src": "/3d/real/01776_black-twin-cylinder-outdoor-light-frosted-caps/1.webp",
-"real": 3
-},
-"ARC-159": {
-"src": "/3d/real/PS012_01596/1.webp",
 "real": 3
 },
 "ARC-160": {
@@ -145,7 +141,7 @@
 },
 "3D-01470": {
 "src": "/3d/real/01470_glass-disc-linear-chandelier-two-rows/1.webp",
-"real": 2
+"real": 1
 },
 "3D-01473": {
 "src": "/3d/real/01473_gold-hoop-pendant-two-glass-discs/1.webp",
@@ -321,7 +317,7 @@
 },
 "3D-FR050": {
 "src": "/3d/real/FR050_08497/1.webp",
-"real": 3
+"real": 2
 },
 "3D-FR054": {
 "src": "/3d/real/FR054_08460/1.webp",
