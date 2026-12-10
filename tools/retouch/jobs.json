@@ -1,0 +1,699 @@
+{
+ "1449": {
+  "frame": 1449,
+  "slug": "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires",
+  "name": "Hammered gold disc ring chandelier",
+  "defects": [
+   {
+    "n": 1,
+    "type": "cutout_error",
+    "where": "stray leftover bit at top edge, right",
+    "cat_box": [
+     1658,
+     200,
+     1734,
+     285
+    ]
+   },
+   {
+    "n": 2,
+    "type": "cutout_error",
+    "where": "stray leftover speck at top edge, left",
+    "cat_box": [
+     1038,
+     200,
+     1088,
+     254
+    ]
+   }
+  ]
+ },
+ "1470": {
+  "frame": 1470,
+  "slug": "01470_glass-disc-linear-chandelier-two-rows",
+  "name": "Glass disc linear chandelier, two rows",
+  "defects": [
+   {
+    "n": 3,
+    "type": "cutout_error",
+    "where": "broken jagged wire fragments at top",
+    "cat_box": [
+     959,
+     234,
+     1117,
+     708
+    ]
+   }
+  ]
+ },
+ "1488": {
+  "frame": 1488,
+  "slug": "01487_gold-ring-u-crystal-bar-chandelier-canopy",
+  "name": "Gold ring chandelier with U crystal bars",
+  "defects": [
+   {
+    "n": 4,
+    "type": "extra_part",
+    "where": "another fitting's canopy and wires at left edge",
+    "cat_box": [
+     1238,
+     1850,
+     1642,
+     4677
+    ]
+   }
+  ]
+ },
+ "1489": {
+  "frame": 1489,
+  "slug": "01489_gold-ring-u-crystal-bar-chandelier-teal-stone-caps",
+  "name": "Gold ring chandelier, crystal bars, teal stone caps",
+  "defects": [
+   {
+    "n": 5,
+    "type": "cutout_error",
+    "where": "broken floating wire pieces, left",
+    "cat_box": [
+     1468,
+     763,
+     1592,
+     1207
+    ]
+   },
+   {
+    "n": 6,
+    "type": "cutout_error",
+    "where": "broken floating wire piece, right",
+    "cat_box": [
+     2513,
+     769,
+     2643,
+     1174
+    ]
+   }
+  ]
+ },
+ "1493": {
+  "frame": 1493,
+  "slug": "01493_small-glass-disc-ring-chandelier",
+  "name": "Small glass disc ring chandelier",
+  "defects": [
+   {
+    "n": 7,
+    "type": "extra_part",
+    "where": "large blue-tint ring chandelier in front (other product)",
+    "cat_box": [
+     319,
+     2487,
+     2478,
+     3309
+    ]
+   },
+   {
+    "n": 8,
+    "type": "extra_part",
+    "where": "amber/gold disc of another fitting below front ring",
+    "cat_box": [
+     1998,
+     3016,
+     2290,
+     3372
+    ]
+   },
+   {
+    "n": 9,
+    "type": "cutout_error",
+    "where": "floating wire fragments, left",
+    "cat_box": [
+     681,
+     1052,
+     925,
+     2034
+    ]
+   },
+   {
+    "n": 10,
+    "type": "cutout_error",
+    "where": "floating wire fragment above middle ring",
+    "cat_box": [
+     1754,
+     822,
+     1858,
+     1108
+    ]
+   }
+  ]
+ },
+ "1498": {
+  "frame": 1498,
+  "slug": "01498_wall-lamp-dark-wood-plank-travertine-disc-brass-pull-chain",
+  "name": "Wall lamp, dark wood plank and travertine disc",
+  "defects": [
+   {
+    "n": 11,
+    "type": "cutout_error",
+    "where": "floating grey smudge/leftover right of lamp",
+    "cat_box": [
+     2865,
+     302,
+     2979,
+     625
+    ]
+   }
+  ]
+ },
+ "1506": {
+  "frame": 1506,
+  "slug": "01505_amber-glass-disc-brass-funnel-ceiling-light",
+  "name": "Amber glass disc ceiling light, brass funnel",
+  "defects": [
+   {
+    "n": 12,
+    "type": "cutout_error",
+    "where": "irregular hole in centre of funnel, background showing",
+    "cat_box": [
+     1089,
+     1011,
+     1607,
+     1591
+    ]
+   }
+  ]
+ },
+ "1612": {
+  "frame": 1612,
+  "slug": "01612_grey-led-floodlight-yoke-medium",
+  "name": "LED floodlight on yoke, grey",
+  "defects": [
+   {
+    "n": 13,
+    "type": "cutout_error",
+    "where": "pale leftover background inside yoke, right side below housing",
+    "cat_box": [
+     1691,
+     1737,
+     2273,
+     2185
+    ]
+   }
+  ]
+ },
+ "1746": {
+  "frame": 1746,
+  "slug": "01744_black-recessed-aluminium-profile-opal-cover",
+  "name": "Recessed aluminium LED profile, black, opal cover",
+  "defects": [
+   {
+    "n": 14,
+    "type": "dust_mark",
+    "where": "white speck on black flange, left end",
+    "cat_box": [
+     227,
+     840,
+     281,
+     894
+    ]
+   }
+  ]
+ },
+ "1750": {
+  "frame": 1750,
+  "slug": "01750_silver-narrow-recessed-aluminium-profile-opal-cover",
+  "name": "Narrow recessed aluminium LED profile, silver, opal cover",
+  "defects": [
+   {
+    "n": 15,
+    "type": "dust_mark",
+    "where": "dark specks on cover/flange near the front end",
+    "cat_box": [
+     351,
+     609,
+     469,
+     680
+    ]
+   }
+  ]
+ },
+ "1773": {
+  "frame": 1773,
+  "slug": "01772_grey-neon-flex-coil-6-turns-with-two-5pin-leads",
+  "name": "Neon flex coil, grey, two 5-pin leads",
+  "defects": [
+   {
+    "n": 16,
+    "type": "extra_part",
+    "where": "clear tape wrapped across the coil turns, right side",
+    "cat_box": [
+     2590,
+     1784,
+     3149,
+     2405
+    ]
+   }
+  ]
+ },
+ "1810": {
+  "frame": 1810,
+  "slug": "01809_white-trim-black-bore-spot-grey-body-teeth-with-driver",
+  "name": "Recessed spot, white trim, black bore, with driver",
+  "defects": [
+   {
+    "n": 17,
+    "type": "cutout_error",
+    "where": "floating piece of black cable left of the trim, detached",
+    "cat_box": [
+     266,
+     2089,
+     804,
+     2257
+    ]
+   }
+  ]
+ },
+ "1925": {
+  "frame": 1925,
+  "slug": "01925_led-strip-12mm-on-translucent-spoke-reel-red-winding-two-leads",
+  "name": "LED strip 12mm on reel",
+  "defects": [
+   {
+    "n": 18,
+    "type": "cutout_error",
+    "where": "white lead wire partly erased; its end floats detached below the red lead",
+    "cat_box": [
+     1478,
+     2108,
+     2080,
+     2239
+    ]
+   }
+  ]
+ },
+ "2037": {
+  "frame": 2037,
+  "slug": "02036_beige-flat-y-splitter-cable-two-5pin-connectors-one-bare-leg",
+  "name": "Y splitter cable, 5-pin",
+  "defects": [
+   {
+    "n": 19,
+    "type": "cutout_error",
+    "where": "splitter body cut flat at top",
+    "cat_box": [
+     1119,
+     187,
+     1371,
+     335
+    ]
+   }
+  ]
+ },
+ "2055": {
+  "frame": 2055,
+  "slug": "02055_light-grey-flat-flex-strip-coil-grey-cable",
+  "name": "Flat flex strip coil, light grey",
+  "defects": [
+   {
+    "n": 20,
+    "type": "extra_part",
+    "where": "clear tape wrapped round coil",
+    "cat_box": [
+     1369,
+     2321,
+     2183,
+     2932
+    ]
+   }
+  ]
+ },
+ "2063": {
+  "frame": 2063,
+  "slug": "02063_light-grey-flat-flex-neon-strip-coil-end-block-label-lead",
+  "name": "Flat neon flex strip coil, light grey",
+  "defects": [
+   {
+    "n": 21,
+    "type": "extra_part",
+    "where": "clear tape wrap on right of coil",
+    "cat_box": [
+     3211,
+     2047,
+     3902,
+     2629
+    ]
+   }
+  ]
+ },
+ "2073": {
+  "frame": 2073,
+  "slug": "02073_led-neon-light-reel-white-ribbed-flange-label",
+  "name": "LED neon reel",
+  "defects": [
+   {
+    "n": 22,
+    "type": "cutout_error",
+    "where": "stray grey blob below reel",
+    "cat_box": [
+     1093,
+     2832,
+     1578,
+     3003
+    ]
+   }
+  ]
+ },
+ "2108": {
+  "frame": 2108,
+  "slug": "02108_black-cube-spot-frosted-cylinder-top",
+  "name": "Cube spot with frosted cylinder top, black",
+  "defects": [
+   {
+    "n": 23,
+    "type": "dust_mark",
+    "where": "brown and dark specks on frosted cylinder",
+    "cat_box": [
+     565,
+     436,
+     668,
+     539
+    ]
+   }
+  ]
+ },
+ "8483": {
+  "frame": 8483,
+  "slug": "08481_white-tilt-gimbal-frame-nickel-clips",
+  "name": "Tilting gimbal downlight frame, white",
+  "defects": [
+   {
+    "n": 24,
+    "type": "dust_mark",
+    "where": "two dark specks on white trim and inner reflector, left/top",
+    "cat_box": [
+     443,
+     1524,
+     1292,
+     1773
+    ]
+   }
+  ]
+ },
+ "8488": {
+  "frame": 8488,
+  "slug": "08487_white-drum-frame-swivel-black-cone-orange-clips",
+  "name": "Drum downlight frame, white, swivel black cone",
+  "defects": [
+   {
+    "n": 25,
+    "type": "dust_mark",
+    "where": "dark speck on white drum body, centre right",
+    "cat_box": [
+     2725,
+     2205,
+     2927,
+     2407
+    ]
+   }
+  ]
+ },
+ "1486": {
+  "frame": 1486,
+  "slug": "CM065G_01485",
+  "name": "Gold ring crystal-bar chandelier Ø600",
+  "defects": [
+   {
+    "n": 26,
+    "type": "cutout_error",
+    "where": "fragment of black canopy chopped at left edge, floating",
+    "cat_box": [
+     287,
+     945,
+     687,
+     1781
+    ]
+   }
+  ]
+ },
+ "8572": {
+  "frame": 8572,
+  "slug": "FR041_08567",
+  "name": "Downlight frame, round, black chrome + black",
+  "defects": [
+   {
+    "n": 27,
+    "type": "dust_mark",
+    "where": "white mark/lint on black body below logo",
+    "cat_box": [
+     2114,
+     2322,
+     2246,
+     2509
+    ]
+   }
+  ]
+ },
+ "8507": {
+  "frame": 8507,
+  "slug": "FR053_08507",
+  "name": "Downlight frame, round, white",
+  "defects": [
+   {
+    "n": 28,
+    "type": "dust_mark",
+    "where": "grey stain patch on white face, top left",
+    "cat_box": [
+     737,
+     1698,
+     1296,
+     2213
+    ]
+   }
+  ]
+ },
+ "8475": {
+  "frame": 8475,
+  "slug": "FR055_08471",
+  "name": "Downlight frame, round, shining black + white",
+  "defects": [
+   {
+    "n": 29,
+    "type": "cutout_error",
+    "where": "upper-left arc of white trim erased with background",
+    "cat_box": [
+     804,
+     1079,
+     2318,
+     1871
+    ]
+   },
+   {
+    "n": 30,
+    "type": "cutout_error",
+    "where": "faded ghost of back orange clip left floating",
+    "cat_box": [
+     1320,
+     1286,
+     1802,
+     1610
+    ]
+   }
+  ]
+ },
+ "2061": {
+  "frame": 2061,
+  "slug": "NFW001W_02058",
+  "name": "Flexible LED wall washer, RGB + 3000K",
+  "defects": [
+   {
+    "n": 31,
+    "type": "extra_part",
+    "where": "packing tape wrapped round coil, upper left",
+    "cat_box": [
+     622,
+     1202,
+     1233,
+     1677
+    ]
+   },
+   {
+    "n": 32,
+    "type": "extra_part",
+    "where": "packing tape wrapped round coil, upper right",
+    "cat_box": [
+     2862,
+     1202,
+     3574,
+     1677
+    ]
+   },
+   {
+    "n": 33,
+    "type": "extra_part",
+    "where": "packing tape wrapped round coil, bottom front",
+    "cat_box": [
+     2081,
+     2559,
+     2828,
+     3339
+    ]
+   }
+  ]
+ },
+ "2059": {
+  "frame": 2059,
+  "slug": "NFW001W_02058",
+  "name": "Flexible LED wall washer, RGB + 3000K",
+  "defects": [
+   {
+    "n": 34,
+    "type": "extra_part",
+    "where": "packing tape wrapped round coil, upper left",
+    "cat_box": [
+     712,
+     1474,
+     1488,
+     1970
+    ]
+   },
+   {
+    "n": 35,
+    "type": "extra_part",
+    "where": "packing tape wrapped round coil, upper right",
+    "cat_box": [
+     3273,
+     1590,
+     4088,
+     2071
+    ]
+   },
+   {
+    "n": 36,
+    "type": "extra_part",
+    "where": "packing tape wrapped round coil, bottom front",
+    "cat_box": [
+     2342,
+     2638,
+     3211,
+     3492
+    ]
+   }
+  ]
+ },
+ "1684": {
+  "frame": 1684,
+  "slug": "OM033_01684",
+  "name": "Outdoor LED wall washer 108W",
+  "defects": [
+   {
+    "n": 37,
+    "type": "extra_part",
+    "where": "grey box/stand the fixture stands on, bottom right",
+    "cat_box": [
+     1818,
+     3674,
+     3051,
+     4455
+    ]
+   }
+  ]
+ },
+ "1685": {
+  "frame": 1685,
+  "slug": "OM033_01684",
+  "name": "Outdoor LED wall washer 108W",
+  "defects": [
+   {
+    "n": 38,
+    "type": "extra_part",
+    "where": "grey box/stand the fixture stands on, bottom",
+    "cat_box": [
+     1363,
+     3683,
+     3375,
+     4370
+    ]
+   }
+  ]
+ },
+ "1686": {
+  "frame": 1686,
+  "slug": "OM033_01684",
+  "name": "Outdoor LED wall washer 108W",
+  "defects": [
+   {
+    "n": 39,
+    "type": "cutout_error",
+    "where": "leftover white/grey background patches by the foot",
+    "cat_box": [
+     2184,
+     3784,
+     3055,
+     4461
+    ]
+   }
+  ]
+ },
+ "1867": {
+  "frame": 1867,
+  "slug": "PS005_01866",
+  "name": "LED power supply 24V 200W",
+  "defects": [
+   {
+    "n": 40,
+    "type": "cutout_error",
+    "where": "vent slots knocked out to background (see-through white holes)",
+    "cat_box": [
+     930,
+     1968,
+     3810,
+     2429
+    ]
+   }
+  ]
+ },
+ "1868": {
+  "frame": 1868,
+  "slug": "PS005_01866",
+  "name": "LED power supply 24V 200W",
+  "defects": [
+   {
+    "n": 41,
+    "type": "cutout_error",
+    "where": "vent slots knocked out to background (see-through white holes)",
+    "cat_box": [
+     648,
+     1558,
+     2650,
+     2135
+    ]
+   }
+  ]
+ },
+ "1879": {
+  "frame": 1879,
+  "slug": "SF003_01876",
+  "name": "Surface COB downlight, 4 heads, 4 × 7W",
+  "defects": [
+   {
+    "n": 42,
+    "type": "cutout_error",
+    "where": "grey halo/shadow strip along right edge",
+    "cat_box": [
+     2397,
+     1631,
+     2510,
+     2495
+    ]
+   },
+   {
+    "n": 43,
+    "type": "cutout_error",
+    "where": "grey halo/shadow along bottom edge, right half",
+    "cat_box": [
+     1136,
+     2396,
+     2510,
+     2495
+    ]
+   }
+  ]
+ }
+}
