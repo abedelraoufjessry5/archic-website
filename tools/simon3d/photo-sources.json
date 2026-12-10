@@ -1,0 +1,17 @@
+{
+  "mcb.png": {"model": "Simon SMB65C-63 miniature circuit breaker, 1P (65C series; photo shows C50 rating)", "url": "https://www.simon.com.cn/breaker/52/120.html"},
+  "mcb-2p.png": {"model": "Simon SMB65C-63 miniature circuit breaker, 2P (photo shows C16)", "url": "https://www.simon.com.cn/breaker/52/120.html"},
+  "mcb-3p.png": {"model": "Simon SMB65C-63 miniature circuit breaker, 3P (photo shows C20)", "url": "https://www.simon.com.cn/breaker/52/120.html"},
+  "simpad86.png": {"model": "Simon Simpad86 smart 4-inch multi-control panel with gateway (front view)", "url": "https://www.simon-apac.com/contents/smartpanel/simpad.html"},
+  "simpad86-pair.png": {"model": "Simon Simpad86 panel, two finishes (hero image)", "url": "https://www.simon-apac.com/contents/smartpanel/simpad.html"},
+  "pir.png": {"model": "Simon smart motion sensor (Zigbee PIR); catalogue SKU S00E0-S010 confirmed at https://c9.simon.com.cn/Product/Detail?i=S00E0-S010 (no photo there)", "url": "https://www.simon-apac.com/contents/smartautomation/motion-sensor.html"},
+  "smoke.png": {"model": "Simon smart smoke alarm detector; catalogue SKU S2200-0902 confirmed at https://c9.simon.com.cn/Product/Detail?i=S2200-0902 (photos did not load there)", "url": "https://www.simon-apac.com/contents/smartsecurity/ssmoke-alarm.html"},
+  "doorphone.png": {"model": "Simon smart video doorphone set (outdoor station + 7in indoor monitor, app view)", "url": "https://www.simon-apac.com/contents/smartsecurity/svideo-set.html"},
+  "doorbell-wifi.png": {"model": "Simon smart Wi-Fi video doorbell set (doorbell + chime); c9 lists S00E0-S028 as 'smart video doorbell (Wi-Fi) RL-B17F-TY'", "url": "https://www.simon-apac.com/contents/smartsecurity/smart-doorbell-set.html"},
+  "lock.png": {"model": "Simon Smart Lock LK33 (S00E0-LK33)", "url": "https://www.simon-apac.com/contents/smartsecurity/smart-lock.html"},
+  "floorbox.png": {"model": "Simon S0415-5228 concealed stainless-steel floor socket, 2x Cat6 data modules (open view)", "url": "https://c9.simon.com.cn/Product/Detail?i=S0415-5228"},
+  "floorbox-closed.png": {"model": "Simon S0415-5228 concealed stainless-steel floor socket (closed, top view)", "url": "https://c9.simon.com.cn/Product/Detail?i=S0415-5228"},
+  "i7.png": {"model": "Simon i7 Smart 1-gang switch, white (front view)", "url": "https://www.simon.com.cn/switch&socket/smar.html"},
+  "i7-grey.png": {"model": "Simon i7 Smart 1-gang switch, fluorescent grey (front view)", "url": "https://www.simon.com.cn/switch&socket/smar.html"},
+  "ev.png": {"model": "Simon SM20 wall charging point, 5 m T2 cable, single-phase 7.4 kW (ref. 0640142-000)", "url": "https://www.simonelectric.com/en-gb/0640142-000-simon-sm20-wall-charging-point-with-5m-t2-cable-single-phase-74-kw"}
+}

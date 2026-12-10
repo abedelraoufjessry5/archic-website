@@ -337,6 +337,11 @@
       ".s3-seg{display:flex;background:rgba(255,255,255,.09);border-radius:999px;padding:3px}.s3-seg button,.s3-re{border:0;background:none;color:#fff;font:500 12.5px/1 inherit;padding:8px 12px;border-radius:999px;cursor:pointer;opacity:.78}" +
       ".s3-seg button.on{background:#fff;color:#14141a;opacity:1}.s3-re{background:rgba(255,255,255,.09);opacity:1;display:grid;place-items:center;width:34px;height:34px;padding:0}.s3-re:hover,.s3-seg button:hover{opacity:1}" +
       ".s3-tags{position:absolute;inset:0;pointer-events:none;overflow:hidden}.s3-tag{position:absolute;left:0;top:0;pointer-events:auto;display:flex;gap:6px;align-items:center;white-space:nowrap;font-size:11px;color:#fff;background:rgba(17,17,20,.74);border:1px solid rgba(255,255,255,.14);padding:4px 9px;border-radius:999px;transition:opacity .35s;opacity:0}" +
+      ".s3-part{text-decoration:none;gap:8px;padding:6px 12px 6px 6px;border-radius:12px;background:rgba(17,17,20,.82)}.s3-part b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#f7941d;color:#111!important;font:700 12px Outfit,system-ui!important}.s3-part span{display:flex;flex-direction:column;line-height:1.25}.s3-part em{font-style:normal;font-weight:600;font-size:12.5px}.s3-part small{opacity:.72;font-size:11px}" +
+      ".si-es{display:inline-flex;align-items:center;gap:10px;margin:2px 0 14px;padding:6px 12px 6px 6px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);font-size:13px}.si-es i{display:block;width:30px;height:20px;border-radius:4px;background:linear-gradient(180deg,#aa151b 0 25%,#f1bf00 25% 75%,#aa151b 75%);box-shadow:0 0 0 1px rgba(0,0,0,.2)}.si-es b{font-weight:600}" +
+      ".si-about{display:grid;grid-template-columns:1.1fr 1.4fr;gap:clamp(24px,4vw,56px);align-items:start;background:#1f1e51;color:#fff;border-radius:24px;padding:clamp(24px,4vw,48px)}.si-about h2{margin:6px 0 12px}.si-about p{opacity:.8;margin:0 0 16px}.si-about .es{display:flex;align-items:center;gap:10px;font-weight:600}.si-about .es i{width:42px;height:28px;border-radius:5px;background:linear-gradient(180deg,#aa151b 0 25%,#f1bf00 25% 75%,#aa151b 75%)}" +
+      ".si-tl{display:grid;gap:12px}.si-tl div{display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:baseline;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.12)}.si-tl b{font:600 22px Outfit,system-ui;color:#f7941d}.si-tl span{opacity:.86}.si-areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}.si-areas em{font-style:normal;font-size:12.5px;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.1)}.si-about small{display:block;margin-top:14px;opacity:.5;font-size:11.5px}" +
+      "@media (max-width:820px){.si-about{grid-template-columns:1fr}}" +
       ".s3-tag b{font:600 11px 'Roboto Mono',monospace;color:#f7941d}.s3-tag:hover{border-color:#f7941d}.s3-ctl i{width:7px;height:7px;border-radius:50%;background:#7CFC9A;box-shadow:0 0 6px #7CFC9A;transition:.3s}.s3-ctl.off i{background:#555;box-shadow:none}" +
       "@media (max-width:900px){.si-stage,[dir=rtl] .si-stage{position:relative;inset:auto;height:360px;margin-top:18px;-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(180deg,transparent,#000 10%,#000 90%,transparent)}.s3-ui{right:10px;bottom:10px}.s3-tag span{display:none}}" +
       ".si-hero .wm{font:600 clamp(80px,14vw,190px)/.82 Outfit,system-ui,sans-serif;letter-spacing:-.045em;margin:10px 0 18px}.si-hero .wm i{font-style:normal;color:#f7941d}" +
@@ -390,6 +395,18 @@
     c.querySelector(".sw-im img").src = b.getAttribute("data-swf"); c.querySelector(".sw-n").textContent = b.title;
     c.querySelectorAll("[data-swf]").forEach(function (x) { x.classList.toggle("on", x === b); });
   });
+  // quick facts about Simon, from Simon's own corporate pages (simonelectric.com)
+  function aboutSimon() {
+    var tl = [["1916", T("A small workshop opens in Olot, Catalonia, and starts making lamp holders, which were scarce at the time.", "انفتحت ورشة زغيرة بمدينة أولوت بكاتالونيا، وبلّشت تصنع قواعد لمبات كانت مفقودة وقتها.")],
+      ["2016", T("100 years, and Spain's National Design Award in the companies category.", "مية سنة، وجايزة التصميم الوطنية بإسبانيا بفئة الشركات.")],
+      [T("Today", "اليوم"), T("A family group led by the fourth generation, headquartered in Barcelona and present in more than 90 countries.", "مجموعة عائلية بيقودها الجيل الرابع، مقرّها ببرشلونة وموجودة بأكتر من 90 دولة.")],
+      [T("Iraq", "العراق"), T("ARCHIC is Simon's partner in Iraq.", "ARCHIC شريك Simon بالعراق.")]];
+    var ar = [T("Switches & sockets", "سويتشات وبرايز"), T("Workplace connectivity", "كونيكتيفيتي للمكاتب"), T("Control systems & smart home", "أنظمة تحكّم وسمارت هوم"), T("Indoor & urban lighting", "إنارة داخلية وخارجية"), T("EV charging", "شحن السيارات الكهربائية")];
+    return '<section class="pad" style="padding-top:0"><div class="wrap"><div class="si-about"><div><span class="eyebrow label" style="color:#f7941d">' + esc(T("About Simon", "عن Simon")) + '</span><h2>' + esc(T("A Spanish brand since 1916", "براند إسباني من سنة 1916")) + "</h2><p>" +
+      esc(T("Simon is a Spanish family company from Catalonia. For more than a century it has made the electrical equipment people use every day, from the switch on the wall to the light it turns on.", "Simon شركة عائلية إسبانية من كاتالونيا. من أكتر من مية سنة عم تصنع المعدّات الكهربائية اللي منستعملها كل يوم، من السويتش عالحيط للضو اللي بيشغّلو.")) +
+      '</p><div class="es"><i aria-hidden="true"></i>' + esc(T("Simon · Barcelona, Spain", "Simon · برشلونة، إسبانيا")) + '</div><div class="si-areas">' + ar.map(function (a) { return "<em>" + esc(a) + "</em>"; }).join("") + '</div></div><div class="si-tl">' +
+      tl.map(function (r) { return "<div><b>" + esc(r[0]) + "</b><span>" + esc(r[1]) + "</span></div>"; }).join("") + "<small>" + esc(T("Source: Simon (simonelectric.com)", "المصدر: Simon (simonelectric.com)")) + "</small></div></div></div></section>";
+  }
   function simonPage() {
     if (stage3d && !stage3d.el.isConnected) { try { stage3d.api.dispose(); } catch (e) {} stage3d = null; }
     if (!/^#\/simon/.test(location.hash)) return; var main = document.getElementById("main"); if (!main) return;
@@ -406,18 +423,19 @@
       [T("Smart control", "تحكّم ذكي"), T("2.4G dimmable driver, smart power supplies and a rotary knob for scenes and dimming.", "درايفر 2.4G قابل للتعتيم، باور سبلاي ذكي، وكنترول دوّار للمشاهد والتعتيم.")],
       [T("Supplied in Baghdad", "التوريد من بغداد"), T("ARCHIC supplies the Simon systems and helps lay out the track and the modules for your project.", "ARCHIC بتورّد أنظمة Simon وبتساعدك بتوزيع المسار والقطع لمشروعك.")]];
     var msg = T("Hello ARCHIC, I'd like prices and availability for the Simon magnetic systems.", "مرحباً ARCHIC، بدي أسعار وتوفّر أنظمة Simon المغناطيسية.");
-    main.innerHTML = '<div class="view-in" data-simonpage="1"><section class="si-hero"><div class="wrap"><span class="eyebrow label" style="color:#f7941d">' + esc(T("At ARCHIC · Baghdad", "عند ARCHIC · بغداد")) + '</span>' +
-      '<div class="wm" dir="ltr">Simon<i>.</i></div><h1>' + esc(T("Simon: lighting, switches and smart home", "Simon: إنارة، سويتشات وسمارت هوم")) + "</h1><p>" +
-      esc(T("Simon is a complete electrical system: switches and sockets (M7, S20, E35, i6, i7 Smart), smart home, magnetic track lighting with all its modules, and breakers. ARCHIC supplies it in Baghdad; every lighting piece opens its own 3D page.", "Simon منظومة كهربا كاملة: سويتشات وبرايز (M7 وS20 وE35 وi6 وi7 Smart)، سمارت هوم، إنارة مسار مغناطيسي بكل قطعها، وقواطع. ARCHIC بتوفّرها ببغداد، وكل قطعة إنارة بتفتح صفحتها بالـ 3D.")) +
+    main.innerHTML = '<div class="view-in" data-simonpage="1"><section class="si-hero"><div class="wrap"><span class="eyebrow label" style="color:#f7941d">' + esc(T("Simon partner in Iraq · ARCHIC", "ARCHIC · شريك Simon بالعراق")) + '</span>' +
+      '<div class="wm" dir="ltr">Simon<i>.</i></div><div class="si-es"><i aria-hidden="true"></i><span><b>' + esc(T("Spanish brand", "براند إسباني")) + "</b> · " + esc(T("since 1916", "من سنة 1916")) + '</span></div><h1>' + esc(T("Simon: the complete electrical system", "Simon: منظومة كهربائية كاملة")) + "</h1><p>" +
+      esc(T("From Spain since 1916: breakers, switches and sockets (M7, S20, E35, i6, i7 Smart), smart home, and lighting, from the magnetic track to spots, strips and floodlights. ARCHIC is Simon's partner in Iraq: supply, layout and support for your project.", "من إسبانيا من سنة 1916: قواطع، سويتشات وبرايز (M7 وS20 وE35 وi6 وi7 Smart)، سمارت هوم، وإنارة من المسار المغناطيسي للسبوتات والستريب والكشّافات. ARCHIC شريك Simon بالعراق: توريد، توزيع ودعم لمشروعك.")) +
       '</p><div class="cta"><a class="btn" href="#/simon" data-si-jump="1">' + esc(T("Browse the range", "تصفّح المجموعة")) + '</a> <a class="btn line" style="color:#fff;border-color:rgba(255,255,255,.4)" href="' + waLink(msg) + '" target="_blank" rel="noopener">WhatsApp</a></div>' +
-      '<div class="si-stats"><div><b>' + (all.length + six.length) + "</b><span>" + esc(T("pieces", "قطعة")) + '</span></div><div><b>5</b><span>' + esc(T("switch ranges", "سلاسل سويتشات")) + '</span></div><div><b>48V</b><span>' + esc(T("safe low voltage", "جهد منخفض آمن")) + '</span></div><div><b>3D</b><span>' + esc(T("every piece", "لكل قطعة")) + "</span></div></div></div>" +
-      '<div class="si-stage" data-si-stage dir="ltr" aria-label="' + esc(T("Simon pieces in 3D clicking onto a magnetic track; the Simon smart knob on the wall switches them on and off", "قطع Simon بالـ 3D عم تلقط عالمسار المغناطيسي، والكنترول الذكي من Simon عالحيط بيشغّلها وبيطفّيها")) + '"></div>' +
-      '<a class="si-swstrip" href="#/simon" data-si-swjump><b>' + esc(T("Simon switches", "سويتشات Simon")) + '</b><span class="th">' + SWR.map(function (r) { return '<i title="' + esc(r[0]) + '"><img src="/3d/real/simon/sw/' + r[1][0][0] + '.webp" alt="Simon ' + esc(r[0]) + '"><em dir="ltr">' + esc(r[0]) + "</em></i>"; }).join("") + "</span></a></section>" +
+      '<div class="si-stats"><div><b>1916</b><span>' + esc(T("founded in Spain", "تأسست بإسبانيا")) + '</span></div><div><b>90+</b><span>' + esc(T("countries", "دولة")) + '</span></div><div><b>5</b><span>' + esc(T("switch ranges", "سلاسل سويتشات")) + '</span></div><div><b>' + (all.length + six.length) + "</b><span>" + esc(T("pieces at ARCHIC", "قطعة عند ARCHIC")) + "</span></div></div></div>" +
+      '<div class="si-stage" data-si-stage dir="ltr" aria-label="' + esc(T("A Simon electrical system in 3D: power runs from the Simon breakers to the switches and sockets, the smart home and the lights", "منظومة Simon الكهربائية بالـ 3D: الكهربا بتمشي من قواطع Simon للسويتشات والبرايز والسمارت هوم والإنارة")) + '"></div>' +
+      '</section>' +
       swSection() +
       '<section class="pad"><div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("Two systems", "نظامين")) + "</span><h2>" + esc(T("Choose the system", "اختار النظام")) + '</h2></div></div><div class="si-sys">' + sysCard("SM") + sysCard("SMU") + sixCard + "</div></div></section>" +
       '<section class="pad" style="padding-top:0"><div class="wrap"><div class="si-facts">' + facts.map(function (f) { return "<div><h4>" + esc(f[0]) + "</h4><p>" + esc(f[1]) + "</p></div>"; }).join("") + "</div></div></section>" +
       '<section class="pad" data-si-range style="padding-top:0"><div class="wrap"><div class="shead"><div><span class="eyebrow label">' + esc(T("The range", "المجموعة")) + "</span><h2>" + esc(T("Every Simon piece, with its order code", "كل قطع Simon بأكوادها")) +
       '</h2></div></div><div class="si-tabs"></div><div class="si-grps"></div><p class="st-n"></p><div class="pgrid st-grid si-grid"></div></div></section>' +
+      aboutSimon() +
       '<section class="pad" style="padding-top:0"><div class="wrap"><div class="si-cta"><div><h2>' + esc(T("Planning a project with Simon?", "عندك مشروع مع Simon؟")) + "</h2><p>" + esc(T("Send us the plan: we lay out the track, pick the modules and send the list with prices.", "ابعتلنا المخطط: منوزّع المسار ومنختار القطع ومنبعتلك اللائحة مع الأسعار.")) +
       '</p></div><a class="btn" href="' + waLink(msg) + '" target="_blank" rel="noopener">WhatsApp</a></div></div></section></div>';
     drawSimon(); window.scrollTo(0, 0); simonStage(all);
@@ -428,7 +446,7 @@
     var el = document.querySelector("[data-si-stage]"); if (!el || el.getAttribute("data-on")) return; el.setAttribute("data-on", "1");
     try { var c = document.createElement("canvas"); if (!(c.getContext("webgl2") || c.getContext("webgl"))) { el.remove(); return; } } catch (e) { el.remove(); return; }
     var info = {}; all.forEach(function (p) { info[p.code || p.id] = { id: p.id, label: (p.sp && p.sp.power) || "", kind: p.g || "" }; });
-    var go = function () { import("/3d/simon-hero.js?v=4").then(function (m) { if (el.isConnected) stage3d = { el: el, api: m.mount(el, { info: info, lang: AR() ? "ar" : "en", rtl: AR(), base: "/3d/", sys: siSel === "SMU" ? "SMU" : "SM" }) }; }).catch(function () { el.remove(); }); };
+    var go = function () { import("/3d/simon-system.js?v=1").then(function (m) { if (el.isConnected) stage3d = { el: el, api: m.mount(el, { info: info, lang: AR() ? "ar" : "en", rtl: AR(), base: "/3d/", img: "/3d/real/simon/" }) }; }).catch(function () { el.remove(); }); };
     if (document.readyState === "complete") setTimeout(go, 150); else addEventListener("load", function () { setTimeout(go, 150); }, { once: true });
   }
   function drawSimon() {
@@ -439,6 +457,12 @@
     var list = all.filter(function (p) { return !siG || p.g === siG; }); root.querySelector(".st-n").textContent = list.length + " " + T("pieces", "قطعة");
     root.querySelector(".si-grid").innerHTML = list.map(function (p) { return card(p); }).join("");
   }
+  document.addEventListener("click", function (e) {
+    var g = e.target.closest && e.target.closest("[data-si-go]"); if (!g) return; e.preventDefault();
+    var v = g.getAttribute("data-si-go"); setTimeout(function () {
+      if (v === "sw") { var w = document.querySelector("[data-si-sw]"); if (w) w.scrollIntoView({ behavior: "smooth", block: "start" }); return; }
+      var q = v.split("|"); siSel = q[0]; siG = q[1] || ""; drawSimon(); var r = document.querySelector("[data-si-range]"); if (r) r.scrollIntoView({ behavior: "smooth", block: "start" }); }, 900);
+  });
   document.addEventListener("click", function (e) {
     var t = e.target.closest && e.target.closest("[data-si-tab],[data-si-g],[data-si-sys],[data-si-jump]"); if (!t) return;
     if (t.hasAttribute("data-si-tab")) { siSel = t.getAttribute("data-si-tab"); siG = ""; drawSimon(); }
