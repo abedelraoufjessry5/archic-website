@@ -212,7 +212,8 @@
       '<input type="search" placeholder="' + esc(T("Search a code or a name", "دوّر على كود أو اسم")) + '" value="' + esc(stF.q) + '">';
     var q = stF.q.trim().toLowerCase();
     var list = all.filter(function (p) { return (!stF.b || p.b === stF.b) && (!stF.s || p.s === stF.s) && (!q || (String(p.code || "") + " " + nameOf(p)).toLowerCase().indexOf(q) >= 0); });
-    list = list.filter(function (p) { return p.real; }).concat(list.filter(function (p) { return !p.real; }));
+    // pinned (top) products first, then the ones with real photos, then the rest
+    list = list.filter(function (p) { return p.top; }).concat(list.filter(function (p) { return !p.top && p.real; }), list.filter(function (p) { return !p.top && !p.real; }));
     root.querySelector(".st-n").textContent = list.length + " " + T("products", "منتج");
     root.querySelector(".st-grid").innerHTML = list.map(card).join("");
   }
