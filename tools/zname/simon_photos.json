@@ -276,7 +276,7 @@
  },
  "SIMON-Si064W": {
   "rdir": "simon-duro-kc1-anti-glare-plastic-frame",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-duro-kc1-anti-glare-plastic-frame/1.webp?v=s1"
  },
  "SIMON-Si075W3": {
@@ -401,7 +401,7 @@
  },
  "SIMON-Sis134": {
   "rdir": "simon-lk33-smart-lock",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-lk33-smart-lock/1.webp?v=s1"
  },
  "SIMON-Sis149": {
@@ -428,5 +428,70 @@
   "rdir": "simon-fl30-led-floodlight-small-3",
   "real": 1,
   "src": "/3d/real/simon-fl30-led-floodlight-small-3/1.webp?v=s1"
+ },
+ "SIMON-Si079": {
+  "rdir": "simon-smb65c-mcb-1p-c10",
+  "real": 2,
+  "src": "/3d/real/simon-smb65c-mcb-1p-c10/1.webp?v=s1"
+ },
+ "SIMON-Si093": {
+  "rdir": "simon-smb65c-mcb-2p-c63",
+  "real": 2,
+  "src": "/3d/real/simon-smb65c-mcb-2p-c63/1.webp?v=s1"
+ },
+ "SIMON-Sis10": {
+  "rdir": "simon-i7-3gang-smart-switch-module",
+  "real": 1,
+  "src": "/3d/real/simon-i7-3gang-smart-switch-module/1.webp?v=s1"
+ },
+ "SIMON-Sis11": {
+  "rdir": "simon-i7-4gang-smart-switch-module",
+  "real": 1,
+  "src": "/3d/real/simon-i7-4gang-smart-switch-module/1.webp?v=s1"
+ },
+ "SIMON-Sis13": {
+  "rdir": "simon-i7-1gang-smart-easy-switch-module",
+  "real": 1,
+  "src": "/3d/real/simon-i7-1gang-smart-easy-switch-module/1.webp?v=s1"
+ },
+ "SIMON-Sis14": {
+  "rdir": "simon-i7-2gang-smart-easy-switch-module",
+  "real": 1,
+  "src": "/3d/real/simon-i7-2gang-smart-easy-switch-module/1.webp?v=s1"
+ },
+ "SIMON-Sis25": {
+  "rdir": "simon-i7-1gang-smart-dimming-switch-0-10v",
+  "real": 1,
+  "src": "/3d/real/simon-i7-1gang-smart-dimming-switch-0-10v/1.webp?v=s1"
+ },
+ "SIMON-Sis151": {
+  "rdir": "simon-smart-video-doorphone-s028",
+  "real": 2,
+  "src": "/3d/real/simon-smart-video-doorphone-s028/1.webp?v=s1"
+ },
+ "SIMON-SIS158": {
+  "rdir": "simon-zigbee-rgbw-controller-216w",
+  "real": 2,
+  "src": "/3d/real/simon-zigbee-rgbw-controller-216w/1.webp?v=s1"
+ },
+ "SIMON-Si047B": {
+  "rdir": "simon-duro-kc1-frame-30deg-black",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-frame-30deg-black/1.webp?v=s1"
+ },
+ "SIMON-Si057W": {
+  "rdir": "simon-duro-kc1-square-embedded-frame",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-square-embedded-frame/1.webp?v=s1"
+ },
+ "SIMON-Si058W": {
+  "rdir": "simon-duro-kc1-single-flat-grid-frame",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-single-flat-grid-frame/1.webp?v=s1"
+ },
+ "SIMON-Si060W": {
+  "rdir": "simon-duro-kc1-triple-flat-grid-frame",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-triple-flat-grid-frame/1.webp?v=s1"
  }
 }
