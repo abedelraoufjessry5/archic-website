@@ -136,17 +136,17 @@
  },
  "SIMON-Si145W3": {
   "rdir": "simon-cs20a-24v-led-strip-12w-m",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-cs20a-24v-led-strip-12w-m/1.webp?v=s1"
  },
  "SIMON-Si145W4": {
   "rdir": "simon-cs20a-24v-led-strip-12w-m",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-cs20a-24v-led-strip-12w-m/1.webp?v=s1"
  },
  "SIMON-Si183W4": {
   "rdir": "simon-cs20-24v-led-strip-ip65",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-cs20-24v-led-strip-ip65/1.webp?v=s1"
  },
  "SIMON-Si146W4": {
@@ -276,7 +276,7 @@
  },
  "SIMON-Si064W": {
   "rdir": "simon-duro-kc1-anti-glare-plastic-frame",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-duro-kc1-anti-glare-plastic-frame/1.webp?v=s1"
  },
  "SIMON-Si075W3": {
@@ -331,42 +331,42 @@
  },
  "SIMON-Si336W3": {
   "rdir": "simon-cp35-led-spotlight",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
  },
  "SIMON-Si336W4": {
   "rdir": "simon-cp35-led-spotlight",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
  },
  "SIMON-Si338W3": {
   "rdir": "simon-cp35-led-spotlight",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
  },
  "SIMON-Si338W4": {
   "rdir": "simon-cp35-led-spotlight",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
  },
  "SIMON-Si087": {
   "rdir": "simon-smb65c-mcb-2p-1",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-smb65c-mcb-2p-1/1.webp?v=s1"
  },
  "SIMON-Sis160": {
   "rdir": "simon-i7-smart-switch-module-grey-white-2",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-smart-switch-module-grey-white-2/1.webp?v=s1"
  },
  "SIMON-Sis163": {
   "rdir": "simon-i7-smart-switch-module-grey-white-3",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-smart-switch-module-grey-white-3/1.webp?v=s1"
  },
  "SIMON-Sis7": {
   "rdir": "simon-i7-smart-switch-module-grey-white-1",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-smart-switch-module-grey-white-1/1.webp?v=s1"
  },
  "SIMON-Sis112": {
@@ -426,37 +426,37 @@
  },
  "SIMON-Si003B4": {
   "rdir": "simon-fl30-led-floodlight-small-3",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-fl30-led-floodlight-small-3/1.webp?v=s1"
  },
  "SIMON-Si079": {
   "rdir": "simon-smb65c-mcb-1p-c10",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-smb65c-mcb-1p-c10/1.webp?v=s1"
  },
  "SIMON-Si093": {
   "rdir": "simon-smb65c-mcb-2p-c63",
-  "real": 2,
+  "real": 3,
   "src": "/3d/real/simon-smb65c-mcb-2p-c63/1.webp?v=s1"
  },
  "SIMON-Sis10": {
   "rdir": "simon-i7-3gang-smart-switch-module",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-3gang-smart-switch-module/1.webp?v=s1"
  },
  "SIMON-Sis11": {
   "rdir": "simon-i7-4gang-smart-switch-module",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-4gang-smart-switch-module/1.webp?v=s1"
  },
  "SIMON-Sis13": {
   "rdir": "simon-i7-1gang-smart-easy-switch-module",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-1gang-smart-easy-switch-module/1.webp?v=s1"
  },
  "SIMON-Sis14": {
   "rdir": "simon-i7-2gang-smart-easy-switch-module",
-  "real": 1,
+  "real": 3,
   "src": "/3d/real/simon-i7-2gang-smart-easy-switch-module/1.webp?v=s1"
  },
  "SIMON-Sis25": {
@@ -476,7 +476,7 @@
  },
  "SIMON-Si047B": {
   "rdir": "simon-duro-kc1-frame-30deg-black",
-  "real": 1,
+  "real": 2,
   "src": "/3d/real/simon-duro-kc1-frame-30deg-black/1.webp?v=s1"
  },
  "SIMON-Si057W": {
@@ -493,5 +493,40 @@
   "rdir": "simon-duro-kc1-triple-flat-grid-frame",
   "real": 1,
   "src": "/3d/real/simon-duro-kc1-triple-flat-grid-frame/1.webp?v=s1"
+ },
+ "SIMON-Si080": {
+  "rdir": "simon-smb65c-mcb-1p-c16",
+  "real": 3,
+  "src": "/3d/real/simon-smb65c-mcb-1p-c16/1.webp?v=s1"
+ },
+ "SIMON-Si081": {
+  "rdir": "simon-smb65c-mcb-1p-c20",
+  "real": 3,
+  "src": "/3d/real/simon-smb65c-mcb-1p-c20/1.webp?v=s1"
+ },
+ "SIMON-Si082": {
+  "rdir": "simon-smb65c-mcb-1p-c25",
+  "real": 3,
+  "src": "/3d/real/simon-smb65c-mcb-1p-c25/1.webp?v=s1"
+ },
+ "SIMON-Si083": {
+  "rdir": "simon-smb65c-mcb-1p-c32",
+  "real": 3,
+  "src": "/3d/real/simon-smb65c-mcb-1p-c32/1.webp?v=s1"
+ },
+ "SIMON-Si091": {
+  "rdir": "simon-smb65c-mcb-2p-c40",
+  "real": 3,
+  "src": "/3d/real/simon-smb65c-mcb-2p-c40/1.webp?v=s1"
+ },
+ "SIMON-Si103": {
+  "rdir": "simon-smb65c-mcb-3p-c63",
+  "real": 3,
+  "src": "/3d/real/simon-smb65c-mcb-3p-c63/1.webp?v=s1"
+ },
+ "SIMON-Sis174": {
+  "rdir": "simon-i7-3gang-smart-scene-switch-module-grey",
+  "real": 3,
+  "src": "/3d/real/simon-i7-3gang-smart-scene-switch-module-grey/1.webp?v=s1"
  }
 }
