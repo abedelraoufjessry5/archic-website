@@ -1,0 +1,432 @@
+{
+ "SIMON-Si004B3": {
+  "rdir": "simon-fl30-led-floodlight-1",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-1/1.webp?v=s1"
+ },
+ "SIMON-Si005B3": {
+  "rdir": "simon-fl30-led-floodlight-2",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-2/1.webp?v=s1"
+ },
+ "SIMON-Si005B4": {
+  "rdir": "simon-fl30-led-floodlight-2",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-2/1.webp?v=s1"
+ },
+ "SIMON-Si005B6": {
+  "rdir": "simon-fl30-led-floodlight-2",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-2/1.webp?v=s1"
+ },
+ "SIMON-Si006B3": {
+  "rdir": "simon-fl30-led-floodlight-3",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-3/1.webp?v=s1"
+ },
+ "SIMON-Si006B4": {
+  "rdir": "simon-fl30-led-floodlight-3",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-3/1.webp?v=s1"
+ },
+ "SIMON-Si006B6": {
+  "rdir": "simon-fl30-led-floodlight-3",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-3/1.webp?v=s1"
+ },
+ "SIMON-Si232B": {
+  "rdir": "simon-fl52-led-floodlight-1",
+  "real": 1,
+  "src": "/3d/real/simon-fl52-led-floodlight-1/1.webp?v=s1"
+ },
+ "SIMON-Si234B": {
+  "rdir": "simon-fl52-led-floodlight-2",
+  "real": 1,
+  "src": "/3d/real/simon-fl52-led-floodlight-2/1.webp?v=s1"
+ },
+ "SIMON-Si236B": {
+  "rdir": "simon-fl52-led-floodlight-3",
+  "real": 1,
+  "src": "/3d/real/simon-fl52-led-floodlight-3/1.webp?v=s1"
+ },
+ "SIMON-Si216B": {
+  "rdir": "simon-hb32-led-highbay",
+  "real": 1,
+  "src": "/3d/real/simon-hb32-led-highbay/1.webp?v=s1"
+ },
+ "SIMON-Si289B": {
+  "rdir": "simon-hb32c-led-highbay",
+  "real": 2,
+  "src": "/3d/real/simon-hb32c-led-highbay/1.webp?v=s1"
+ },
+ "SIMON-Si223B3": {
+  "rdir": "simon-sfl39-solar-floodlight",
+  "real": 1,
+  "src": "/3d/real/simon-sfl39-solar-floodlight/1.webp?v=s1"
+ },
+ "SIMON-Si313B3": {
+  "rdir": "simon-rs20-led-track-light",
+  "real": 1,
+  "src": "/3d/real/simon-rs20-led-track-light/1.webp?v=s1"
+ },
+ "SIMON-Si150W4": {
+  "rdir": "simon-pl22e-led-panel-600x600",
+  "real": 1,
+  "src": "/3d/real/simon-pl22e-led-panel-600x600/1.webp?v=s1"
+ },
+ "SIMON-Si186W3": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si186W4": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si186W6": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si187W3": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si187W4": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si187W6": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si188W3": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si188W4": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si189W3": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si189W6": {
+  "rdir": "simon-t5-led-batten",
+  "real": 1,
+  "src": "/3d/real/simon-t5-led-batten/1.webp?v=s1"
+ },
+ "SIMON-Si190W3": {
+  "rdir": "simon-valor-led-a60-bulb-9w-e27",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-a60-bulb-9w-e27/1.webp?v=s1"
+ },
+ "SIMON-Si167W3": {
+  "rdir": "simon-led-g9-capsule-3w",
+  "real": 1,
+  "src": "/3d/real/simon-led-g9-capsule-3w/1.webp?v=s1"
+ },
+ "SIMON-Si145W3": {
+  "rdir": "simon-cs20a-24v-led-strip-12w-m",
+  "real": 1,
+  "src": "/3d/real/simon-cs20a-24v-led-strip-12w-m/1.webp?v=s1"
+ },
+ "SIMON-Si145W4": {
+  "rdir": "simon-cs20a-24v-led-strip-12w-m",
+  "real": 1,
+  "src": "/3d/real/simon-cs20a-24v-led-strip-12w-m/1.webp?v=s1"
+ },
+ "SIMON-Si183W4": {
+  "rdir": "simon-cs20-24v-led-strip-ip65",
+  "real": 1,
+  "src": "/3d/real/simon-cs20-24v-led-strip-ip65/1.webp?v=s1"
+ },
+ "SIMON-Si146W4": {
+  "rdir": "simon-valor-ch22-hv-strip-220v",
+  "real": 1,
+  "src": "/3d/real/simon-valor-ch22-hv-strip-220v/1.webp?v=s1"
+ },
+ "SIMON-Si016W3": {
+  "rdir": "simon-valor-led-downlight-r100",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r100/1.webp?v=s1"
+ },
+ "SIMON-Si016W4": {
+  "rdir": "simon-valor-led-downlight-r100",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r100/1.webp?v=s1"
+ },
+ "SIMON-Si016W6": {
+  "rdir": "simon-valor-led-downlight-r100",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r100/1.webp?v=s1"
+ },
+ "SIMON-Si018W3": {
+  "rdir": "simon-valor-led-downlight-r125",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r125/1.webp?v=s1"
+ },
+ "SIMON-Si018W4": {
+  "rdir": "simon-valor-led-downlight-r125",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r125/1.webp?v=s1"
+ },
+ "SIMON-Si018W6": {
+  "rdir": "simon-valor-led-downlight-r125",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r125/1.webp?v=s1"
+ },
+ "SIMON-Si019W4": {
+  "rdir": "simon-valor-led-downlight-r150",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r150/1.webp?v=s1"
+ },
+ "SIMON-Si022W4": {
+  "rdir": "simon-valor-led-downlight-r200",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r200/1.webp?v=s1"
+ },
+ "SIMON-Si022W6": {
+  "rdir": "simon-valor-led-downlight-r200",
+  "real": 1,
+  "src": "/3d/real/simon-valor-led-downlight-r200/1.webp?v=s1"
+ },
+ "SIMON-Si032W3": {
+  "rdir": "simon-cp20-led-spotlight-5w-7w-cut-68-75",
+  "real": 1,
+  "src": "/3d/real/simon-cp20-led-spotlight-5w-7w-cut-68-75/1.webp?v=s1"
+ },
+ "SIMON-Si032W4": {
+  "rdir": "simon-cp20-led-spotlight-5w-7w-cut-68-75",
+  "real": 1,
+  "src": "/3d/real/simon-cp20-led-spotlight-5w-7w-cut-68-75/1.webp?v=s1"
+ },
+ "SIMON-Si032W6": {
+  "rdir": "simon-cp20-led-spotlight-5w-7w-cut-68-75",
+  "real": 1,
+  "src": "/3d/real/simon-cp20-led-spotlight-5w-7w-cut-68-75/1.webp?v=s1"
+ },
+ "SIMON-Si034W3": {
+  "rdir": "simon-cp20-led-spotlight-12w-cut-100-105",
+  "real": 1,
+  "src": "/3d/real/simon-cp20-led-spotlight-12w-cut-100-105/1.webp?v=s1"
+ },
+ "SIMON-Si034W4": {
+  "rdir": "simon-cp20-led-spotlight-12w-cut-100-105",
+  "real": 1,
+  "src": "/3d/real/simon-cp20-led-spotlight-12w-cut-100-105/1.webp?v=s1"
+ },
+ "SIMON-Si035B3-36": {
+  "rdir": "simon-duro-kc1-led-module-1",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-1/1.webp?v=s1"
+ },
+ "SIMON-Si035B3-60": {
+  "rdir": "simon-duro-kc1-led-module-1",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-1/1.webp?v=s1"
+ },
+ "SIMON-Si035B4": {
+  "rdir": "simon-duro-kc1-led-module-1",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-1/1.webp?v=s1"
+ },
+ "SIMON-Si036B3-36": {
+  "rdir": "simon-duro-kc1-led-module-2",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-2/1.webp?v=s1"
+ },
+ "SIMON-Si036B3-60": {
+  "rdir": "simon-duro-kc1-led-module-2",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-2/1.webp?v=s1"
+ },
+ "SIMON-Si036B4-36": {
+  "rdir": "simon-duro-kc1-led-module-2",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-2/1.webp?v=s1"
+ },
+ "SIMON-Si036B4-60": {
+  "rdir": "simon-duro-kc1-led-module-2",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-led-module-2/1.webp?v=s1"
+ },
+ "SIMON-Si046B": {
+  "rdir": "simon-duro-kc1-frame-10deg-anti-glare-1",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-frame-10deg-anti-glare-1/1.webp?v=s1"
+ },
+ "SIMON-Si046W": {
+  "rdir": "simon-duro-kc1-frame-10deg-anti-glare-2",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-frame-10deg-anti-glare-2/1.webp?v=s1"
+ },
+ "SIMON-Si056W": {
+  "rdir": "simon-duro-kc1-round-embedded-frame",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-round-embedded-frame/1.webp?v=s1"
+ },
+ "SIMON-Si064W": {
+  "rdir": "simon-duro-kc1-anti-glare-plastic-frame",
+  "real": 1,
+  "src": "/3d/real/simon-duro-kc1-anti-glare-plastic-frame/1.webp?v=s1"
+ },
+ "SIMON-Si075W3": {
+  "rdir": "simon-cd20-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd20-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si075W4": {
+  "rdir": "simon-cd20-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd20-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si076W4": {
+  "rdir": "simon-cd20-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd20-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si076W6": {
+  "rdir": "simon-cd20-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd20-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si077W4": {
+  "rdir": "simon-cd20-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd20-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si077W6": {
+  "rdir": "simon-cd20-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd20-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si180W4": {
+  "rdir": "simon-cp36-led-spotlight",
+  "real": 1,
+  "src": "/3d/real/simon-cp36-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si181W4": {
+  "rdir": "simon-cp36-led-spotlight",
+  "real": 1,
+  "src": "/3d/real/simon-cp36-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si182W4": {
+  "rdir": "simon-cp36-led-spotlight",
+  "real": 1,
+  "src": "/3d/real/simon-cp36-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si323W4": {
+  "rdir": "simon-cd30s-led-downlight",
+  "real": 1,
+  "src": "/3d/real/simon-cd30s-led-downlight/1.webp?v=s1"
+ },
+ "SIMON-Si336W3": {
+  "rdir": "simon-cp35-led-spotlight",
+  "real": 2,
+  "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si336W4": {
+  "rdir": "simon-cp35-led-spotlight",
+  "real": 2,
+  "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si338W3": {
+  "rdir": "simon-cp35-led-spotlight",
+  "real": 2,
+  "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si338W4": {
+  "rdir": "simon-cp35-led-spotlight",
+  "real": 2,
+  "src": "/3d/real/simon-cp35-led-spotlight/1.webp?v=s1"
+ },
+ "SIMON-Si087": {
+  "rdir": "simon-smb65c-mcb-2p-1",
+  "real": 1,
+  "src": "/3d/real/simon-smb65c-mcb-2p-1/1.webp?v=s1"
+ },
+ "SIMON-Sis160": {
+  "rdir": "simon-i7-smart-switch-module-grey-white-2",
+  "real": 1,
+  "src": "/3d/real/simon-i7-smart-switch-module-grey-white-2/1.webp?v=s1"
+ },
+ "SIMON-Sis163": {
+  "rdir": "simon-i7-smart-switch-module-grey-white-3",
+  "real": 1,
+  "src": "/3d/real/simon-i7-smart-switch-module-grey-white-3/1.webp?v=s1"
+ },
+ "SIMON-Sis7": {
+  "rdir": "simon-i7-smart-switch-module-grey-white-1",
+  "real": 1,
+  "src": "/3d/real/simon-i7-smart-switch-module-grey-white-1/1.webp?v=s1"
+ },
+ "SIMON-Sis112": {
+  "rdir": "simon-smart-gas-detector-zigbee",
+  "real": 1,
+  "src": "/3d/real/simon-smart-gas-detector-zigbee/1.webp?v=s1"
+ },
+ "SIMON-Sis113": {
+  "rdir": "simon-smart-smoke-alarm-zigbee",
+  "real": 1,
+  "src": "/3d/real/simon-smart-smoke-alarm-zigbee/1.webp?v=s1"
+ },
+ "SIMON-Sis115": {
+  "rdir": "simon-smart-pir-motion-sensor-zigbee",
+  "real": 1,
+  "src": "/3d/real/simon-smart-pir-motion-sensor-zigbee/1.webp?v=s1"
+ },
+ "SIMON-Sis116": {
+  "rdir": "simon-smart-temperature-humidity-sensor-zigbee",
+  "real": 1,
+  "src": "/3d/real/simon-smart-temperature-humidity-sensor-zigbee/1.webp?v=s1"
+ },
+ "SIMON-Sis117": {
+  "rdir": "simon-smart-door-window-sensor-zigbee",
+  "real": 1,
+  "src": "/3d/real/simon-smart-door-window-sensor-zigbee/1.webp?v=s1"
+ },
+ "SIMON-Sis121": {
+  "rdir": "simon-smart-rf-ir-remote-controller-wifi",
+  "real": 1,
+  "src": "/3d/real/simon-smart-rf-ir-remote-controller-wifi/1.webp?v=s1"
+ },
+ "SIMON-Sis134": {
+  "rdir": "simon-lk33-smart-lock",
+  "real": 1,
+  "src": "/3d/real/simon-lk33-smart-lock/1.webp?v=s1"
+ },
+ "SIMON-Sis149": {
+  "rdir": "simon-smart-curtain-motor-zigbee",
+  "real": 1,
+  "src": "/3d/real/simon-smart-curtain-motor-zigbee/1.webp?v=s1"
+ },
+ "SIMON-Sis152": {
+  "rdir": "simon-simpad86-multi-control-panel",
+  "real": 3,
+  "src": "/3d/real/simon-simpad86-multi-control-panel/1.webp?v=s1"
+ },
+ "SIMON-Si001B4": {
+  "rdir": "simon-fl30-led-floodlight-small-1",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-small-1/1.webp?v=s1"
+ },
+ "SIMON-Si002B4": {
+  "rdir": "simon-fl30-led-floodlight-small-2",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-small-2/1.webp?v=s1"
+ },
+ "SIMON-Si003B4": {
+  "rdir": "simon-fl30-led-floodlight-small-3",
+  "real": 1,
+  "src": "/3d/real/simon-fl30-led-floodlight-small-3/1.webp?v=s1"
+ }
+}
