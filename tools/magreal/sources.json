@@ -1,0 +1,4274 @@
+{
+"LF01B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x66.png",
+"kind": "emb",
+"size": [
+232,
+178
+],
+"ref_size": [
+648,
+394
+]
+},
+"LF01GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x38.png",
+"kind": "emb",
+"size": [
+431,
+447
+],
+"ref_size": [
+670,
+420
+]
+},
+"LF02B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x65.png",
+"kind": "emb",
+"size": [
+291,
+205
+],
+"ref_size": [
+479,
+295
+]
+},
+"LF03B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x65.png",
+"kind": "emb",
+"size": [
+291,
+205
+],
+"ref_size": [
+479,
+295
+]
+},
+"LF40B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x65.png",
+"kind": "emb",
+"size": [
+291,
+205
+],
+"ref_size": [
+479,
+295
+]
+},
+"LF02GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x43.png",
+"kind": "emb",
+"size": [
+546,
+467
+],
+"ref_size": [
+497,
+420
+]
+},
+"LF03GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x43.png",
+"kind": "emb",
+"size": [
+546,
+467
+],
+"ref_size": [
+497,
+420
+]
+},
+"LF04B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x73.png",
+"kind": "emb",
+"size": [
+604,
+524
+],
+"ref_size": [
+420,
+356
+]
+},
+"LF04GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x54.png",
+"kind": "emb",
+"size": [
+1352,
+935
+],
+"ref_size": [
+445,
+405
+]
+},
+"LF34B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x55.png",
+"kind": "emb",
+"size": [
+558,
+257
+],
+"ref_size": [
+608,
+265
+]
+},
+"LF34GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x47.png",
+"kind": "emb",
+"size": [
+467,
+283
+],
+"ref_size": [
+496,
+241
+]
+},
+"LF35B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x55.png",
+"kind": "emb",
+"size": [
+558,
+257
+],
+"ref_size": [
+608,
+265
+]
+},
+"LF35GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x47.png",
+"kind": "emb",
+"size": [
+467,
+283
+],
+"ref_size": [
+496,
+241
+]
+},
+"LF05B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x57.png",
+"kind": "emb",
+"size": [
+546,
+338
+],
+"ref_size": [
+606,
+276
+]
+},
+"LF05GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x45.png",
+"kind": "emb",
+"size": [
+654,
+227
+],
+"ref_size": [
+585,
+319
+]
+},
+"LF06B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x57.png",
+"kind": "emb",
+"size": [
+546,
+338
+],
+"ref_size": [
+606,
+276
+]
+},
+"LF06GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x45.png",
+"kind": "emb",
+"size": [
+654,
+227
+],
+"ref_size": [
+585,
+319
+]
+},
+"LF07B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x59.png",
+"kind": "emb",
+"size": [
+203,
+307
+],
+"ref_size": [
+148,
+256
+]
+},
+"LF07GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x48.png",
+"kind": "emb",
+"size": [
+360,
+516
+],
+"ref_size": [
+238,
+363
+]
+},
+"LF08B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x63.png",
+"kind": "emb",
+"size": [
+167,
+283
+],
+"ref_size": [
+101,
+214
+]
+},
+"LF08GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x40.png",
+"kind": "emb",
+"size": [
+185,
+330
+],
+"ref_size": [
+117,
+247
+]
+},
+"LF09B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x61.png",
+"kind": "emb",
+"size": [
+146,
+279
+],
+"ref_size": [
+102,
+218
+]
+},
+"LF09GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x42.png",
+"kind": "emb",
+"size": [
+184,
+335
+],
+"ref_size": [
+119,
+254
+]
+},
+"LF10B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x67.png",
+"kind": "emb",
+"size": [
+124,
+316
+],
+"ref_size": [
+93,
+203
+]
+},
+"LF10GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x50.png",
+"kind": "emb",
+"size": [
+229,
+544
+],
+"ref_size": [
+117,
+310
+]
+},
+"LF11B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x68.png",
+"kind": "emb",
+"size": [
+127,
+304
+],
+"ref_size": [
+79,
+172
+]
+},
+"LF11GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x49.png",
+"kind": "emb",
+"size": [
+334,
+629
+],
+"ref_size": [
+117,
+321
+]
+},
+"LF36B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x69.png",
+"kind": "emb",
+"size": [
+359,
+730
+],
+"ref_size": [
+129,
+179
+]
+},
+"LF36GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-1-x51.png",
+"kind": "emb",
+"size": [
+444,
+805
+],
+"ref_size": [
+222,
+340
+]
+},
+"LF37B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x71.png",
+"kind": "emb",
+"size": [
+227,
+524
+],
+"ref_size": [
+72,
+173
+]
+},
+"LF37GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x69.png",
+"kind": "emb",
+"size": [
+289,
+630
+],
+"ref_size": [
+106,
+266
+]
+},
+"LF38B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x70.png",
+"kind": "emb",
+"size": [
+189,
+539
+],
+"ref_size": [
+70,
+170
+]
+},
+"LF38GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x70.png",
+"kind": "emb",
+"size": [
+189,
+534
+],
+"ref_size": [
+108,
+273
+]
+},
+"LF12B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x78.png",
+"kind": "emb",
+"size": [
+349,
+340
+],
+"ref_size": [
+283,
+288
+]
+},
+"LF13B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x78.png",
+"kind": "emb",
+"size": [
+349,
+340
+],
+"ref_size": [
+283,
+288
+]
+},
+"LF12GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x72.png",
+"kind": "emb",
+"size": [
+242,
+970
+],
+"ref_size": [
+297,
+351
+]
+},
+"LF13GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x72.png",
+"kind": "emb",
+"size": [
+242,
+970
+],
+"ref_size": [
+297,
+351
+]
+},
+"LF39B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-1-x79.png",
+"kind": "emb",
+"size": [
+350,
+176
+],
+"ref_size": [
+244,
+219
+]
+},
+"LF39GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x67.png",
+"kind": "emb",
+"size": [
+462,
+280
+],
+"ref_size": [
+315,
+280
+]
+},
+"LF14B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x88.png",
+"kind": "emb",
+"size": [
+209,
+187
+],
+"ref_size": [
+144,
+167
+]
+},
+"LF14GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x74.png",
+"kind": "emb",
+"size": [
+104,
+93
+],
+"ref_size": [
+181,
+222
+]
+},
+"LF15B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x108.png",
+"kind": "emb",
+"size": [
+449,
+429
+],
+"ref_size": [
+241,
+241
+]
+},
+"LF16B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x85.png",
+"kind": "emb",
+"size": [
+297,
+304
+],
+"ref_size": [
+232,
+248
+]
+},
+"LF16GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x73.png",
+"kind": "emb",
+"size": [
+232,
+302
+],
+"ref_size": [
+190,
+223
+]
+},
+"LF17B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x86.png",
+"kind": "emb",
+"size": [
+145,
+205
+],
+"ref_size": [
+164,
+218
+]
+},
+"LF17GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x66.png",
+"kind": "emb",
+"size": [
+269,
+374
+],
+"ref_size": [
+170,
+232
+]
+},
+"LF18B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x90.png",
+"kind": "emb",
+"size": [
+124,
+204
+],
+"ref_size": [
+123,
+314
+]
+},
+"LF18GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x60.png",
+"kind": "emb",
+"size": [
+237,
+424
+],
+"ref_size": [
+121,
+325
+]
+},
+"LF19B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x90.png",
+"kind": "emb",
+"size": [
+124,
+204
+],
+"ref_size": [
+123,
+314
+]
+},
+"LF19GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x60.png",
+"kind": "emb",
+"size": [
+237,
+424
+],
+"ref_size": [
+121,
+325
+]
+},
+"LF22B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x92.png",
+"kind": "emb",
+"size": [
+105,
+211
+],
+"ref_size": [
+126,
+323
+]
+},
+"LF22GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x65.png",
+"kind": "emb",
+"size": [
+291,
+596
+],
+"ref_size": [
+118,
+324
+]
+},
+"LF24B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x94.png",
+"kind": "emb",
+"size": [
+117,
+202
+],
+"ref_size": [
+179,
+329
+]
+},
+"LF24GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x71.png",
+"kind": "emb",
+"size": [
+441,
+746
+],
+"ref_size": [
+192,
+319
+]
+},
+"LF25B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x94.png",
+"kind": "emb",
+"size": [
+117,
+202
+],
+"ref_size": [
+179,
+329
+]
+},
+"LF25GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x71.png",
+"kind": "emb",
+"size": [
+441,
+746
+],
+"ref_size": [
+192,
+319
+]
+},
+"LF26B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x96.png",
+"kind": "emb",
+"size": [
+126,
+179
+],
+"ref_size": [
+176,
+287
+]
+},
+"LF26GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x61.png",
+"kind": "emb",
+"size": [
+309,
+477
+],
+"ref_size": [
+156,
+294
+]
+},
+"LF28B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x104.png",
+"kind": "emb",
+"size": [
+189,
+259
+],
+"ref_size": [
+279,
+195
+]
+},
+"LF28GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x62.png",
+"kind": "emb",
+"size": [
+475,
+341
+],
+"ref_size": [
+332,
+198
+]
+},
+"LF29B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x102.png",
+"kind": "emb",
+"size": [
+303,
+166
+],
+"ref_size": [
+477,
+235
+]
+},
+"LF29GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x63.png",
+"kind": "emb",
+"size": [
+757,
+440
+],
+"ref_size": [
+468,
+272
+]
+},
+"LF30B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x106.png",
+"kind": "emb",
+"size": [
+308,
+175
+],
+"ref_size": [
+473,
+236
+]
+},
+"LF30GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-2-x64.png",
+"kind": "emb",
+"size": [
+836,
+476
+],
+"ref_size": [
+439,
+238
+]
+},
+"LF31B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x98.png",
+"kind": "emb",
+"size": [
+236,
+321
+],
+"ref_size": [
+184,
+251
+]
+},
+"LF31GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-3-x79.png",
+"kind": "emb",
+"size": [
+292,
+379
+],
+"ref_size": [
+212,
+302
+]
+},
+"LF32B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x107.png",
+"kind": "emb",
+"size": [
+186,
+200
+],
+"ref_size": [
+227,
+251
+]
+},
+"LF33B": {
+"file": "emb/LF_Loft_Track_Magnetic_BLACK-2-x100.png",
+"kind": "emb",
+"size": [
+135,
+372
+],
+"ref_size": [
+233,
+311
+]
+},
+"LF32GD": {
+"file": "emb/LF_Loft_Track_Magnetic_GOLD-3-x81.png",
+"kind": "emb",
+"size": [
+443,
+491
+],
+"ref_size": [
+294,
+380
+]
+},
+"MG1": {
+"file": "emb/MG_Magnet_Light-1-x27.png",
+"kind": "emb",
+"size": [
+481,
+521
+],
+"ref_size": [
+317,
+361
+]
+},
+"MG2": {
+"file": "emb/MG_Magnet_Light-1-x26.png",
+"kind": "emb",
+"size": [
+175,
+183
+],
+"ref_size": [
+305,
+327
+]
+},
+"MG3": {
+"file": "emb/MG_Magnet_Light-1-x29.png",
+"kind": "emb",
+"size": [
+478,
+531
+],
+"ref_size": [
+309,
+335
+]
+},
+"MG4": {
+"file": "emb/MG_Magnet_Light-1-x28.png",
+"kind": "emb",
+"size": [
+174,
+185
+],
+"ref_size": [
+301,
+329
+]
+},
+"MG128": {
+"file": "emb/MG_Magnet_Light-1-x23.png",
+"kind": "emb",
+"size": [
+173,
+187
+],
+"ref_size": [
+300,
+333
+]
+},
+"MG6": {
+"file": "emb/MG_Magnet_Light-1-x31.png",
+"kind": "emb",
+"size": [
+371,
+326
+],
+"ref_size": [
+263,
+314
+]
+},
+"MG8": {
+"file": "emb/MG_Magnet_Light-1-x22.png",
+"kind": "emb",
+"size": [
+234,
+139
+],
+"ref_size": [
+378,
+269
+]
+},
+"MG10": {
+"file": "emb/MG_Magnet_Light-1-x21.png",
+"kind": "emb",
+"size": [
+104,
+94
+],
+"ref_size": [
+383,
+291
+]
+},
+"MG12": {
+"file": "emb/MG_Magnet_Light-1-x20.png",
+"kind": "emb",
+"size": [
+231,
+177
+],
+"ref_size": [
+392,
+335
+]
+},
+"MG130": {
+"file": "emb/MG_Magnet_Light-1-x24.png",
+"kind": "emb",
+"size": [
+287,
+322
+],
+"ref_size": [
+290,
+348
+]
+},
+"MG131": {
+"file": "emb/MG_Magnet_Light-1-x25.png",
+"kind": "emb",
+"size": [
+286,
+313
+],
+"ref_size": [
+329,
+333
+]
+},
+"MG5": {
+"file": "emb/MG_Magnet_Light-1-x31.png",
+"kind": "emb",
+"size": [
+371,
+326
+],
+"ref_size": [
+255,
+298
+]
+},
+"MG7": {
+"file": "emb/MG_Magnet_Light-1-x30.png",
+"kind": "emb",
+"size": [
+182,
+125
+],
+"ref_size": [
+336,
+234
+]
+},
+"MG9": {
+"file": "emb/MG_Magnet_Light-2-x54.png",
+"kind": "emb",
+"size": [
+104,
+125
+],
+"ref_size": [
+317,
+285
+]
+},
+"MG11": {
+"file": "emb/MG_Magnet_Light-2-x20.png",
+"kind": "emb",
+"size": [
+231,
+177
+],
+"ref_size": [
+380,
+333
+]
+},
+"MG14": {
+"file": "emb/MG_Magnet_Light-2-x50.png",
+"kind": "emb",
+"size": [
+548,
+379
+],
+"ref_size": [
+289,
+229
+]
+},
+"MG15": {
+"file": "/home/claude/mag/pics/MG15.png",
+"kind": "ref",
+"size": [
+312,
+172
+],
+"ref_size": [
+312,
+172
+]
+},
+"MG16": {
+"file": "emb/MG_Magnet_Light-2-x53.png",
+"kind": "emb",
+"size": [
+284,
+88
+],
+"ref_size": [
+400,
+148
+]
+},
+"MG19": {
+"file": "emb/MG_Magnet_Light-2-x56.png",
+"kind": "emb",
+"size": [
+443,
+165
+],
+"ref_size": [
+453,
+175
+]
+},
+"MG20": {
+"file": "emb/MG_Magnet_Light-2-x70.png",
+"kind": "emb",
+"size": [
+537,
+194
+],
+"ref_size": [
+474,
+156
+]
+},
+"MG21": {
+"file": "emb/MG_Magnet_Light-2-x57.png",
+"kind": "emb",
+"size": [
+206,
+179
+],
+"ref_size": [
+214,
+214
+]
+},
+"MG17": {
+"file": "emb/MG_Magnet_Light-2-x48.png",
+"kind": "emb",
+"size": [
+204,
+72
+],
+"ref_size": [
+432,
+240
+]
+},
+"MG136": {
+"file": "emb/MG_Magnet_Light-2-x74.png",
+"kind": "emb",
+"size": [
+249,
+153
+],
+"ref_size": [
+411,
+268
+]
+},
+"MG18": {
+"file": "emb/MG_Magnet_Light-2-x49.png",
+"kind": "emb",
+"size": [
+124,
+69
+],
+"ref_size": [
+393,
+230
+]
+},
+"MG137": {
+"file": "emb/MG_Magnet_Light-2-x64.png",
+"kind": "emb",
+"size": [
+111,
+80
+],
+"ref_size": [
+403,
+267
+]
+},
+"MG129": {
+"file": "emb/MG_Magnet_Light-2-x58.png",
+"kind": "emb",
+"size": [
+226,
+269
+],
+"ref_size": [
+253,
+269
+]
+},
+"MG60": {
+"file": "emb/MG_Magnet_Light-2-x71.png",
+"kind": "emb",
+"size": [
+232,
+157
+],
+"ref_size": [
+652,
+448
+]
+},
+"MG61": {
+"file": "emb/MG_Magnet_Light-2-x71.png",
+"kind": "emb",
+"size": [
+232,
+157
+],
+"ref_size": [
+652,
+448
+]
+},
+"MG62": {
+"file": "emb/MG_Magnet_Light-2-x72.png",
+"kind": "emb",
+"size": [
+207,
+118
+],
+"ref_size": [
+535,
+370
+]
+},
+"MG63": {
+"file": "emb/MG_Magnet_Light-2-x72.png",
+"kind": "emb",
+"size": [
+207,
+118
+],
+"ref_size": [
+535,
+370
+]
+},
+"MG64": {
+"file": "emb/MG_Magnet_Light-2-x72.png",
+"kind": "emb",
+"size": [
+207,
+118
+],
+"ref_size": [
+535,
+370
+]
+},
+"MG69": {
+"file": "emb/MG_Magnet_Light-3-x102.png",
+"kind": "emb",
+"size": [
+227,
+38
+],
+"ref_size": [
+203,
+54
+]
+},
+"MG70": {
+"file": "emb/MG_Magnet_Light-3-x102.png",
+"kind": "emb",
+"size": [
+227,
+38
+],
+"ref_size": [
+203,
+54
+]
+},
+"MG140": {
+"file": "emb/MG_Magnet_Light-3-x102.png",
+"kind": "emb",
+"size": [
+227,
+38
+],
+"ref_size": [
+203,
+54
+]
+},
+"MG71": {
+"file": "emb/MG_Magnet_Light-3-x101.png",
+"kind": "emb",
+"size": [
+267,
+44
+],
+"ref_size": [
+210,
+57
+]
+},
+"MG72": {
+"file": "emb/MG_Magnet_Light-3-x101.png",
+"kind": "emb",
+"size": [
+267,
+44
+],
+"ref_size": [
+210,
+57
+]
+},
+"MG141": {
+"file": "emb/MG_Magnet_Light-3-x101.png",
+"kind": "emb",
+"size": [
+267,
+44
+],
+"ref_size": [
+210,
+57
+]
+},
+"MG73": {
+"file": "emb/MG_Magnet_Light-3-x78.png",
+"kind": "emb",
+"size": [
+266,
+44
+],
+"ref_size": [
+215,
+55
+]
+},
+"MG74": {
+"file": "emb/MG_Magnet_Light-3-x78.png",
+"kind": "emb",
+"size": [
+266,
+44
+],
+"ref_size": [
+215,
+55
+]
+},
+"MG142": {
+"file": "emb/MG_Magnet_Light-3-x78.png",
+"kind": "emb",
+"size": [
+266,
+44
+],
+"ref_size": [
+215,
+55
+]
+},
+"MG82": {
+"file": "emb/MG_Magnet_Light-3-x99.png",
+"kind": "emb",
+"size": [
+253,
+77
+],
+"ref_size": [
+181,
+89
+]
+},
+"MG83": {
+"file": "emb/MG_Magnet_Light-3-x99.png",
+"kind": "emb",
+"size": [
+253,
+77
+],
+"ref_size": [
+181,
+89
+]
+},
+"MG143": {
+"file": "emb/MG_Magnet_Light-3-x99.png",
+"kind": "emb",
+"size": [
+253,
+77
+],
+"ref_size": [
+181,
+89
+]
+},
+"MG84": {
+"file": "emb/MG_Magnet_Light-3-x80.png",
+"kind": "emb",
+"size": [
+223,
+85
+],
+"ref_size": [
+215,
+95
+]
+},
+"MG85": {
+"file": "emb/MG_Magnet_Light-3-x80.png",
+"kind": "emb",
+"size": [
+223,
+85
+],
+"ref_size": [
+215,
+95
+]
+},
+"MG144": {
+"file": "emb/MG_Magnet_Light-3-x80.png",
+"kind": "emb",
+"size": [
+223,
+85
+],
+"ref_size": [
+215,
+95
+]
+},
+"MG92": {
+"file": "emb/MG_Magnet_Light-3-x97.png",
+"kind": "emb",
+"size": [
+606,
+252
+],
+"ref_size": [
+169,
+75
+]
+},
+"MG93": {
+"file": "emb/MG_Magnet_Light-3-x97.png",
+"kind": "emb",
+"size": [
+606,
+252
+],
+"ref_size": [
+169,
+75
+]
+},
+"MG145": {
+"file": "emb/MG_Magnet_Light-3-x97.png",
+"kind": "emb",
+"size": [
+606,
+252
+],
+"ref_size": [
+169,
+75
+]
+},
+"MG94": {
+"file": "emb/MG_Magnet_Light-3-x95.png",
+"kind": "emb",
+"size": [
+906,
+247
+],
+"ref_size": [
+196,
+64
+]
+},
+"MG95": {
+"file": "emb/MG_Magnet_Light-3-x95.png",
+"kind": "emb",
+"size": [
+906,
+247
+],
+"ref_size": [
+196,
+64
+]
+},
+"MG146": {
+"file": "emb/MG_Magnet_Light-3-x95.png",
+"kind": "emb",
+"size": [
+906,
+247
+],
+"ref_size": [
+196,
+64
+]
+},
+"MG41": {
+"file": "emb/MG_Magnet_Light-3-x85.png",
+"kind": "emb",
+"size": [
+575,
+456
+],
+"ref_size": [
+98,
+89
+]
+},
+"MG98": {
+"file": "emb/MG_Magnet_Light-3-x85.png",
+"kind": "emb",
+"size": [
+575,
+456
+],
+"ref_size": [
+98,
+89
+]
+},
+"MG147": {
+"file": "emb/MG_Magnet_Light-3-x85.png",
+"kind": "emb",
+"size": [
+575,
+456
+],
+"ref_size": [
+98,
+89
+]
+},
+"MG42": {
+"file": "emb/MG_Magnet_Light-3-x93.png",
+"kind": "emb",
+"size": [
+641,
+348
+],
+"ref_size": [
+186,
+87
+]
+},
+"MG99": {
+"file": "emb/MG_Magnet_Light-3-x93.png",
+"kind": "emb",
+"size": [
+641,
+348
+],
+"ref_size": [
+186,
+87
+]
+},
+"MG148": {
+"file": "emb/MG_Magnet_Light-3-x93.png",
+"kind": "emb",
+"size": [
+641,
+348
+],
+"ref_size": [
+186,
+87
+]
+},
+"MG124": {
+"file": "emb/MG_Magnet_Light-3-x92.png",
+"kind": "emb",
+"size": [
+195,
+96
+],
+"ref_size": [
+129,
+100
+]
+},
+"MG126": {
+"file": "emb/MG_Magnet_Light-3-x92.png",
+"kind": "emb",
+"size": [
+195,
+96
+],
+"ref_size": [
+129,
+100
+]
+},
+"MG149": {
+"file": "emb/MG_Magnet_Light-3-x92.png",
+"kind": "emb",
+"size": [
+195,
+96
+],
+"ref_size": [
+129,
+100
+]
+},
+"MG125": {
+"file": "emb/MG_Magnet_Light-3-x89.png",
+"kind": "emb",
+"size": [
+283,
+129
+],
+"ref_size": [
+200,
+90
+]
+},
+"MG127": {
+"file": "emb/MG_Magnet_Light-3-x89.png",
+"kind": "emb",
+"size": [
+283,
+129
+],
+"ref_size": [
+200,
+90
+]
+},
+"MG150": {
+"file": "emb/MG_Magnet_Light-3-x89.png",
+"kind": "emb",
+"size": [
+283,
+129
+],
+"ref_size": [
+200,
+90
+]
+},
+"MG37": {
+"file": "emb/MG_Magnet_Light-3-x87.png",
+"kind": "emb",
+"size": [
+168,
+92
+],
+"ref_size": [
+155,
+91
+]
+},
+"MG96": {
+"file": "emb/MG_Magnet_Light-3-x87.png",
+"kind": "emb",
+"size": [
+168,
+92
+],
+"ref_size": [
+155,
+91
+]
+},
+"MG151": {
+"file": "emb/MG_Magnet_Light-3-x87.png",
+"kind": "emb",
+"size": [
+168,
+92
+],
+"ref_size": [
+155,
+91
+]
+},
+"MG38": {
+"file": "emb/MG_Magnet_Light-3-x86.png",
+"kind": "emb",
+"size": [
+194,
+100
+],
+"ref_size": [
+201,
+100
+]
+},
+"MG97": {
+"file": "emb/MG_Magnet_Light-3-x86.png",
+"kind": "emb",
+"size": [
+194,
+100
+],
+"ref_size": [
+201,
+100
+]
+},
+"MG152": {
+"file": "emb/MG_Magnet_Light-3-x86.png",
+"kind": "emb",
+"size": [
+194,
+100
+],
+"ref_size": [
+201,
+100
+]
+},
+"MG76": {
+"file": "emb/MG_Magnet_Light-3-x104.png",
+"kind": "emb",
+"size": [
+284,
+170
+],
+"ref_size": [
+193,
+113
+]
+},
+"MG77": {
+"file": "emb/MG_Magnet_Light-3-x104.png",
+"kind": "emb",
+"size": [
+284,
+170
+],
+"ref_size": [
+193,
+113
+]
+},
+"MG78": {
+"file": "emb/MG_Magnet_Light-4-x114.png",
+"kind": "emb",
+"size": [
+508,
+156
+],
+"ref_size": [
+355,
+151
+]
+},
+"MG79": {
+"file": "emb/MG_Magnet_Light-4-x130.png",
+"kind": "emb",
+"size": [
+235,
+87
+],
+"ref_size": [
+355,
+151
+]
+},
+"MG153": {
+"file": "emb/MG_Magnet_Light-4-x130.png",
+"kind": "emb",
+"size": [
+235,
+87
+],
+"ref_size": [
+355,
+151
+]
+},
+"MG80": {
+"file": "emb/MG_Magnet_Light-4-x130.png",
+"kind": "emb",
+"size": [
+235,
+87
+],
+"ref_size": [
+410,
+142
+]
+},
+"MG81": {
+"file": "emb/MG_Magnet_Light-4-x130.png",
+"kind": "emb",
+"size": [
+235,
+87
+],
+"ref_size": [
+410,
+142
+]
+},
+"MG154": {
+"file": "emb/MG_Magnet_Light-4-x130.png",
+"kind": "emb",
+"size": [
+235,
+87
+],
+"ref_size": [
+410,
+142
+]
+},
+"MG86": {
+"file": "emb/MG_Magnet_Light-4-x128.png",
+"kind": "emb",
+"size": [
+117,
+89
+],
+"ref_size": [
+205,
+159
+]
+},
+"MG87": {
+"file": "emb/MG_Magnet_Light-4-x128.png",
+"kind": "emb",
+"size": [
+117,
+89
+],
+"ref_size": [
+205,
+159
+]
+},
+"MG155": {
+"file": "emb/MG_Magnet_Light-4-x128.png",
+"kind": "emb",
+"size": [
+117,
+89
+],
+"ref_size": [
+205,
+159
+]
+},
+"MG88": {
+"file": "emb/MG_Magnet_Light-4-x126.png",
+"kind": "emb",
+"size": [
+169,
+90
+],
+"ref_size": [
+309,
+160
+]
+},
+"MG89": {
+"file": "emb/MG_Magnet_Light-4-x126.png",
+"kind": "emb",
+"size": [
+169,
+90
+],
+"ref_size": [
+309,
+160
+]
+},
+"MG156": {
+"file": "emb/MG_Magnet_Light-4-x126.png",
+"kind": "emb",
+"size": [
+169,
+90
+],
+"ref_size": [
+309,
+160
+]
+},
+"MG90": {
+"file": "emb/MG_Magnet_Light-4-x124.png",
+"kind": "emb",
+"size": [
+960,
+337
+],
+"ref_size": [
+351,
+134
+]
+},
+"MG91": {
+"file": "emb/MG_Magnet_Light-4-x124.png",
+"kind": "emb",
+"size": [
+960,
+337
+],
+"ref_size": [
+351,
+134
+]
+},
+"MG157": {
+"file": "emb/MG_Magnet_Light-4-x124.png",
+"kind": "emb",
+"size": [
+960,
+337
+],
+"ref_size": [
+351,
+134
+]
+},
+"MG45": {
+"file": "emb/MG_Magnet_Light-4-x122.png",
+"kind": "emb",
+"size": [
+80,
+134
+],
+"ref_size": [
+165,
+274
+]
+},
+"MG100": {
+"file": "emb/MG_Magnet_Light-4-x122.png",
+"kind": "emb",
+"size": [
+80,
+134
+],
+"ref_size": [
+165,
+274
+]
+},
+"MG46": {
+"file": "emb/MG_Magnet_Light-4-x122.png",
+"kind": "emb",
+"size": [
+80,
+134
+],
+"ref_size": [
+164,
+267
+]
+},
+"MG101": {
+"file": "emb/MG_Magnet_Light-4-x122.png",
+"kind": "emb",
+"size": [
+80,
+134
+],
+"ref_size": [
+164,
+267
+]
+},
+"MG158": {
+"file": "emb/MG_Magnet_Light-4-x122.png",
+"kind": "emb",
+"size": [
+80,
+134
+],
+"ref_size": [
+164,
+267
+]
+},
+"MG47": {
+"file": "emb/MG_Magnet_Light-4-x134.png",
+"kind": "emb",
+"size": [
+79,
+120
+],
+"ref_size": [
+166,
+245
+]
+},
+"MG102": {
+"file": "emb/MG_Magnet_Light-4-x134.png",
+"kind": "emb",
+"size": [
+79,
+120
+],
+"ref_size": [
+166,
+245
+]
+},
+"MG48": {
+"file": "emb/MG_Magnet_Light-4-x134.png",
+"kind": "emb",
+"size": [
+79,
+120
+],
+"ref_size": [
+166,
+232
+]
+},
+"MG103": {
+"file": "emb/MG_Magnet_Light-4-x121.png",
+"kind": "emb",
+"size": [
+79,
+119
+],
+"ref_size": [
+166,
+232
+]
+},
+"MG159": {
+"file": "emb/MG_Magnet_Light-4-x134.png",
+"kind": "emb",
+"size": [
+79,
+120
+],
+"ref_size": [
+166,
+232
+]
+},
+"MG44": {
+"file": "emb/MG_Magnet_Light-4-x121.png",
+"kind": "emb",
+"size": [
+79,
+119
+],
+"ref_size": [
+164,
+229
+]
+},
+"MG132": {
+"file": "emb/MG_Magnet_Light-4-x121.png",
+"kind": "emb",
+"size": [
+79,
+119
+],
+"ref_size": [
+164,
+229
+]
+},
+"MG160": {
+"file": "emb/MG_Magnet_Light-4-x121.png",
+"kind": "emb",
+"size": [
+79,
+119
+],
+"ref_size": [
+164,
+229
+]
+},
+"MG22": {
+"file": "emb/MG_Magnet_Light-4-x112.png",
+"kind": "emb",
+"size": [
+352,
+289
+],
+"ref_size": [
+235,
+177
+]
+},
+"MG104": {
+"file": "emb/MG_Magnet_Light-4-x112.png",
+"kind": "emb",
+"size": [
+352,
+289
+],
+"ref_size": [
+235,
+177
+]
+},
+"MG161": {
+"file": "emb/MG_Magnet_Light-4-x112.png",
+"kind": "emb",
+"size": [
+352,
+289
+],
+"ref_size": [
+235,
+177
+]
+},
+"MG23": {
+"file": "emb/MG_Magnet_Light-4-x119.png",
+"kind": "emb",
+"size": [
+226,
+291
+],
+"ref_size": [
+299,
+199
+]
+},
+"MG105": {
+"file": "emb/MG_Magnet_Light-4-x119.png",
+"kind": "emb",
+"size": [
+226,
+291
+],
+"ref_size": [
+299,
+199
+]
+},
+"MG162": {
+"file": "emb/MG_Magnet_Light-4-x119.png",
+"kind": "emb",
+"size": [
+226,
+291
+],
+"ref_size": [
+299,
+199
+]
+},
+"MG24": {
+"file": "emb/MG_Magnet_Light-4-x109.png",
+"kind": "emb",
+"size": [
+331,
+230
+],
+"ref_size": [
+211,
+136
+]
+},
+"MG107": {
+"file": "emb/MG_Magnet_Light-4-x109.png",
+"kind": "emb",
+"size": [
+331,
+230
+],
+"ref_size": [
+211,
+136
+]
+},
+"MG163": {
+"file": "emb/MG_Magnet_Light-4-x109.png",
+"kind": "emb",
+"size": [
+331,
+230
+],
+"ref_size": [
+211,
+136
+]
+},
+"MG25": {
+"file": "emb/MG_Magnet_Light-4-x110.png",
+"kind": "emb",
+"size": [
+719,
+414
+],
+"ref_size": [
+292,
+138
+]
+},
+"MG108": {
+"file": "emb/MG_Magnet_Light-4-x110.png",
+"kind": "emb",
+"size": [
+719,
+414
+],
+"ref_size": [
+292,
+138
+]
+},
+"MG164": {
+"file": "emb/MG_Magnet_Light-4-x110.png",
+"kind": "emb",
+"size": [
+719,
+414
+],
+"ref_size": [
+292,
+138
+]
+},
+"MG26": {
+"file": "emb/MG_Magnet_Light-5-x141.png",
+"kind": "emb",
+"size": [
+1027,
+520
+],
+"ref_size": [
+218,
+124
+]
+},
+"MG109": {
+"file": "emb/MG_Magnet_Light-5-x141.png",
+"kind": "emb",
+"size": [
+1027,
+520
+],
+"ref_size": [
+218,
+124
+]
+},
+"MG165": {
+"file": "emb/MG_Magnet_Light-5-x141.png",
+"kind": "emb",
+"size": [
+1027,
+520
+],
+"ref_size": [
+218,
+124
+]
+},
+"MG134": {
+"file": "emb/MG_Magnet_Light-5-x151.png",
+"kind": "emb",
+"size": [
+359,
+206
+],
+"ref_size": [
+218,
+143
+]
+},
+"MG135": {
+"file": "emb/MG_Magnet_Light-5-x151.png",
+"kind": "emb",
+"size": [
+359,
+206
+],
+"ref_size": [
+218,
+143
+]
+},
+"MG29": {
+"file": "emb/MG_Magnet_Light-5-x140.png",
+"kind": "emb",
+"size": [
+705,
+576
+],
+"ref_size": [
+218,
+140
+]
+},
+"MG167": {
+"file": "emb/MG_Magnet_Light-5-x140.png",
+"kind": "emb",
+"size": [
+705,
+576
+],
+"ref_size": [
+218,
+140
+]
+},
+"MG31": {
+"file": "emb/MG_Magnet_Light-5-x153.png",
+"kind": "emb",
+"size": [
+70,
+100
+],
+"ref_size": [
+218,
+144
+]
+},
+"MG112": {
+"file": "emb/MG_Magnet_Light-5-x153.png",
+"kind": "emb",
+"size": [
+70,
+100
+],
+"ref_size": [
+218,
+144
+]
+},
+"MG32": {
+"file": "emb/MG_Magnet_Light-5-x155.png",
+"kind": "emb",
+"size": [
+71,
+97
+],
+"ref_size": [
+218,
+142
+]
+},
+"MG113": {
+"file": "emb/MG_Magnet_Light-5-x155.png",
+"kind": "emb",
+"size": [
+71,
+97
+],
+"ref_size": [
+218,
+142
+]
+},
+"MG33": {
+"file": "emb/MG_Magnet_Light-5-x156.png",
+"kind": "emb",
+"size": [
+94,
+121
+],
+"ref_size": [
+218,
+143
+]
+},
+"MG114": {
+"file": "emb/MG_Magnet_Light-5-x156.png",
+"kind": "emb",
+"size": [
+94,
+121
+],
+"ref_size": [
+218,
+143
+]
+},
+"MG34": {
+"file": "emb/MG_Magnet_Light-5-x156.png",
+"kind": "emb",
+"size": [
+94,
+121
+],
+"ref_size": [
+218,
+145
+]
+},
+"MG115": {
+"file": "emb/MG_Magnet_Light-5-x146.png",
+"kind": "emb",
+"size": [
+94,
+121
+],
+"ref_size": [
+218,
+145
+]
+},
+"MG169": {
+"file": "emb/MG_Magnet_Light-5-x156.png",
+"kind": "emb",
+"size": [
+94,
+121
+],
+"ref_size": [
+218,
+145
+]
+},
+"MG50": {
+"file": "emb/MG_Magnet_Light-5-x139.png",
+"kind": "emb",
+"size": [
+24,
+168
+],
+"ref_size": [
+218,
+162
+]
+},
+"MG116": {
+"file": "emb/MG_Magnet_Light-5-x139.png",
+"kind": "emb",
+"size": [
+24,
+168
+],
+"ref_size": [
+218,
+162
+]
+},
+"MG170": {
+"file": "emb/MG_Magnet_Light-5-x139.png",
+"kind": "emb",
+"size": [
+24,
+168
+],
+"ref_size": [
+218,
+162
+]
+},
+"MG51": {
+"file": "emb/MG_Magnet_Light-5-x142.png",
+"kind": "emb",
+"size": [
+107,
+602
+],
+"ref_size": [
+218,
+162
+]
+},
+"MG117": {
+"file": "emb/MG_Magnet_Light-5-x142.png",
+"kind": "emb",
+"size": [
+107,
+602
+],
+"ref_size": [
+218,
+162
+]
+},
+"MG171": {
+"file": "emb/MG_Magnet_Light-5-x142.png",
+"kind": "emb",
+"size": [
+107,
+602
+],
+"ref_size": [
+218,
+162
+]
+},
+"MG49": {
+"file": "emb/MG_Magnet_Light-5-x149.png",
+"kind": "emb",
+"size": [
+29,
+177
+],
+"ref_size": [
+218,
+164
+]
+},
+"MG118": {
+"file": "emb/MG_Magnet_Light-5-x149.png",
+"kind": "emb",
+"size": [
+29,
+177
+],
+"ref_size": [
+218,
+164
+]
+},
+"MG172": {
+"file": "emb/MG_Magnet_Light-5-x149.png",
+"kind": "emb",
+"size": [
+29,
+177
+],
+"ref_size": [
+218,
+164
+]
+},
+"MS01": {
+"file": "emb/MS_Magnitic_Light-1-x31.png",
+"kind": "emb",
+"size": [
+568,
+319
+],
+"ref_size": [
+149,
+129
+]
+},
+"MS02": {
+"file": "emb/MS_Magnitic_Light-1-x31.png",
+"kind": "emb",
+"size": [
+568,
+319
+],
+"ref_size": [
+149,
+118
+]
+},
+"MS05": {
+"file": "emb/MS_Magnitic_Light-1-x34.png",
+"kind": "emb",
+"size": [
+723,
+420
+],
+"ref_size": [
+149,
+93
+]
+},
+"MS06": {
+"file": "emb/MS_Magnitic_Light-1-x35.png",
+"kind": "emb",
+"size": [
+685,
+373
+],
+"ref_size": [
+149,
+92
+]
+},
+"MS10": {
+"file": "emb/MS_Magnitic_Light-1-x32.png",
+"kind": "emb",
+"size": [
+217,
+301
+],
+"ref_size": [
+149,
+91
+]
+},
+"MS11": {
+"file": "emb/MS_Magnitic_Light-1-x33.png",
+"kind": "emb",
+"size": [
+275,
+326
+],
+"ref_size": [
+149,
+103
+]
+},
+"MS13": {
+"file": "emb/MS_Magnitic_Light-1-x37.png",
+"kind": "emb",
+"size": [
+737,
+395
+],
+"ref_size": [
+175,
+91
+]
+},
+"MS14": {
+"file": "emb/MS_Magnitic_Light-1-x36.png",
+"kind": "emb",
+"size": [
+578,
+317
+],
+"ref_size": [
+175,
+91
+]
+},
+"MS15": {
+"file": "emb/MS_Magnitic_Light-1-x29.png",
+"kind": "emb",
+"size": [
+357,
+253
+],
+"ref_size": [
+330,
+91
+]
+},
+"MS16": {
+"file": "src/MS16_p600.png",
+"kind": "p600",
+"size": [
+525,
+273
+],
+"ref_size": [
+175,
+91
+]
+},
+"MS17": {
+"file": "emb/MS_Magnitic_Light-1-x41.png",
+"kind": "emb",
+"size": [
+786,
+428
+],
+"ref_size": [
+175,
+89
+]
+},
+"MS22": {
+"file": "emb/MS_Magnitic_Light-1-x48.png",
+"kind": "emb",
+"size": [
+814,
+559
+],
+"ref_size": [
+175,
+142
+]
+},
+"MS24": {
+"file": "emb/MS_Magnitic_Light-1-x50.png",
+"kind": "emb",
+"size": [
+672,
+319
+],
+"ref_size": [
+175,
+169
+]
+},
+"MS25": {
+"file": "emb/MS_Magnitic_Light-1-x50.png",
+"kind": "emb",
+"size": [
+672,
+319
+],
+"ref_size": [
+175,
+169
+]
+},
+"MS30": {
+"file": "emb/MS_Magnitic_Light-1-x51.png",
+"kind": "emb",
+"size": [
+682,
+311
+],
+"ref_size": [
+175,
+117
+]
+},
+"MS39": {
+"file": "emb/MS_Magnitic_Light-1-x52.png",
+"kind": "emb",
+"size": [
+443,
+271
+],
+"ref_size": [
+175,
+94
+]
+},
+"MS40": {
+"file": "emb/MS_Magnitic_Light-1-x53.png",
+"kind": "emb",
+"size": [
+447,
+270
+],
+"ref_size": [
+175,
+167
+]
+},
+"MS41": {
+"file": "emb/MS_Magnitic_Light-1-x53.png",
+"kind": "emb",
+"size": [
+447,
+270
+],
+"ref_size": [
+175,
+167
+]
+},
+"MS45": {
+"file": "emb/MS_Magnitic_Light-1-x54.png",
+"kind": "emb",
+"size": [
+338,
+434
+],
+"ref_size": [
+175,
+107
+]
+},
+"MS55": {
+"file": "emb/MS_Magnitic_Light-1-x55.png",
+"kind": "emb",
+"size": [
+341,
+435
+],
+"ref_size": [
+175,
+107
+]
+},
+"MC01": {
+"file": "emb/MC_Magnetic_Accessories-1-x21.png",
+"kind": "emb",
+"size": [
+675,
+497
+],
+"ref_size": [
+235,
+186
+]
+},
+"MC02": {
+"file": "emb/MC_Magnetic_Accessories-1-x23.png",
+"kind": "emb",
+"size": [
+643,
+215
+],
+"ref_size": [
+235,
+128
+]
+},
+"MC03": {
+"file": "emb/MC_Magnetic_Accessories-1-x25.png",
+"kind": "emb",
+"size": [
+1309,
+939
+],
+"ref_size": [
+235,
+169
+]
+},
+"MC04": {
+"file": "emb/MC_Magnetic_Accessories-1-x24.png",
+"kind": "emb",
+"size": [
+813,
+588
+],
+"ref_size": [
+235,
+172
+]
+},
+"MGU1B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x30.png",
+"kind": "emb",
+"size": [
+289,
+228
+],
+"ref_size": [
+200,
+184
+]
+},
+"MGU2B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x29.png",
+"kind": "emb",
+"size": [
+684,
+582
+],
+"ref_size": [
+202,
+176
+]
+},
+"MGU3B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x31.png",
+"kind": "emb",
+"size": [
+403,
+365
+],
+"ref_size": [
+202,
+172
+]
+},
+"MGU4B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x32.png",
+"kind": "emb",
+"size": [
+451,
+385
+],
+"ref_size": [
+195,
+178
+]
+},
+"MGU5B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x28.png",
+"kind": "emb",
+"size": [
+415,
+321
+],
+"ref_size": [
+192,
+177
+]
+},
+"MGU6B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x34.png",
+"kind": "emb",
+"size": [
+643,
+541
+],
+"ref_size": [
+192,
+175
+]
+},
+"MGU7B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x33.png",
+"kind": "emb",
+"size": [
+700,
+515
+],
+"ref_size": [
+210,
+157
+]
+},
+"MGU8B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x33.png",
+"kind": "emb",
+"size": [
+700,
+515
+],
+"ref_size": [
+210,
+157
+]
+},
+"MGU9B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x36.png",
+"kind": "emb",
+"size": [
+207,
+105
+],
+"ref_size": [
+210,
+108
+]
+},
+"MGU9B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x36.png",
+"kind": "emb",
+"size": [
+207,
+105
+],
+"ref_size": [
+210,
+108
+]
+},
+"MGU9B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x36.png",
+"kind": "emb",
+"size": [
+207,
+105
+],
+"ref_size": [
+210,
+108
+]
+},
+"MGU9B6": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x36.png",
+"kind": "emb",
+"size": [
+207,
+105
+],
+"ref_size": [
+210,
+108
+]
+},
+"MGU9W3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-1-x36.png",
+"kind": "emb",
+"size": [
+207,
+105
+],
+"ref_size": [
+210,
+108
+]
+},
+"MGU10B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x59.png",
+"kind": "emb",
+"size": [
+307,
+134
+],
+"ref_size": [
+209,
+95
+]
+},
+"MGU10B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x59.png",
+"kind": "emb",
+"size": [
+307,
+134
+],
+"ref_size": [
+209,
+95
+]
+},
+"MGU10B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x59.png",
+"kind": "emb",
+"size": [
+307,
+134
+],
+"ref_size": [
+209,
+95
+]
+},
+"MGU10W3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x59.png",
+"kind": "emb",
+"size": [
+307,
+134
+],
+"ref_size": [
+209,
+95
+]
+},
+"MGU11B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x51.png",
+"kind": "emb",
+"size": [
+618,
+356
+],
+"ref_size": [
+177,
+110
+]
+},
+"MGU11B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x51.png",
+"kind": "emb",
+"size": [
+618,
+356
+],
+"ref_size": [
+177,
+110
+]
+},
+"MGU11B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x51.png",
+"kind": "emb",
+"size": [
+618,
+356
+],
+"ref_size": [
+177,
+110
+]
+},
+"MGU12B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x53.png",
+"kind": "emb",
+"size": [
+448,
+688
+],
+"ref_size": [
+140,
+213
+]
+},
+"MGU12B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x53.png",
+"kind": "emb",
+"size": [
+448,
+688
+],
+"ref_size": [
+140,
+213
+]
+},
+"MGU12B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x53.png",
+"kind": "emb",
+"size": [
+448,
+688
+],
+"ref_size": [
+140,
+213
+]
+},
+"MGU13B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x56.png",
+"kind": "emb",
+"size": [
+335,
+411
+],
+"ref_size": [
+190,
+233
+]
+},
+"MGU13B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x56.png",
+"kind": "emb",
+"size": [
+335,
+411
+],
+"ref_size": [
+190,
+233
+]
+},
+"MGU13B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x56.png",
+"kind": "emb",
+"size": [
+335,
+411
+],
+"ref_size": [
+190,
+233
+]
+},
+"MGU14B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x57.png",
+"kind": "emb",
+"size": [
+380,
+512
+],
+"ref_size": [
+194,
+238
+]
+},
+"MGU14B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x57.png",
+"kind": "emb",
+"size": [
+380,
+512
+],
+"ref_size": [
+194,
+238
+]
+},
+"MGU14B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x57.png",
+"kind": "emb",
+"size": [
+380,
+512
+],
+"ref_size": [
+194,
+238
+]
+},
+"MGU15B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x55.png",
+"kind": "emb",
+"size": [
+482,
+582
+],
+"ref_size": [
+139,
+176
+]
+},
+"MGU15B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x55.png",
+"kind": "emb",
+"size": [
+482,
+582
+],
+"ref_size": [
+139,
+176
+]
+},
+"MGU15B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-2-x55.png",
+"kind": "emb",
+"size": [
+482,
+582
+],
+"ref_size": [
+139,
+176
+]
+},
+"MGU16B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x64.png",
+"kind": "emb",
+"size": [
+448,
+555
+],
+"ref_size": [
+196,
+201
+]
+},
+"MGU16B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x64.png",
+"kind": "emb",
+"size": [
+448,
+555
+],
+"ref_size": [
+196,
+201
+]
+},
+"MGU16B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x64.png",
+"kind": "emb",
+"size": [
+448,
+555
+],
+"ref_size": [
+196,
+201
+]
+},
+"MGU17B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x67.png",
+"kind": "emb",
+"size": [
+204,
+232
+],
+"ref_size": [
+206,
+193
+]
+},
+"MGU17B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x67.png",
+"kind": "emb",
+"size": [
+204,
+232
+],
+"ref_size": [
+206,
+193
+]
+},
+"MGU17B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x67.png",
+"kind": "emb",
+"size": [
+204,
+232
+],
+"ref_size": [
+206,
+193
+]
+},
+"MGU18GR": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x66.png",
+"kind": "emb",
+"size": [
+373,
+750
+],
+"ref_size": [
+69,
+171
+]
+},
+"MGU18GR3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x66.png",
+"kind": "emb",
+"size": [
+373,
+750
+],
+"ref_size": [
+69,
+171
+]
+},
+"MGU18GR4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x66.png",
+"kind": "emb",
+"size": [
+373,
+750
+],
+"ref_size": [
+69,
+171
+]
+},
+"MGU19B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x65.png",
+"kind": "emb",
+"size": [
+778,
+514
+],
+"ref_size": [
+206,
+128
+]
+},
+"MGU19B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x65.png",
+"kind": "emb",
+"size": [
+778,
+514
+],
+"ref_size": [
+206,
+128
+]
+},
+"MGU19B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x65.png",
+"kind": "emb",
+"size": [
+778,
+514
+],
+"ref_size": [
+206,
+128
+]
+},
+"MGU20B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x71.png",
+"kind": "emb",
+"size": [
+208,
+153
+],
+"ref_size": [
+210,
+104
+]
+},
+"MGU20B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x71.png",
+"kind": "emb",
+"size": [
+208,
+153
+],
+"ref_size": [
+210,
+104
+]
+},
+"MGU20B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x71.png",
+"kind": "emb",
+"size": [
+208,
+153
+],
+"ref_size": [
+210,
+104
+]
+},
+"MGU21B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x69.png",
+"kind": "emb",
+"size": [
+638,
+277
+],
+"ref_size": [
+208,
+93
+]
+},
+"MGU21B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x69.png",
+"kind": "emb",
+"size": [
+638,
+277
+],
+"ref_size": [
+208,
+93
+]
+},
+"MGU21B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x69.png",
+"kind": "emb",
+"size": [
+638,
+277
+],
+"ref_size": [
+208,
+93
+]
+},
+"MGU22B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x63.png",
+"kind": "emb",
+"size": [
+160,
+185
+],
+"ref_size": [
+149,
+171
+]
+},
+"MGU22B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x63.png",
+"kind": "emb",
+"size": [
+160,
+185
+],
+"ref_size": [
+149,
+171
+]
+},
+"MGU22B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-3-x63.png",
+"kind": "emb",
+"size": [
+160,
+185
+],
+"ref_size": [
+149,
+171
+]
+},
+"MGU24B": {
+"file": "src/MGU24B_p600.png",
+"kind": "p600",
+"size": [
+609,
+504
+],
+"ref_size": [
+203,
+168
+]
+},
+"MGU25B": {
+"file": "src/MGU25B_p600.png",
+"kind": "p600",
+"size": [
+570,
+426
+],
+"ref_size": [
+190,
+142
+]
+},
+"MGU26B": {
+"file": "src/MGU26B_p600.png",
+"kind": "p600",
+"size": [
+621,
+330
+],
+"ref_size": [
+207,
+110
+]
+},
+"MGU26B3": {
+"file": "src/MGU26B3_p600.png",
+"kind": "p600",
+"size": [
+621,
+330
+],
+"ref_size": [
+207,
+110
+]
+},
+"MGU26B4": {
+"file": "src/MGU26B4_p600.png",
+"kind": "p600",
+"size": [
+621,
+330
+],
+"ref_size": [
+207,
+110
+]
+},
+"MGU27B": {
+"file": "src/MGU27B_p600.png",
+"kind": "p600",
+"size": [
+633,
+600
+],
+"ref_size": [
+211,
+200
+]
+},
+"MGU27B3": {
+"file": "src/MGU27B3_p600.png",
+"kind": "p600",
+"size": [
+633,
+600
+],
+"ref_size": [
+211,
+200
+]
+},
+"MGU27B4": {
+"file": "src/MGU27B4_p600.png",
+"kind": "p600",
+"size": [
+633,
+600
+],
+"ref_size": [
+211,
+200
+]
+},
+"MGU28B": {
+"file": "src/MGU28B_p600.png",
+"kind": "p600",
+"size": [
+621,
+504
+],
+"ref_size": [
+207,
+168
+]
+},
+"MGU28B3": {
+"file": "src/MGU28B3_p600.png",
+"kind": "p600",
+"size": [
+621,
+504
+],
+"ref_size": [
+207,
+168
+]
+},
+"MGU28B4": {
+"file": "src/MGU28B4_p600.png",
+"kind": "p600",
+"size": [
+621,
+504
+],
+"ref_size": [
+207,
+168
+]
+},
+"MGU30B": {
+"file": "src/MGU30B_p600.png",
+"kind": "p600",
+"size": [
+570,
+474
+],
+"ref_size": [
+190,
+158
+]
+},
+"MGU31B": {
+"file": "src/MGU31B_p600.png",
+"kind": "p600",
+"size": [
+402,
+270
+],
+"ref_size": [
+134,
+90
+]
+},
+"MGU32B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x97.png",
+"kind": "emb",
+"size": [
+656,
+532
+],
+"ref_size": [
+143,
+119
+]
+},
+"MGU33B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x98.png",
+"kind": "emb",
+"size": [
+350,
+309
+],
+"ref_size": [
+154,
+140
+]
+},
+"MGU34B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x94.png",
+"kind": "emb",
+"size": [
+320,
+280
+],
+"ref_size": [
+147,
+127
+]
+},
+"MGU35B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x93.png",
+"kind": "emb",
+"size": [
+675,
+429
+],
+"ref_size": [
+189,
+113
+]
+},
+"MGU36B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x96.png",
+"kind": "emb",
+"size": [
+384,
+566
+],
+"ref_size": [
+79,
+132
+]
+},
+"MGU37B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x95.png",
+"kind": "emb",
+"size": [
+505,
+534
+],
+"ref_size": [
+108,
+117
+]
+},
+"MGU38B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x102.png",
+"kind": "emb",
+"size": [
+361,
+471
+],
+"ref_size": [
+97,
+139
+]
+},
+"MGU39B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x104.png",
+"kind": "emb",
+"size": [
+571,
+431
+],
+"ref_size": [
+166,
+137
+]
+},
+"MGU40B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x100.png",
+"kind": "emb",
+"size": [
+608,
+300
+],
+"ref_size": [
+189,
+91
+]
+},
+"MGU41B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x106.png",
+"kind": "emb",
+"size": [
+602,
+357
+],
+"ref_size": [
+194,
+96
+]
+},
+"MGU42B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-5-x106.png",
+"kind": "emb",
+"size": [
+602,
+357
+],
+"ref_size": [
+194,
+96
+]
+},
+"MGU43B": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x112.png",
+"kind": "emb",
+"size": [
+1016,
+451
+],
+"ref_size": [
+210,
+57
+]
+},
+"MGU44B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x116.png",
+"kind": "emb",
+"size": [
+624,
+306
+],
+"ref_size": [
+190,
+87
+]
+},
+"MGU44B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x116.png",
+"kind": "emb",
+"size": [
+624,
+306
+],
+"ref_size": [
+190,
+87
+]
+},
+"MGU45B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x113.png",
+"kind": "emb",
+"size": [
+625,
+200
+],
+"ref_size": [
+203,
+78
+]
+},
+"MGU45B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x113.png",
+"kind": "emb",
+"size": [
+625,
+200
+],
+"ref_size": [
+203,
+78
+]
+},
+"MGU46B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x110.png",
+"kind": "emb",
+"size": [
+425,
+467
+],
+"ref_size": [
+175,
+164
+]
+},
+"MGU48B3": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x111.png",
+"kind": "emb",
+"size": [
+284,
+352
+],
+"ref_size": [
+201,
+221
+]
+},
+"MGU48B4": {
+"file": "emb/MGU_Magnetic_Light_Ultra_Price_List-6-x111.png",
+"kind": "emb",
+"size": [
+284,
+352
+],
+"ref_size": [
+201,
+221
+]
+},
+"SM179": {
+"file": "/home/claude/mag/pics/SM179.png",
+"kind": "ref",
+"size": [
+291,
+219
+],
+"ref_size": [
+291,
+219
+]
+},
+"SM180": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x24.png",
+"kind": "emb",
+"size": [
+271,
+264
+],
+"ref_size": [
+263,
+273
+]
+},
+"SM60": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x50.png",
+"kind": "emb",
+"size": [
+308,
+248
+],
+"ref_size": [
+310,
+253
+]
+},
+"SM61": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x50.png",
+"kind": "emb",
+"size": [
+308,
+248
+],
+"ref_size": [
+310,
+253
+]
+},
+"SM133": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x50.png",
+"kind": "emb",
+"size": [
+308,
+248
+],
+"ref_size": [
+310,
+253
+]
+},
+"SM139": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x21.png",
+"kind": "emb",
+"size": [
+252,
+184
+],
+"ref_size": [
+186,
+236
+]
+},
+"SM141": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x27.png",
+"kind": "emb",
+"size": [
+308,
+228
+],
+"ref_size": [
+290,
+177
+]
+},
+"SM142": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x28.png",
+"kind": "emb",
+"size": [
+543,
+181
+],
+"ref_size": [
+330,
+153
+]
+},
+"SM144": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x28.png",
+"kind": "emb",
+"size": [
+543,
+181
+],
+"ref_size": [
+325,
+155
+]
+},
+"SM145": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x29.png",
+"kind": "emb",
+"size": [
+321,
+140
+],
+"ref_size": [
+322,
+139
+]
+},
+"SM150": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x32.png",
+"kind": "emb",
+"size": [
+293,
+136
+],
+"ref_size": [
+297,
+129
+]
+},
+"SM151": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x32.png",
+"kind": "emb",
+"size": [
+293,
+136
+],
+"ref_size": [
+322,
+163
+]
+},
+"SM152": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x51.png",
+"kind": "emb",
+"size": [
+122,
+77
+],
+"ref_size": [
+333,
+135
+]
+},
+"SM153": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x51.png",
+"kind": "emb",
+"size": [
+122,
+77
+],
+"ref_size": [
+325,
+181
+]
+},
+"SM154": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x20.png",
+"kind": "emb",
+"size": [
+122,
+77
+],
+"ref_size": [
+325,
+181
+]
+},
+"SM156": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x39.png",
+"kind": "emb",
+"size": [
+308,
+142
+],
+"ref_size": [
+298,
+178
+]
+},
+"SM157": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x39.png",
+"kind": "emb",
+"size": [
+308,
+142
+],
+"ref_size": [
+313,
+142
+]
+},
+"SM158": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x42.png",
+"kind": "emb",
+"size": [
+210,
+288
+],
+"ref_size": [
+176,
+280
+]
+},
+"SM159": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x44.png",
+"kind": "emb",
+"size": [
+166,
+235
+],
+"ref_size": [
+166,
+235
+]
+},
+"SM160": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x46.png",
+"kind": "emb",
+"size": [
+219,
+301
+],
+"ref_size": [
+215,
+294
+]
+},
+"SM170": {
+"file": "emb/SIMON_Classic_Magnetic_System-1-x48.png",
+"kind": "emb",
+"size": [
+207,
+305
+],
+"ref_size": [
+85,
+315
+]
+},
+"SMU7B": {
+"file": "/home/claude/mag/pics/SMU7B.png",
+"kind": "ref",
+"size": [
+255,
+205
+],
+"ref_size": [
+255,
+205
+]
+},
+"SMU24B": {
+"file": "/home/claude/mag/pics/SMU24B.png",
+"kind": "ref",
+"size": [
+294,
+208
+],
+"ref_size": [
+294,
+208
+]
+},
+"SMU51B": {
+"file": "/home/claude/mag/pics/SMU51B.png",
+"kind": "ref",
+"size": [
+294,
+208
+],
+"ref_size": [
+294,
+208
+]
+},
+"SMU9B": {
+"file": "/home/claude/mag/pics/SMU9B.png",
+"kind": "ref",
+"size": [
+301,
+148
+],
+"ref_size": [
+301,
+148
+]
+},
+"SMU20B": {
+"file": "/home/claude/mag/pics/SMU20B.png",
+"kind": "ref",
+"size": [
+269,
+139
+],
+"ref_size": [
+269,
+139
+]
+},
+"SMU26B": {
+"file": "/home/claude/mag/pics/SMU26B.png",
+"kind": "ref",
+"size": [
+267,
+136
+],
+"ref_size": [
+267,
+136
+]
+},
+"SMU10B": {
+"file": "/home/claude/mag/pics/SMU10B.png",
+"kind": "ref",
+"size": [
+326,
+162
+],
+"ref_size": [
+326,
+162
+]
+},
+"SMU21B": {
+"file": "/home/claude/mag/pics/SMU21B.png",
+"kind": "ref",
+"size": [
+335,
+168
+],
+"ref_size": [
+335,
+168
+]
+},
+"SMU11B": {
+"file": "/home/claude/mag/pics/SMU11B.png",
+"kind": "ref",
+"size": [
+326,
+220
+],
+"ref_size": [
+326,
+220
+]
+},
+"SMU12B": {
+"file": "/home/claude/mag/pics/SMU12B.png",
+"kind": "ref",
+"size": [
+150,
+215
+],
+"ref_size": [
+150,
+215
+]
+},
+"SMU53B": {
+"file": "/home/claude/mag/pics/SMU53B.png",
+"kind": "ref",
+"size": [
+163,
+217
+],
+"ref_size": [
+163,
+217
+]
+},
+"SMU54B": {
+"file": "/home/claude/mag/pics/SMU54B.png",
+"kind": "ref",
+"size": [
+121,
+224
+],
+"ref_size": [
+121,
+224
+]
+},
+"SMU13B": {
+"file": "/home/claude/mag/pics/SMU13B.png",
+"kind": "ref",
+"size": [
+148,
+200
+],
+"ref_size": [
+148,
+200
+]
+},
+"SMU14B": {
+"file": "/home/claude/mag/pics/SMU14B.png",
+"kind": "ref",
+"size": [
+195,
+227
+],
+"ref_size": [
+195,
+227
+]
+},
+"SMU15B": {
+"file": "/home/claude/mag/pics/SMU15B.png",
+"kind": "ref",
+"size": [
+168,
+205
+],
+"ref_size": [
+168,
+205
+]
+},
+"SMU16B": {
+"file": "/home/claude/mag/pics/SMU16B.png",
+"kind": "ref",
+"size": [
+208,
+209
+],
+"ref_size": [
+208,
+209
+]
+},
+"SMU17B": {
+"file": "/home/claude/mag/pics/SMU17B.png",
+"kind": "ref",
+"size": [
+243,
+239
+],
+"ref_size": [
+243,
+239
+]
+},
+"SMU22B": {
+"file": "/home/claude/mag/pics/SMU22B.png",
+"kind": "ref",
+"size": [
+195,
+252
+],
+"ref_size": [
+195,
+252
+]
+},
+"SMU27B": {
+"file": "/home/claude/mag/pics/SMU27B.png",
+"kind": "ref",
+"size": [
+328,
+328
+],
+"ref_size": [
+328,
+328
+]
+},
+"SMU18GR": {
+"file": "/home/claude/mag/pics/SMU18GR.png",
+"kind": "ref",
+"size": [
+227,
+230
+],
+"ref_size": [
+227,
+230
+]
+}
+}
