@@ -121,7 +121,10 @@
   var T = function (en, ar) { return AR() ? ar : en; };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var Lx = function (v) { return !v ? "" : typeof v === "string" ? v : (AR() ? (v.ar || v.en) : (v.en || v.ar)) || ""; };
-  function rk(p) { var s = String(p.src || ""); return p.top ? 5 - p.top / 1e5 : p.fp ? 2.5 - p.fp / 1e5 : (p.real || /\/3d\/magpics\//.test(s)) ? 3 : /\/3d\/real\/simon\/[a-z]+\.webp/.test(s) ? 1.5 : /\/3d\/_t\//.test(s) ? 1 : (s || p.img) ? 2 : 0; }
+  /* list order: by company (Simon, ARCHI, CHIC), then by kind; inside each kind the chosen pieces first (top), then photos, factory pictures, Simon tiles, 3D last */
+  var __SG = ["Downlights & spots", "Track lights", "Floodlights & outdoor", "LED strips, T5 & panels", "Lamps, frames & holders", "Smart home", "Wiring devices & protection"], __AS = ["spot", "facade", "outdoor", "linear", "magnetic", "drivers", "accessories"], __CS = ["chandeliers", "wall", "floor", "crystal"]; 
+  function __grp(p) { var i; if (/^SIMON-/.test(String(p.id || ""))) { i = __SG.indexOf(p.g); return i < 0 ? 9 : i; } if (p.b === "archi") { i = __AS.indexOf(p.s); return 10 + (i < 0 ? 9 : i); } if (p.b === "chic") { i = __CS.indexOf(p.s); return 20 + (i < 0 ? 9 : i); } return 30; }
+  function rk(p) { var s = String(p.src || ""), r = p.top ? 5 - p.top / 1e5 : p.fp ? 2.5 : (p.real || /\/3d\/magpics\//.test(s)) ? 3 : /\/3d\/real\/simon\/[a-z]+\.webp/.test(s) ? 1.5 : /\/3d\/_t\//.test(s) ? 1 : (s || p.img) ? 2 : 0; return (100 - __grp(p)) * 10 + r; }
   function prods() { var D = window.ARCHIC_DATA || {}; return (D.products || []).filter(function (p) { return p.b !== "archiway"; }); }
   function nameOf(p) { var D = window.ARCHIC_DATA || {}; return Lx(p.n) || Lx(((D.fams || {})[p.f] || {}).n) || p.code || p.id; }
   var SECN = { spot: ["Spots & downlights", "سبوت وداون لايت"], magnetic: ["Magnetic track", "المسار المغناطيسي"], linear: ["Linear", "الإنارة الخطية"], facade: ["Facade", "الواجهات"],
