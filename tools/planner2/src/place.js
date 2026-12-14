@@ -9,7 +9,7 @@ import { FL, CEIL, SLAB_B, ROOMS, WALLS, SWITCH, roomAt, inHouse } from './house
 import { colliders } from './build.js';
 import { MAT } from './mats.js';
 
-export const Tx = { ar: false }; const T = (en, ar) => Tx.ar ? ar : en;
+export const Tx = { ar: false }; export const PLACE = { plates: true }; const T = (en, ar) => Tx.ar ? ar : en;
 let PD = null; try { PD = parent !== window ? parent.ARCHIC_DATA : null; } catch (e) {}
 
 // ---------------------------------------------------------------- catalogue
@@ -298,7 +298,7 @@ export async function buildSwitches(scene) {
   const jobs = []; for (const room in SWITCH) { const g = new THREE.Group(); g.userData.room = room; SWG.add(g); SW[room] = { g, gang: -1, on: true }; jobs.push(updateSwitch(room, 0)); } await Promise.all(jobs);
 }
 async function updateSwitch(room, n) {
-  const sw = SW[room]; if (!sw) return; const gang = Math.max(1, Math.min(4, n)); if (sw.gang === gang) return; sw.gang = gang;
+  const sw = SW[room]; if (!sw) return; const gang = Math.max(1, Math.min(4, n)); if (sw.gang === gang) return; sw.gang = gang; if (!PLACE.plates) return;
   const fin = ['bath', 'kitchen', 'hall', 'salon', 'corridor'].includes(room) ? 'WH' : room === 'outdoor' ? 'BK' : 'GD';
   const id = 'AW10' + gang + fin; let m; try { m = (await loadModel(id)).clone(true); } catch (e) { return; }
   const s = SWITCH[room], g = sw.g; g.clear(); g.add(m); m.rotation.y = Math.atan2(s.n[0], s.n[1]);

@@ -16,7 +16,8 @@ import { buildHouse, ROOMS, roomAt, inHouse, CEILINGS, FL, CEIL, SWITCH } from '
 import { furnish } from './furniture.js';
 import { buildGarden } from './garden.js';
 import { me, bindInput, stepWalk, routeTo, teleport, stop, stick } from './walk.js';
-import { Tx, CAT, KIND, HOWTO, INSIDE_KINDS, OUTSIDE_KINDS, prodOf, nameOf, watts, loadModel, buildFaces, pick, slotFor, install, remove, placed, anims, initPlace, buildSwitches, switches, toggleRoom, switchState, setXray, WIRES, TABLES } from './place.js';
+import { Tx, CAT, KIND, HOWTO, INSIDE_KINDS, OUTSIDE_KINDS, prodOf, nameOf, watts, loadModel, buildFaces, pick, slotFor, install, remove, placed, anims, initPlace, buildSwitches, switches, toggleRoom, switchState, setXray, WIRES, TABLES, tween, ease, PLACE } from './place.js';
+import { startHero } from './hero.js';
 
 const Q = new URLSearchParams(location.search);
 const AR = Q.get('lang') === 'ar' || (() => { try { return parent !== window && parent.document.documentElement.lang === 'ar'; } catch (e) { return false; } })();
@@ -24,6 +25,8 @@ Tx.ar = AR; if (AR) { document.documentElement.dir = 'rtl'; document.documentEle
 const T = (en, ar) => AR ? ar : en;
 const $ = q => document.querySelector(q);
 const MOBILE = matchMedia('(pointer:coarse)').matches || innerWidth < 700;
+const HERO_ON = Q.has('hero');   // the ARCHI banner: the house at night, pieces installing themselves, no planner tools
+let HERO = null;
 
 // ---------------------------------------------------------------- renderer and post
 const cv = $('#c');
@@ -65,7 +68,7 @@ const ENV = { day: null, night: null, nightBg: null };
 new RGBELoader().load('assets/hdr/moonless_golf_1k.hdr', t => { t.mapping = THREE.EquirectangularReflectionMapping; ENV.night = pmrem.fromEquirectangular(t).texture; applyTime(); });
 
 // ---------------------------------------------------------------- light pool: a fixed set of lights given to the installed pieces nearest to you
-const NSPOT = MOBILE ? 4 : 6, NPOINT = MOBILE ? 4 : 6, SPOTS = [], POINTS = [];
+const NSPOT = MOBILE ? 4 : HERO_ON ? 8 : 6, NPOINT = MOBILE ? 4 : 6, SPOTS = [], POINTS = [];
 for (let i = 0; i < NSPOT; i++) { const l = new THREE.SpotLight(0xffd3a1, 0, 12, 0.5, 0.6, 2); l.castShadow = i < (MOBILE ? 1 : 2); if (l.castShadow) { l.shadow.mapSize.set(512, 512); l.shadow.bias = -0.0008; l.shadow.normalBias = 0.02; l.shadow.camera.near = 0.05; }
   S.add(l, l.target); SPOTS.push(l); }
 for (let i = 0; i < NPOINT; i++) { const l = new THREE.PointLight(0xffd3a1, 0, 8, 2); S.add(l); POINTS.push(l); }
@@ -294,16 +297,16 @@ hint(); setTimeout(() => { $('#hint').style.transition = 'opacity .8s'; $('#hint
   if (!MOBILE) st.hidden = true; }
 
 // ---------------------------------------------------------------- start
-initPlace(S, (ev, item) => { totals(); assignLights(); if (ev === 'done' && !item.quick) info(item); if (ev === 'switch') assignLights(); });
-bindInput(cv, { onClick, onHover });
-cv.addEventListener('dblclick', e => { setRay(e); const it = hitPlaced(); if (it) closeUp(it); });
+initPlace(S, (ev, item) => { totals(); assignLights(); if (ev === 'done' && !item.quick && !HERO_ON) info(item); if (ev === 'switch') assignLights(); });
+if (!HERO_ON) { bindInput(cv, { onClick, onHover });
+cv.addEventListener('dblclick', e => { setRay(e); const it = hitPlaced(); if (it) closeUp(it); }); }
 addEventListener('keydown', e => { if (e.code === 'Escape') { if (close) exitClose(); else if (picking) choose(null); } });
 $('#back').textContent = T('← Back to walking', '→ رجوع للمشي'); $('#back').onclick = exitClose;
-buildSwitches(S);
+if (HERO_ON) PLACE.plates = false; buildSwitches(S);
 function size() { const w = cv.clientWidth, h = cv.clientHeight; R.setSize(w, h, false); composer.setSize(w, h); cam.aspect = w / h; cam.fov = w < h ? 78 : 66; cam.updateProjectionMatrix(); }
 addEventListener('resize', size); size();
 const start = VIEWS.find(v => v[0] === (Q.get('at') || 'gate')) || VIEWS[0]; teleport(start[2][0], start[2][1], Math.atan2(-(start[3][0] - start[2][0]), -(start[3][2] - start[2][1])), -0.04);
-applyTime(); palette(true); totals();
+applyTime(); if (!HERO_ON) palette(true); totals();
 if (BAKE) window.__baked = () => Object.entries(BAKED).map(([n, { c, kind }]) => [n, kind, c.toDataURL(kind === 'c' ? 'image/jpeg' : 'image/png', 0.9)]);
 $('#load').textContent = T('Preparing the house…', 'عم نجهّز البيت…');
 try { if (!TEST && R.compileAsync) await Promise.race([R.compileAsync(S, cam), new Promise(r => setTimeout(r, 15000))]); } catch (e) {}
@@ -311,14 +314,15 @@ let last = performance.now(), acc = 0, frames = 0, fpsT = 0, lowQ = false;
 function loop(now) {
   if (!TEST) requestAnimationFrame(loop); const dt = Math.min(0.05, (now - last) / 1000); last = now;
   for (let i = anims.length - 1; i >= 0; i--) { const a = anims[i], k = Math.min(1, (now - a.t0) / a.d); a.f(k); if (k >= 1) { anims.splice(i, 1); a.done(); } }
-  if (birds || close) ORBIT.update(); else stepWalk(TEST ? 0.05 : dt, cam);
+  let show = true; if (HERO) show = HERO.step(dt, now); else if (birds || close) ORBIT.update(); else stepWalk(TEST ? 0.05 : dt, cam);
   hemi.intensity += ((close ? (NIGHT ? 0.45 : 0.6) : (NIGHT ? 0.03 : 0.25)) - hemi.intensity) * Math.min(1, dt * 4);
-  updateAmbient(dt); acc += dt; if (acc > 0.25) { acc = 0; assignLights(); palette(); if (picking) showMarkers(); }
+  updateAmbient(dt); acc += dt; if (acc > 0.25) { acc = 0; assignLights(); if (!HERO_ON) palette(); if (picking) showMarkers(); }
   if (picking) { const k = 0.75 + 0.25 * Math.sin(now / 160); MK.children.forEach(m => m.material.opacity = k); }
   // keep the frame rate: if it stays low, drop the AO quality and pixel ratio once
   frames++; fpsT += dt; if (!TEST && fpsT > 3) { const fps = frames / fpsT; frames = 0; fpsT = 0; if (fps < 28 && !lowQ) { lowQ = true; ao.setQualityMode('Performance'); R.setPixelRatio(1); size(); } }
-  composer.render(dt);
+  if (show) composer.render(dt);
 }
+if (HERO_ON) HERO = startHero({ AR, T, cam, S, CAT, slotFor, install, remove, placed, tween, ease, me, assign: () => assignLights(), setCCT: k => { CCT = k; assignLights(); }, toggleRoom, switchState, prodOf, nameOf, loadModel, FL, CEIL, MOBILE });
 if (!TEST) requestAnimationFrame(loop); setTimeout(() => { $('#load').style.opacity = 0; setTimeout(() => $('#load').remove(), 600); }, 200);
 window.__demo = async () => {
   const V = (x, y, z) => new THREE.Vector3(x, y, z), C = (room, x, z, y = CEIL) => ({ kind: 'ceiling', room, p: V(x, y, z) });
