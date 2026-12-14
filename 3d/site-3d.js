@@ -87,7 +87,7 @@
     addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
   });
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "0764441e", chic: "0f9be975" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "617ccd88", chic: "0f9be975" };
   // warm the hero while the splash plays, so the scene is ready the moment the page shows
   var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642"],
     chic: ["B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold", "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires", "B4_CM135G_gold-16-head-curved-arm-pendant"] };
@@ -292,7 +292,7 @@
     if (!on) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-planner]")) return;
     var bar = document.querySelector(".bar"), top = bar ? Math.round(bar.getBoundingClientRect().bottom) : 75, ar = (document.documentElement.lang || "").indexOf("ar") === 0;
     document.title = T("3D Planner — ARCHIC", "مخطّط 3D — ARCHIC");
-    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=0764441e' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
+    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=617ccd88' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
     window.scrollTo(0, 0);
   }
   // ARCHI magnetic: the whole range from the price lists, by system and by kind, each piece with its 3D page (no prices)

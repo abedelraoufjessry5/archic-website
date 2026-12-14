@@ -161,8 +161,9 @@ html.solo .hz-shade{display:block}
   function tagsFor(i) {
     tagsEl.innerHTML = ''; tagList = VIEWS[i].tags.map(s => {
       const p = prodOf(s), a = document.createElement('a'); a.className = 'hz-tag'; a.href = '#';
-      let nm = String(nameOf(s)); if (p && p.code && nm.toUpperCase().startsWith(String(p.code).toUpperCase())) nm = nm.slice(String(p.code).length).replace(/^[\s,·-]+/, '');
-      a.innerHTML = `${p && p.code ? `<b dir="ltr">${p.code}</b>` : ''}<span dir="auto">${nm}</span>`;
+      const code = p ? p.code : (/^[A-Z]{2,}\d+[A-Z]*(?=_)/.exec(s) || [''])[0];   // opened on its own (no site data): the code in the model's name
+      let nm = String(nameOf(s)); if (code && nm.toUpperCase().startsWith(String(code).toUpperCase())) nm = nm.slice(String(code).length).replace(/^[\s,·-]+/, '');
+      a.innerHTML = `${code ? `<b dir="ltr">${code}</b>` : ''}${nm ? `<span dir="auto">${nm}</span>` : ''}`;
       a.onclick = e => { e.preventDefault(); if (p) { try { parent.location.hash = '#/p/' + encodeURIComponent(p.id); } catch (x) {} } };
       if (!p) a.style.cursor = 'default'; tagsEl.appendChild(a); return { s, el: a, item: null, at: null };
     });
