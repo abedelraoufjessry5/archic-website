@@ -48,24 +48,25 @@ export function startHero(H) {
   css.textContent = `
 body.hero>*:not(canvas):not(#load):not(.hz){display:none!important}
 body.hero canvas{cursor:default}
+html.solo .hz-shade{display:block}
 #load{background:#0d0f24 center/cover no-repeat;color:transparent!important}
 .hz{position:fixed;inset:0;pointer-events:none;z-index:3;font:500 12px/1.4 "Outfit","Tajawal","Inter",system-ui,sans-serif;color:#d9dcf5}
-.hz-shade{position:fixed;inset:0;pointer-events:none;background:linear-gradient(${AR ? '90deg' : '270deg'},rgba(13,15,36,0) 38%,rgba(13,15,36,.5) 62%,rgba(13,15,36,.8) 100%)}
+.hz-shade{display:none;position:fixed;inset:0;pointer-events:none;background:linear-gradient(${AR ? '90deg' : '270deg'},rgba(13,15,36,0) 38%,rgba(13,15,36,.5) 62%,rgba(13,15,36,.8) 100%)}
 .hz-fade{position:fixed;inset:0;background:#0d0f24;opacity:0;transition:opacity .45s ease;pointer-events:none}
 .hz-hud{position:absolute;inset-inline-end:24px;top:20px;pointer-events:auto;background:rgba(18,17,48,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:10px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.08);max-width:calc(100% - 48px)}
 .hz-hud .t{font-weight:600;color:#fff;margin:0 2px 8px;font-size:12.5px;display:flex;gap:8px;align-items:center}
 .hz-hud .t i{width:7px;height:7px;border-radius:50%;background:#f7941d;box-shadow:0 0 8px #f7941d}
 .hz-hud ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:nowrap;gap:2px}
-.hz-hud button{border:0;background:none;color:inherit;font:inherit;opacity:.5;display:flex;gap:6px;align-items:baseline;padding:6px 8px;border-radius:9px;cursor:pointer;transition:opacity .3s,background .3s}
-.hz-hud button b{font:600 10px/1 ui-monospace,Menlo,monospace;color:#f7941d}
-.hz-hud button:hover{opacity:.85;background:rgba(255,255,255,.06)}.hz-hud button.on{opacity:1;color:#fff;background:rgba(255,255,255,.1)}.hz-hud button span{display:none}.hz-hud button.on span,.hz-hud button:hover span{display:inline}
-.hz-st{margin:8px 4px 0;font-size:11.5px;color:#f7941d;min-height:16px;transition:opacity .3s}
-.hz-ctl{position:absolute;inset-inline-end:24px;bottom:22px;display:flex;gap:8px;align-items:center;pointer-events:auto}
-.hz-ctl>div{display:flex;gap:3px;padding:4px;border-radius:999px;background:rgba(18,17,48,.62);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.08)}
-.hz-ctl button{border:0;background:none;color:#d9dcf5;font:600 12px/1 inherit;padding:8px 12px;border-radius:999px;cursor:pointer;white-space:nowrap;display:flex;gap:7px;align-items:center}
+.hz-hud ol button{border:0;background:none;color:inherit;font:inherit;opacity:.5;display:flex;gap:6px;align-items:baseline;padding:6px 8px;border-radius:9px;cursor:pointer;transition:opacity .3s,background .3s}
+.hz-hud ol button b{font:600 10px/1 ui-monospace,Menlo,monospace;color:#f7941d}
+.hz-hud ol button:hover{opacity:.85;background:rgba(255,255,255,.06)}.hz-hud ol button.on{opacity:1;color:#fff;background:rgba(255,255,255,.1)}.hz-hud ol button span{display:none}.hz-hud ol button.on span,.hz-hud ol button:hover span{display:inline}
+.hz-st{margin:6px 4px 0;font-size:11.5px;color:#f7941d;transition:opacity .3s}.hz-st:empty{display:none}
+.hz-ctl{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08)}
+.hz-ctl>div{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.06)}
+.hz-ctl button{border:0;background:none;color:#d9dcf5;font:600 11.5px/1 inherit;padding:7px 10px;border-radius:999px;cursor:pointer;white-space:nowrap;display:flex;gap:7px;align-items:center}
 .hz-ctl button.on{background:#fff;color:#1f1e51}.hz-ctl button:hover:not(.on){background:rgba(255,255,255,.08)}
 .hz-ctl .pw i{width:8px;height:8px;border-radius:50%;background:#7CFC9A;box-shadow:0 0 6px #7CFC9A;transition:.3s}.hz-ctl .pw.off i{background:#666;box-shadow:none}
-.hz-note{position:absolute;inset-inline-end:26px;bottom:66px;font-size:11px;color:#b9bbe0;text-shadow:0 1px 2px rgba(0,0,0,.6)}
+.hz-note{font-size:10.5px;color:#9ea0c7;margin:7px 4px 0}
 .hz-tags{position:absolute;inset:0;overflow:hidden}
 .hz-tag{position:absolute;left:0;top:0;pointer-events:auto;display:flex;gap:7px;align-items:center;white-space:nowrap;text-decoration:none;color:#fff;background:rgba(17,17,24,.78);border:1px solid rgba(255,255,255,.16);padding:5px 10px 5px 6px;border-radius:999px;font-size:11.5px;opacity:0;transition:opacity .4s,border-color .2s;transform-origin:0 50%}
 .hz-tag:hover{border-color:#f7941d}
@@ -73,16 +74,16 @@ body.hero canvas{cursor:default}
 .hz-tag b{font:600 11px/1 ui-monospace,Menlo,monospace;color:#f7941d}
 .hz-tag span{max-width:210px;overflow:hidden;text-overflow:ellipsis}
 .hz-tag.on{opacity:1}
-@media (max-width:760px){.hz-hud{inset-inline-end:10px;top:10px;padding:8px}.hz-hud button span{display:none}.hz-ctl{inset-inline-end:10px;bottom:12px}.hz-note{display:none}.hz-tag span{max-width:120px}.hz-tag{font-size:10.5px}}
+@media (max-width:760px){.hz-hud{inset-inline-end:10px;top:10px;padding:8px}.hz-hud ol button span{display:none}.hz-note{display:none}.hz-tag span{max-width:120px}.hz-tag{font-size:10.5px}}
 @media (prefers-reduced-motion:reduce){.hz-tag{transition:none}}`;
   document.head.appendChild(css);
-  document.body.classList.add('hero');
+  document.body.classList.add('hero'); if (parent === window) document.documentElement.classList.add('solo');
   const ld = document.getElementById('load'); if (ld) ld.style.backgroundImage = `url(../hero/archi-night/front-${AR ? 'ar' : 'en'}.webp)`;
   const hz = document.createElement('div'); hz.className = 'hz'; document.body.appendChild(hz);
   hz.innerHTML = `<div class="hz-shade"></div><div class="hz-tags"></div><div class="hz-fade"></div>
-    <div class="hz-hud"><div class="t"><i></i>${T('ARCHI · every light in its place', 'ARCHI · كل ضو بمكانه')}</div><ol>${VIEWS.map((v, i) => `<li><button type="button" data-v="${i}"><b>0${i + 1}</b><span>${v.n}</span></button></li>`).join('')}</ol><div class="hz-st"></div></div>
-    <div class="hz-note">${T('Real ARCHI pieces, each from its own 3D model', 'قطع ARCHI حقيقية، كل وحدة من موديل الـ 3D تبعها')}</div>
-    <div class="hz-ctl"><div><button type="button" class="pw" data-pw><i></i>${T('Lights', 'الضو')}</button></div><div data-cct>${[3000, 4000].map(k => `<button type="button" data-k="${k}"${k === 3000 ? ' class="on"' : ''}>${k}K</button>`).join('')}</div><div><button type="button" data-re>↻ ${T('Replay', 'إعادة')}</button></div></div>`;
+    <div class="hz-hud"><div class="t"><i></i>${T('ARCHI · every light in its place', 'ARCHI · كل ضو بمكانه')}</div><ol>${VIEWS.map((v, i) => `<li><button type="button" data-v="${i}"><b>0${i + 1}</b><span>${v.n}</span></button></li>`).join('')}</ol><div class="hz-st"></div>
+    <div class="hz-ctl"><div><button type="button" class="pw" data-pw><i></i>${T('Lights', 'الضو')}</button></div><div data-cct>${[3000, 4000].map(k => `<button type="button" data-k="${k}"${k === 3000 ? ' class="on"' : ''}>${k}K</button>`).join('')}</div><div><button type="button" data-re>↻ ${T('Replay', 'إعادة')}</button></div></div>
+    <div class="hz-note">${T('Real ARCHI pieces, each from its own 3D model', 'قطع ARCHI حقيقية، كل وحدة من موديل الـ 3D تبعها')}</div></div>`;
   const $ = q => hz.querySelector(q), tagsEl = $('.hz-tags'), fade = $('.hz-fade'), st = $('.hz-st');
   const status = t => { st.textContent = t || ''; };
 

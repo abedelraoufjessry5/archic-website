@@ -87,13 +87,13 @@
     addEventListener("pointermove", mv); addEventListener("pointerup", up); addEventListener("pointercancel", up);
   });
   /* brand banners: a live 3D scene made of the real models */
-  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "6c20464f", chic: "0f9be975" };
+  var HERO = { "#/archi": "archi", "#/chic": "chic" }, HV = { archi: "5feb037e", chic: "0f9be975" };
   // warm the hero while the splash plays, so the scene is ready the moment the page shows
   var HM = { archi: ["FR047_08453", "01699_black-aluminium-profile-opal-cover", "OM032_01642"],
     chic: ["B4_CM127G_wavy-ring-crystal-fringe-pendant-d80-gold", "01449_gold-hammered-disc-small-ring-chandelier-8-discs-3-wires", "B4_CM135G_gold-16-head-curved-arm-pendant"] };
   (function () {
     var m = /^#\/(archi|chic)\b/.exec(location.hash); if (!m || !window.fetch) return; var k = m[1];
-    (k === "archi" ? ["/3d/hero/archi-night/front-" + ((document.documentElement.lang || "ar") !== "en" ? "ar" : "en") + ".webp"] :   // ARCHI: the villa-at-night banner (still images)
+    (k === "archi" ? ["/3d/hero/archi-night/front-" + ((document.documentElement.lang || "ar") !== "en" ? "ar" : "en") + ".webp", "/3d/planner/planner.js?v=" + HV.archi] :   // ARCHI: the villa at night, live (its still is the poster)
       ["/3d/hero/" + k + "/" + k + ".js?v=" + HV[k]].concat(HM[k].map(function (n) { return "/3d/hero/models/" + n + ".glb"; })))
       .forEach(function (u) { try { fetch(u, { credentials: "same-origin" }).then(function (r) { return r.arrayBuffer(); }).catch(function () {}); } catch (e) {} });
   })();
@@ -102,7 +102,17 @@
     var bg = document.querySelector(".bhero .bgimg"); if (!bg || bg.getAttribute("data-hero3d") === k) return;
     bg.setAttribute("data-hero3d", k);
     var ar = (document.documentElement.lang || "ar") !== "en";
-    bg.innerHTML = '<iframe src="/3d/hero/' + (k === "archi" ? "archi-night" : k) + '/?v=' + HV[k] + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
+    // ARCHI: the planner's villa at night, live: the pieces install themselves view by view, each with its code (falls back to the stills without WebGL)
+    var live = false; if (k === "archi") { try { var c = document.createElement("canvas"); live = !!(c.getContext("webgl2") || c.getContext("webgl")); } catch (e) {} }
+    if (live) {
+      if (!document.getElementById("hero3d-css")) { var hs = document.createElement("style"); hs.id = "hero3d-css";
+        hs.textContent = ".bhero[data-live3d] .wrap{pointer-events:none}.bhero[data-live3d] .wrap a,.bhero[data-live3d] .wrap button,.bhero[data-live3d] .wrap input{pointer-events:auto}" +
+          ".bhero[data-live3d]:before{opacity:.18!important;pointer-events:none}.bhero[data-live3d] .bgimg:after{pointer-events:none;background:linear-gradient(90deg,rgba(31,30,81,.95) 0%,rgba(31,30,81,.62) 34%,rgba(31,30,81,0) 58%)!important}" +
+          "html[lang=ar] .bhero[data-live3d] .bgimg:after{background:linear-gradient(270deg,rgba(31,30,81,.95) 0%,rgba(31,30,81,.62) 34%,rgba(31,30,81,0) 58%)!important}"; document.head.appendChild(hs); }
+      var bh = bg.closest(".bhero"); if (bh) bh.setAttribute("data-live3d", "1");
+      bg.innerHTML = '<iframe src="/3d/planner/?hero=1&t=night&v=' + HV.archi + (ar ? "&lang=ar" : "") + '" title="ARCHI 3D" allow="fullscreen" ' +
+        'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#0d0f24"></iframe>';
+    } else bg.innerHTML = '<iframe src="/3d/hero/' + (k === "archi" ? "archi-night" : k) + '/?v=' + HV[k] + (ar ? "&lang=ar" : "") + '" title="" aria-hidden="true" tabindex="-1" ' +
       'style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#1d1c4c"></iframe>';
     var pv = bg.parentNode && bg.parentNode.querySelector(":scope > .pv"); if (pv) pv.style.display = "none";
   }
@@ -282,7 +292,7 @@
     if (!on) return; var main = document.getElementById("main"); if (!main || main.querySelector("[data-planner]")) return;
     var bar = document.querySelector(".bar"), top = bar ? Math.round(bar.getBoundingClientRect().bottom) : 75, ar = (document.documentElement.lang || "").indexOf("ar") === 0;
     document.title = T("3D Planner — ARCHIC", "مخطّط 3D — ARCHIC");
-    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=a74c6f4f' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
+    main.innerHTML = '<div data-planner="1" style="height:calc(100vh - ' + top + 'px);min-height:520px;background:#1F1E51"><iframe title="ARCHIC 3D Planner" src="/3d/planner/?v=5feb037e' + (ar ? "&lang=ar" : "") + '" style="border:0;width:100%;height:100%;display:block" allow="fullscreen"></iframe></div>';
     window.scrollTo(0, 0);
   }
   // ARCHI magnetic: the whole range from the price lists, by system and by kind, each piece with its 3D page (no prices)
