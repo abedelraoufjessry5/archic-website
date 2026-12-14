@@ -121,7 +121,7 @@
   var T = function (en, ar) { return AR() ? ar : en; };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var Lx = function (v) { return !v ? "" : typeof v === "string" ? v : (AR() ? (v.ar || v.en) : (v.en || v.ar)) || ""; };
-  function rk(p) { var s = String(p.src || ""); return p.top ? 5 - p.top / 1e5 : p.fp ? 1 : (p.real || /\/3d\/magpics\//.test(s)) ? 3 : /\/3d\/real\/simon\/[a-z]+\.webp/.test(s) ? 1.5 : /\/3d\/_t\//.test(s) ? 1 : (s || p.img) ? 2 : 0; }
+  function rk(p) { var s = String(p.src || ""); return p.top ? 5 - p.top / 1e5 : p.fp ? 2.5 - p.fp / 1e5 : (p.real || /\/3d\/magpics\//.test(s)) ? 3 : /\/3d\/real\/simon\/[a-z]+\.webp/.test(s) ? 1.5 : /\/3d\/_t\//.test(s) ? 1 : (s || p.img) ? 2 : 0; }
   function prods() { var D = window.ARCHIC_DATA || {}; return (D.products || []).filter(function (p) { return p.b !== "archiway"; }); }
   function nameOf(p) { var D = window.ARCHIC_DATA || {}; return Lx(p.n) || Lx(((D.fams || {})[p.f] || {}).n) || p.code || p.id; }
   var SECN = { spot: ["Spots & downlights", "سبوت وداون لايت"], magnetic: ["Magnetic track", "المسار المغناطيسي"], linear: ["Linear", "الإنارة الخطية"], facade: ["Facade", "الواجهات"],
