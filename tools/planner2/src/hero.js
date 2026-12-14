@@ -59,7 +59,7 @@ html.solo .hz-shade{display:block}
 .hz-hud ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:nowrap;gap:2px}
 .hz-hud ol button{border:0;background:none;color:inherit;font:inherit;opacity:.5;display:flex;gap:6px;align-items:baseline;padding:6px 8px;border-radius:9px;cursor:pointer;transition:opacity .3s,background .3s}
 .hz-hud ol button b{font:600 10px/1 ui-monospace,Menlo,monospace;color:#f7941d}
-.hz-hud ol button:hover{opacity:.85;background:rgba(255,255,255,.06)}.hz-hud ol button.on{opacity:1;color:#fff;background:rgba(255,255,255,.1)}.hz-hud ol button span{display:none}.hz-hud ol button.on span,.hz-hud ol button:hover span{display:inline}
+.hz-hud ol button:hover{opacity:.85;background:rgba(255,255,255,.06)}.hz-hud ol button.on{opacity:1;color:#fff;background:rgba(255,255,255,.1)}.hz-hud ol button span{display:none}.hz-hud ol button.on span{display:inline}
 .hz-st{margin:6px 4px 0;font-size:11.5px;color:#f7941d;transition:opacity .3s}.hz-st:empty{display:none}
 .hz-ctl{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:8px;padding-top:8px;border-top:1px solid rgba(255,255,255,.08)}
 .hz-ctl>div{display:flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.06)}
@@ -73,7 +73,7 @@ html.solo .hz-shade{display:block}
 .hz-tag:before{content:"";width:9px;height:9px;border-radius:50%;background:#f7941d;box-shadow:0 0 0 3px rgba(247,141,19,.25);flex:none}
 .hz-tag b{font:600 11px/1 ui-monospace,Menlo,monospace;color:#f7941d}
 .hz-tag span{max-width:210px;overflow:hidden;text-overflow:ellipsis}
-.hz-tag.on{opacity:1}
+.hz-tag.on{opacity:1}.hz-tag.fl{flex-direction:row-reverse;padding:5px 6px 5px 10px}
 @media (max-width:760px){.hz-hud{inset-inline-end:10px;top:10px;padding:8px}.hz-hud ol button span{display:none}.hz-note{display:none}.hz-tag span{max-width:120px}.hz-tag{font-size:10.5px}}
 @media (prefers-reduced-motion:reduce){.hz-tag{transition:none}}`;
   document.head.appendChild(css);
@@ -81,7 +81,7 @@ html.solo .hz-shade{display:block}
   const ld = document.getElementById('load'); if (ld) ld.style.backgroundImage = `url(../hero/archi-night/front-${AR ? 'ar' : 'en'}.webp)`;
   const hz = document.createElement('div'); hz.className = 'hz'; document.body.appendChild(hz);
   hz.innerHTML = `<div class="hz-shade"></div><div class="hz-tags"></div><div class="hz-fade"></div>
-    <div class="hz-hud"><div class="t"><i></i>${T('ARCHI · every light in its place', 'ARCHI · كل ضو بمكانه')}</div><ol>${VIEWS.map((v, i) => `<li><button type="button" data-v="${i}"><b>0${i + 1}</b><span>${v.n}</span></button></li>`).join('')}</ol><div class="hz-st"></div>
+    <div class="hz-hud"><div class="t"><i></i>${T('ARCHI · every light in its place', 'ARCHI · كل ضو بمكانه')}</div><ol>${VIEWS.map((v, i) => `<li><button type="button" data-v="${i}" title="${v.n}"><b>0${i + 1}</b><span>${v.n}</span></button></li>`).join('')}</ol><div class="hz-st"></div>
     <div class="hz-ctl"><div><button type="button" class="pw" data-pw><i></i>${T('Lights', 'الضو')}</button></div><div data-cct>${[3000, 4000].map(k => `<button type="button" data-k="${k}"${k === 3000 ? ' class="on"' : ''}>${k}K</button>`).join('')}</div><div><button type="button" data-re>↻ ${T('Replay', 'إعادة')}</button></div></div>
     <div class="hz-note">${T('Real ARCHI pieces, each from its own 3D model', 'قطع ARCHI حقيقية، كل وحدة من موديل الـ 3D تبعها')}</div></div>`;
   const $ = q => hz.querySelector(q), tagsEl = $('.hz-tags'), fade = $('.hz-fade'), st = $('.hz-st');
@@ -181,8 +181,12 @@ html.solo .hz-shade{display:block}
       if (!best || !switchState(best.room)) { tg.el.classList.remove('on'); continue; }
       _v.copy(best.tagAt).project(cam); const x = (_v.x + 1) / 2 * W, y = (1 - _v.y) / 2 * Hh;
       if (narrow() || (AR ? x > W * 0.6 - 230 : x < W * 0.4)) { tg.el.classList.remove('on'); continue; }   // phones: the page's text covers the middle
-      if (hudR && y < hudR.bottom + 10 && (AR ? x < hudR.right + 10 : x > hudR.left - 230)) { tg.el.classList.remove('on'); continue; }
-      tg.el.style.transform = `translate(${Math.round(x - 10)}px,${Math.round(y - 13)}px)`; tg.el.classList.add('on');
+      // the pill runs away from its dot on the side that fits: inside the frame and clear of the view box
+      const w = tg.el.offsetWidth || 160; let L = null;
+      for (const o of (AR ? ['l', 'r'] : ['r', 'l'])) { const l = o === 'r' ? x - 10 : x + 10 - w; if (l < 8 || l + w > W - 8) continue;
+        if (hudR && y - 13 < hudR.bottom + 6 && l < hudR.right + 6 && l + w > hudR.left - 6) continue; L = l; tg.el.classList.toggle('fl', o === 'l'); break; }
+      if (L == null) { tg.el.classList.remove('on'); continue; }
+      tg.el.style.transform = `translate(${Math.round(L)}px,${Math.round(y - 13)}px)`; tg.el.classList.add('on');
     }
     // keep tags from sitting on each other: push the later one down
     const on = tagList.filter(t => t.el.classList.contains('on')).map(t => ({ t, r: t.el.getBoundingClientRect() })).sort((a, b) => a.r.top - b.r.top);
