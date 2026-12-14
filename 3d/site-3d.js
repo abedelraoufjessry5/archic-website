@@ -121,6 +121,7 @@
   var T = function (en, ar) { return AR() ? ar : en; };
   var esc = function (s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); };
   var Lx = function (v) { return !v ? "" : typeof v === "string" ? v : (AR() ? (v.ar || v.en) : (v.en || v.ar)) || ""; };
+  function rk(p) { var s = String(p.src || ""); return p.top ? 5 - p.top / 1e5 : (p.real || /\/3d\/magpics\//.test(s)) ? 3 : /\/3d\/real\/simon\/[a-z]+\.webp/.test(s) ? 1.5 : /\/3d\/_t\//.test(s) ? 1 : (s || p.img) ? 2 : 0; }
   function prods() { var D = window.ARCHIC_DATA || {}; return (D.products || []).filter(function (p) { return p.b !== "archiway"; }); }
   function nameOf(p) { var D = window.ARCHIC_DATA || {}; return Lx(p.n) || Lx(((D.fams || {})[p.f] || {}).n) || p.code || p.id; }
   var SECN = { spot: ["Spots & downlights", "سبوت وداون لايت"], magnetic: ["Magnetic track", "المسار المغناطيسي"], linear: ["Linear", "الإنارة الخطية"], facade: ["Facade", "الواجهات"],
@@ -222,8 +223,8 @@
       '<input type="search" placeholder="' + esc(T("Search a code or a name", "دوّر على كود أو اسم")) + '" value="' + esc(stF.q) + '">';
     var q = stF.q.trim().toLowerCase();
     var list = all.filter(function (p) { return (!stF.b || p.b === stF.b) && (!stF.s || p.s === stF.s) && (!q || (String(p.code || "") + " " + nameOf(p)).toLowerCase().indexOf(q) >= 0); });
-    // pinned (top) products first, then the ones with real photos, then the rest
-    list = list.filter(function (p) { return p.top; }).concat(list.filter(function (p) { return !p.top && p.real; }), list.filter(function (p) { return !p.top && !p.real; }));
+    // the chosen pieces first (top, in their order), then real photos, then the Simon tiles, then the 3D-only pieces last
+    list = list.map(function (p, i) { return [p, i]; }).sort(function (a, b) { return rk(b[0]) - rk(a[0]) || a[1] - b[1]; }).map(function (x) { return x[0]; });
     root.querySelector(".st-n").textContent = list.length + " " + T("products", "منتج");
     root.querySelector(".st-grid").innerHTML = list.map(card).join("");
   }
