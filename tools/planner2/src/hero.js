@@ -36,7 +36,7 @@ export function startHero(H) {
       jobs: [[GIMBAL, 'down', [[-8.3, -0.6], [-8.3, -4.9], [-2.7, -0.6], [-2.7, -4.9]].map(([x, z]) => C('salon', x, z))],
         [LINEAR, 'linear', [C('salon', -5.5, -0.95)], { dim: 0.55 }],
         [MSPOT, 'track', [C('salon', -5.5, -2.0, CEIL + 0.22)], { modules: [[MBAR, -0.72], [MLIN, 0.74]] }]],
-      tags: [MSPOT, MBAR, MLIN, GIMBAL, LINEAR] },
+      tags: [MSPOT, MBAR, MLIN, GIMBAL] },
     { k: 'wide', n: T('The whole house', 'البيت كامل'), cam: [-3.5, 11.5], at: [0.5, 2.4, -2], drift: [0.9, 0.6], jobs: [], tags: [WASH, FACADE, CANOPY] },
   ];
   // lit behind the windows from the start, so the house is lived in
@@ -191,7 +191,7 @@ html.solo .hz-shade{display:block}
     // keep tags from sitting on each other: push the later one down
     const on = tagList.filter(t => t.el.classList.contains('on')).map(t => ({ t, r: t.el.getBoundingClientRect() })).sort((a, b) => a.r.top - b.r.top);
     for (let i = 1; i < on.length; i++) for (let j = 0; j < i; j++) { const a = on[j].r, b = on[i].r; if (b.left < a.right && b.right > a.left && b.top < a.bottom + 4 && b.bottom > a.top) {
-      const dy = a.bottom + 6 - b.top; on[i].r = new DOMRect(b.left, b.top + dy, b.width, b.height); const m = on[i].t.el.style.transform.match(/translate\((-?\d+)px,(-?\d+)px\)/); if (m) on[i].t.el.style.transform = `translate(${m[1]}px,${+m[2] + dy}px)`; } }
+      const dy = a.bottom + 6 - b.top; on[i].r = new DOMRect(b.left, b.top + dy, b.width, b.height); const m = on[i].t.el.style.transform.match(/translate\((-?\d+)px,\s*(-?\d+)px\)/); if (m) on[i].t.el.style.transform = `translate(${m[1]}px,${+m[2] + dy}px)`; } }
   }
 
   // ------------------------------------------------------------ controls
