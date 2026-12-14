@@ -165,15 +165,18 @@
 },
 "LF15B": {
 "real": 1,
-"src": "/3d/real//1.webp?v=m1"
+"src": "/3d/real/mag-lf15b/1.webp?v=m1",
+"rdir": "mag-lf15b"
 },
 "LF16B": {
 "real": 1,
-"src": "/3d/real//1.webp?v=m1"
+"src": "/3d/real/mag-lf16b/1.webp?v=m1",
+"rdir": "mag-lf16b"
 },
 "LF16GD": {
 "real": 1,
-"src": "/3d/real//1.webp?v=m1"
+"src": "/3d/real/mag-lf16gd/1.webp?v=m1",
+"rdir": "mag-lf16gd"
 },
 "LF17B": {
 "real": 1,
@@ -313,11 +316,13 @@
 },
 "MG5": {
 "real": 1,
-"src": "/3d/real//1.webp?v=m1"
+"src": "/3d/real/mag-mg5/1.webp?v=m1",
+"rdir": "mag-mg5"
 },
 "MG7": {
 "real": 1,
-"src": "/3d/real//1.webp?v=m1"
+"src": "/3d/real/mag-mg7/1.webp?v=m1",
+"rdir": "mag-mg7"
 },
 "MG9": {
 "real": 1,
@@ -849,7 +854,8 @@
 },
 "MS15": {
 "real": 1,
-"src": "/3d/real//1.webp?v=m1"
+"src": "/3d/real/mag-ms15/1.webp?v=m1",
+"rdir": "mag-ms15"
 },
 "MS16": {
 "real": 1,
