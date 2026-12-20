@@ -46,10 +46,10 @@
   function realViewer(p, ar) {
     var t = function (en, a) { return ar ? a : en; }, n = Math.min(+p.real || 1, 3), base = "/3d/real/" + encodeURIComponent(p.m3d || p.rdir) + "/";
     var q = String(p.src || "").split("?")[1]; q = q ? "?" + q : ""; // the photo's version travels with all its views, so a re-shot photo is never served from an old cache
-    var names = [t("Front", "قدّام"), t("Angle", "مايل"), t("Side", "جنب")], im = "", bt = "";
+    var names = p.cat ? [t("Catalogue", "كتالوج"), t("Photo 1", "صورة 1"), t("Photo 2", "صورة 2")] : [t("Front", "قدّام"), t("Angle", "مايل"), t("Side", "جنب")], im = "", bt = "";
     for (var i = 0; i < n; i++) { im += '<img src="' + base + (i + 1) + '.webp' + q + '" alt="" draggable="false"' + (i ? ' loading="lazy"' : ' class="on"') + ">"; bt += '<button type="button" data-rvv="' + i + '"' + (i ? "" : ' class="on"') + ">" + names[i] + "</button>"; }
-    return '<div class="rpv" data-rv="' + n + '" data-m3d="' + esc(p.m3d) + '"><div class="rv-tabs"><button type="button" class="on" data-rvt="real">' + (p.fp ? t("Factory picture", "صورة المصنع") : /^SIMON-/.test(p.id) ? t("Simon picture", "صورة Simon") : t("Real photos", "صور حقيقية")) + '</button>' + (p.m3d ? '<button type="button" data-rvt="3d">3D</button>' : '') + '</div>' +
-      '<div class="rv-stage">' + im + '<span class="rv-badge">' + (p.fp ? t("Factory picture", "صورة المصنع") : /^SIMON-/.test(p.id) ? t("Picture from Simon", "صورة من Simon") : t("Real photos, not a render", "صور حقيقية، مش رسم")) + "</span></div>" +
+    return '<div class="rpv" data-rv="' + n + '" data-m3d="' + esc(p.m3d) + '"><div class="rv-tabs"><button type="button" class="on" data-rvt="real">' + (p.cat ? t("Photos", "الصور") : p.fp ? t("Factory picture", "صورة المصنع") : /^SIMON-/.test(p.id) ? t("Simon picture", "صورة Simon") : t("Real photos", "صور حقيقية")) + '</button>' + (p.m3d ? '<button type="button" data-rvt="3d">3D</button>' : '') + '</div>' +
+      '<div class="rv-stage">' + im + '<span class="rv-badge">' + (p.cat ? t("1st: catalogue image from the real section · then real photos", "الأولى صورة كتالوج من المقطع الحقيقي، وبعدها صور حقيقية") : p.fp ? t("Factory picture", "صورة المصنع") : /^SIMON-/.test(p.id) ? t("Picture from Simon", "صورة من Simon") : t("Real photos, not a render", "صور حقيقية، مش رسم")) + "</span></div>" +
       (n > 1 ? '<div class="rv-ctl"><input type="range" min="0" max="' + (n - 1) * 100 + '" value="0" step="1" data-rvr aria-label="' + t("Turn", "لفّ") + '">' + bt + '<button type="button" data-rvplay>▶ ' + t("Full turn", "لفّة كاملة") + "</button></div>" : "") +
       '<div class="rv-3d"></div></div>';
   }
