@@ -1,0 +1,18 @@
+{
+ "id": "ARC-157",
+ "no_end_view": true,
+ "frames_checked": [
+  1587,
+  1589,
+  1590
+ ],
+ "note": "1587: opal top + black side face (long view from the front, slightly above); 1589: profile turned so the opal cover faces the camera with the black wall on top; 1590: top-down view of the cover. In all three the end faces point away from the camera and are not visible. No cross-section can be traced.",
+ "body": "black",
+ "cover_type": "opal",
+ "cover_color_note": "milky white (neutral to slightly grey-blue), glossy",
+ "long_view_frame": 1587,
+ "cover_long_shape": "flat; full-width cover between thin black aluminium lips on both long edges (a thin black lip is visible along the far edge in 1587 and along both edges in 1589/1590); appears near flush with the lips",
+ "notes": "Label sticker 'Lih 4 B' on the cover near the right end in all three frames. Looks like the same family as ARC-132 / 3D-01699 but this cannot be confirmed without an end view.",
+ "rect": null,
+ "rect_note": "no end face visible"
+}

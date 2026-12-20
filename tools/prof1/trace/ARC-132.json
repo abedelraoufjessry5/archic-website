@@ -1,0 +1,17 @@
+{
+ "id": "ARC-132",
+ "no_end_view": true,
+ "frames_checked": [
+  1712,
+  1708
+ ],
+ "note": "Both frames are long side views (1712: opal top + black side face; 1708: black side face with a thin strip of the opal top). At both ends of both frames the end faces point away from the camera and are not visible at all; only the slanted silhouette edges of the side/top faces show. No cross-section can be traced.",
+ "body": "black",
+ "cover_type": "opal",
+ "cover_color_note": "milky white (slightly grey-blue in the photo)",
+ "long_view_frame": 1712,
+ "cover_long_shape": "flat; runs the full length between two thin black aluminium lips along both long edges, roughly flush with the lip tops (only seen from above/at an angle, so exact recess depth is unknown)",
+ "notes": "No label sticker visible. In 1708 the bottom edge of the black side looks slightly wavy mid-length; most likely the backdrop/reflection, not a real bend (not verified).",
+ "rect": null,
+ "rect_note": "no end face visible"
+}

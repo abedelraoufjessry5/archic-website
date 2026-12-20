@@ -1,0 +1,73 @@
+{
+ "id": "3D-01762",
+ "frame": 1762,
+ "crop": [
+  2003,
+  1772,
+  2209,
+  1978
+ ],
+ "rot": 0,
+ "outer": [
+  [
+   10.0,
+   16.0
+  ],
+  [
+   197.5,
+   16.0
+  ],
+  [
+   197.5,
+   191.5
+  ],
+  [
+   10.0,
+   191.5
+  ]
+ ],
+ "cover": [
+  [
+   18.5,
+   16.0
+  ],
+  [
+   189.5,
+   16.0
+  ],
+  [
+   189.5,
+   23.0
+  ],
+  [
+   18.5,
+   23.0
+  ]
+ ],
+ "cover_approx": true,
+ "rect": [
+  [
+   10.0,
+   16.0
+  ],
+  [
+   197.5,
+   16.0
+  ],
+  [
+   197.5,
+   191.5
+  ],
+  [
+   10.0,
+   191.5
+  ]
+ ],
+ "rect_note": "Outer box of the profile = the traced outer rectangle itself (end face reads as a plain rectangle; small perspective only).",
+ "body": "silver",
+ "cover_type": "opal",
+ "cover_color_note": "milky white opal",
+ "notes": "Only frame 1762 shows the end face (1764 is a pure side view; its ends are seen edge-on). In 1762 the profile is small (end face ~188x178 px) and OUT OF FOCUS: every edge is a 12-17 px ramp, so all edges are +-3 px; the left outer edge (silver wall against light background, very low contrast) and the TOP edge (cover top surface -> end face; the cover cut face cannot be told apart from the receding cover top, so the top may lie anywhere between y~13 and ~19) are the least certain; bottom edge taken at the 50% point of the base->table ramp (+-2 px). Outer = plain rectangle (no external steps resolvable). The thin outer groove line seen at mid-height of the side wall in 1764 is too small to see on the end face -> not traced. COVER polygon is APPROXIMATE: the cover is a flat opal strip on top (confirmed by 1764 and by its top surface receding in 1762), but its end-face thickness cannot be resolved (no plateau in the blur ramp); band drawn 7 px thick across the inner width between the thin walls. Inside: walls look thin (~8 px); upper inner light blocks (x~18-38 and ~166-190, y~23-80) are either aluminium clip rails or cover legs - cannot tell; inward ribs at y~135-150 and dark corner pockets at the floor; all internal, not traced.",
+ "long_view_frame": 1764,
+ "cover_long_shape": "flat, flush with the tops of the two aluminium side walls (thin silver wall edge visible each side), uniform milky opal"
+}

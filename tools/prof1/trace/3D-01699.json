@@ -1,0 +1,17 @@
+{
+ "id": "3D-01699",
+ "no_end_view": true,
+ "frames_checked": [
+  1699,
+  1700
+ ],
+ "note": "1699: opal top + black side face; 1700: black side face with a thin strip of the opal top. In both frames the end faces point away from the camera and are not visible; only the jagged cut edge of the left end silhouette shows. No cross-section can be traced.",
+ "body": "black",
+ "cover_type": "opal",
+ "cover_color_note": "milky white (slightly grey-blue in the photo)",
+ "long_view_frame": 1699,
+ "cover_long_shape": "flat; full-width cover with a thin black aluminium lip along the far long edge, cover meets the black side face directly on the near edge; appears near flush",
+ "notes": "No label sticker visible. Left end has a rough/burred saw cut (visible on the silhouette in 1699 and 1700). Bottom edge of the black side looks slightly wavy mid-length in 1700; most likely backdrop/reflection, not a real bend (not verified).",
+ "rect": null,
+ "rect_note": "no end face visible"
+}

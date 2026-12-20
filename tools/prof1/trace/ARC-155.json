@@ -1,0 +1,17 @@
+{
+ "id": "ARC-155",
+ "no_end_view": true,
+ "frames_checked": [
+  1574,
+  1575
+ ],
+ "note": "1574 is a straight top-down view of the cover side; 1575 is a straight view of the black back/bottom face. With the camera over the middle, both end faces face away from the lens and are not visible in either frame. No cross-section can be traced.",
+ "body": "black",
+ "cover_type": "opal",
+ "cover_color_note": "milky white with a light blue-grey cast; glossy surface with strong reflections (may still carry a protective film: a wrinkle/bubble is visible near the label)",
+ "long_view_frame": 1574,
+ "cover_long_shape": "flat, wide cover between two thin black aluminium lips along both long edges; darker grey bands along each edge where the side walls show through the translucent cover. Recess/flush depth cannot be judged from the top-down view.",
+ "notes": "Label sticker 'Lih 5 B' on the cover near the right end in 1574. Ends are cut, cover and aluminium ends not perfectly flush. Back face (1575) shows fine longitudinal lines/ribbing.",
+ "rect": null,
+ "rect_note": "no end face visible"
+}

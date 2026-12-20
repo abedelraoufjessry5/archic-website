@@ -1,0 +1,16 @@
+{
+ "id": "3D-01581",
+ "no_end_view": true,
+ "frames_checked": [
+  1581
+ ],
+ "note": "Only frame 1581 is listed and it is a straight top-down view. The end faces are not visible at either end. No cross-section can be traced.",
+ "body": "black",
+ "cover_type": "opal",
+ "cover_color_note": "milky white with a light blue-grey cast",
+ "long_view_frame": 1581,
+ "cover_long_shape": "flat, narrow cover recessed between two raised black aluminium side rails (the inner faces of both rails show as grey bands next to the cover); the rails have rounded outer edges",
+ "notes": "Label sticker 'Lih 1 B' on the cover near the right end. Cut ends slightly rough.",
+ "rect": null,
+ "rect_note": "no end face visible"
+}

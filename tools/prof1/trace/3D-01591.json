@@ -1,0 +1,20 @@
+{
+ "id": "3D-01591",
+ "no_end_view": true,
+ "frame": 1591,
+ "end_face_in_photo_but_out_of_focus": true,
+ "crop_suggested": [
+  1570,
+  940,
+  2690,
+  2260
+ ],
+ "rot_suggested": 2.5,
+ "rect": null,
+ "body": "silver",
+ "cover_type": "none",
+ "cover_uncertain": true,
+ "note": "Frame 1591 (the only frame) DOES show the end face head-on and large (~1000 x 1240 px), but the whole face is strongly out of focus: every edge is smeared over ~25-30 px, and the white cut aluminium (~160 grey) is almost the same brightness as the white backdrop (~140-146), so the outer edges cannot be placed better than about +-8-10 px and small features (lips, groove openings, slot shapes) cannot be traced at all. Per the 'nothing invented' rule no outline was traced. Recommend a re-shoot of the end face in focus (or the manufacturer's section drawing). What can be seen: square/rectangular aluminium tube tilted ~2.5 deg clockwise in the photo; a horizontal web at ~40% of the height splits it into a smaller upper chamber (interior looks lighter grey - either open at the top or closed by a translucent cover; cannot tell, no cover edge visible) and a large dark lower chamber; pockets/grooves in the side walls of the upper chamber; at the base two feet and a central block with two small holes (screw/T-slot channels). rect: null because no reliable corners can be placed.",
+ "long_view_frame": null,
+ "cover_long_shape": "unknown - no long view among the listed frames (only 1591)"
+}
